@@ -1,0 +1,40 @@
+{
+  "Title": "Warrior",
+  "Year": "2011",
+  "Rated": "PG-13",
+  "Released": "09 Sep 2011",
+  "Runtime": "140 min",
+  "Genre": "Action, Drama, Sport",
+  "Director": "Gavin O'Connor",
+  "Writer": "Gavin O'Connor, Anthony Tambakis, Cliff Dorfman",
+  "Actors": "Tom Hardy, Nick Nolte, Joel Edgerton",
+  "Plot": "The youngest son of an alcoholic former boxer returns home, where he's trained by his father for competition in a mixed martial arts tournament - a path that puts the fighter on a collision course with his estranged, older brother.",
+  "Language": "English, Spanish",
+  "Country": "United States",
+  "Awards": "Nominated for 1 Oscar. 6 wins & 22 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTk4ODk5MTMyNV5BMl5BanBnXkFtZTcwMDMyNTg0Ng@@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.1/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "84%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "71/100"
+    }
+  ],
+  "Metascore": "71",
+  "imdbRating": "8.1",
+  "imdbVotes": "525,944",
+  "imdbID": "tt1291584",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$13,657,115",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

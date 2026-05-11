@@ -1,0 +1,428 @@
+{
+  "page": 2,
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "/qAhedRxRYWZAgZ8O8pHIl6QHdD7.jpg",
+      "genre_ids": [
+        28,
+        12,
+        35
+      ],
+      "id": 384018,
+      "title": "Fast & Furious Presents: Hobbs & Shaw",
+      "original_language": "en",
+      "original_title": "Fast & Furious Presents: Hobbs & Shaw",
+      "overview": "Ever since US Diplomatic Security Service Agent Hobbs and lawless outcast Shaw first faced off, they just have traded smack talk and body blows. But when cyber-genetically enhanced anarchist Brixton's ruthless actions threaten the future of humanity, they join forces to defeat him.",
+      "popularity": 10.3393,
+      "poster_path": "/qRyy2UmjC5ur9bDi3kpNNRCc5nc.jpg",
+      "release_date": "2019-07-31",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.831,
+      "vote_count": 7724
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
+      "genre_ids": [
+        18,
+        28,
+        36
+      ],
+      "id": 359724,
+      "title": "Ford v Ferrari",
+      "original_language": "en",
+      "original_title": "Ford v Ferrari",
+      "overview": "American car designer Carroll Shelby and the British-born driver Ken Miles work together to battle corporate interference, the laws of physics, and their own personal demons to build a revolutionary race car for Ford Motor Company and take on the dominating race cars of Enzo Ferrari at the 24 Hours of Le Mans in France in 1966.",
+      "popularity": 10.324,
+      "poster_path": "/dR1Ju50iudrOh3YgfwkAU1g2HZe.jpg",
+      "release_date": "2019-11-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.006,
+      "vote_count": 8926
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/yJyZRrXaYUjhOrJGga8awbw4Rud.jpg",
+      "genre_ids": [
+        12,
+        14,
+        10749,
+        10751
+      ],
+      "id": 420817,
+      "title": "Aladdin",
+      "original_language": "en",
+      "original_title": "Aladdin",
+      "overview": "A kindhearted street urchin named Aladdin embarks on a magical adventure after finding a lamp that releases a wisecracking genie while a power-hungry Grand Vizier vies for the same lamp that has the power to make their deepest wishes come true.",
+      "popularity": 10.3235,
+      "poster_path": "/ykUEbfpkf8d0w49pHh0AD2KrT52.jpg",
+      "release_date": "2019-05-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.085,
+      "vote_count": 10587
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/qgch2rFskIxDMgwrD5lWTaB4nBl.jpg",
+      "genre_ids": [
+        12,
+        35,
+        14
+      ],
+      "id": 512200,
+      "title": "Jumanji: The Next Level",
+      "original_language": "en",
+      "original_title": "Jumanji: The Next Level",
+      "overview": "As the gang return to Jumanji to rescue one of their own, they discover that nothing is as they expect. The players will have to brave parts unknown and unexplored in order to escape the world\u2019s most dangerous game.",
+      "popularity": 10.0232,
+      "poster_path": "/jyw8VKYEiM1UDzPB7NsisUgBeJ8.jpg",
+      "release_date": "2019-12-04",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.874,
+      "vote_count": 9318
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/k1pJslKr4aDayw9kWwWnlC3MIP3.jpg",
+      "genre_ids": [
+        16,
+        14,
+        12
+      ],
+      "id": 615453,
+      "title": "Ne Zha",
+      "original_language": "zh",
+      "original_title": "\u54ea\u5412\u4e4b\u9b54\u7ae5\u964d\u4e16",
+      "overview": "A young boy is born as the reincarnation of a demonic power, into a society that hates and fears him. Destined by prophecy to bring destruction to the world, Nezha must choose between good and evil to see if he can change his fate.",
+      "popularity": 9.8674,
+      "poster_path": "/phM9bb6s9c60LA8qwsdk7U1N2cS.jpg",
+      "release_date": "2019-07-26",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.888,
+      "vote_count": 848
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/xavGKawUyXPWAa6JTUkFzaRXMPF.jpg",
+      "genre_ids": [
+        28,
+        12,
+        53
+      ],
+      "id": 484641,
+      "title": "Anna",
+      "original_language": "en",
+      "original_title": "Anna",
+      "overview": "Beneath Anna Poliatova's striking beauty lies a secret that will unleash her indelible strength and skill to become one of the world's most feared government assassins.",
+      "popularity": 9.5614,
+      "poster_path": "/2U0oAVAE0lDRhNmJPPYhDW9kQ8t.jpg",
+      "release_date": "2019-06-19",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.717,
+      "vote_count": 2971
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/pYgj8e2Y6RufnSyOA6OnzmxFXxZ.jpg",
+      "genre_ids": [
+        27,
+        18,
+        9648
+      ],
+      "id": 530385,
+      "title": "Midsommar",
+      "original_language": "en",
+      "original_title": "Midsommar",
+      "overview": "Several friends travel to Sweden to study as anthropologists a summer festival that is held every ninety years in the remote hometown of one of them. What begins as a dream vacation in a place where the sun never sets, gradually turns into a dark nightmare as the mysterious inhabitants invite them to participate in their disturbing festive activities.",
+      "popularity": 9.4502,
+      "poster_path": "/7LEI8ulZzO5gy9Ww2NVCrKmHeDZ.jpg",
+      "release_date": "2019-07-03",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.152,
+      "vote_count": 8021
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/jXDselREPq8TOVGM4dzBBUM7xVk.jpg",
+      "genre_ids": [
+        28,
+        878,
+        12
+      ],
+      "id": 399579,
+      "title": "Alita: Battle Angel",
+      "original_language": "en",
+      "original_title": "Alita: Battle Angel",
+      "overview": "When Alita awakens with no memory of who she is in a future world she does not recognize, she is taken in by Ido, a compassionate doctor who realizes that somewhere in this abandoned cyborg shell is the heart and soul of a young woman with an extraordinary past.",
+      "popularity": 9.0334,
+      "poster_path": "/xRWht48C2V8XNfzvPehyClOvDni.jpg",
+      "release_date": "2019-01-31",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.245,
+      "vote_count": 9940
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6LVSrgm83UYWlrLTCVGmWhFKYO0.jpg",
+      "genre_ids": [
+        27,
+        53,
+        18
+      ],
+      "id": 474350,
+      "title": "It Chapter Two",
+      "original_language": "en",
+      "original_title": "It Chapter Two",
+      "overview": "27 years after overcoming the malevolent supernatural entity Pennywise, the former members of the Losers' Club, who have grown up and moved away from Derry, are brought back together by a devastating phone call.",
+      "popularity": 8.7872,
+      "poster_path": "/zfE0R94v1E8cuKAerbskfD3VfUt.jpg",
+      "release_date": "2019-09-04",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.838,
+      "vote_count": 9571
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/o7JVhqMmrex1TPbmuxl8YXVlcfl.jpg",
+      "genre_ids": [
+        28,
+        35,
+        14
+      ],
+      "id": 287947,
+      "title": "Shazam!",
+      "original_language": "en",
+      "original_title": "Shazam!",
+      "overview": "A boy is given the ability to become an adult superhero in times of need with a single magic word.",
+      "popularity": 8.6943,
+      "poster_path": "/xnopI5Xtky18MPhK40cZAGAOVeV.jpg",
+      "release_date": "2019-03-29",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.978,
+      "vote_count": 10166
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/skvI4rYFrKXS73BJxWGH54Omlvv.jpg",
+      "genre_ids": [
+        10751,
+        14,
+        12
+      ],
+      "id": 420809,
+      "title": "Maleficent: Mistress of Evil",
+      "original_language": "en",
+      "original_title": "Maleficent: Mistress of Evil",
+      "overview": "Maleficent and her goddaughter Aurora begin to question the complex family ties that bind them as they are pulled in different directions by impending nuptials, unexpected allies, and dark new forces at play.",
+      "popularity": 8.6354,
+      "poster_path": "/vloNTScJ3w7jwNwtNGoG8DbTThv.jpg",
+      "release_date": "2019-10-16",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.294,
+      "vote_count": 6461
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/riTANvQ8GKmQbgtC1ps3OfkU43A.jpg",
+      "genre_ids": [
+        878,
+        28,
+        12,
+        53
+      ],
+      "id": 290859,
+      "title": "Terminator: Dark Fate",
+      "original_language": "en",
+      "original_title": "Terminator: Dark Fate",
+      "overview": "Decades after Sarah Connor prevented Judgment Day, a lethal new Terminator is sent to eliminate the future leader of the resistance. In a fight to save mankind, battle-hardened Sarah Connor teams up with an unexpected ally and an enhanced super soldier to stop the deadliest Terminator yet.",
+      "popularity": 8.5547,
+      "poster_path": "/vqzNJRH4YyquRiWxCCOH0aXggHI.jpg",
+      "release_date": "2019-10-23",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.4,
+      "vote_count": 5635
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/lSCKo6QGJ88Gn3espNnvL87CinA.jpg",
+      "genre_ids": [
+        28,
+        80,
+        18
+      ],
+      "id": 483906,
+      "title": "Polar",
+      "original_language": "en",
+      "original_title": "Polar",
+      "overview": "When a retiring assassin realizes that he is the target of a hit, he winds up back in the game going head to head with a gang of younger, ruthless killers.",
+      "popularity": 8.3541,
+      "poster_path": "/qOBEpKVLl8Q9CZScbOcRRVISezV.jpg",
+      "release_date": "2019-01-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.362,
+      "vote_count": 2459
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/1RDto0tLo8Fhq7OcwgDaM7nECb7.jpg",
+      "genre_ids": [
+        80,
+        18,
+        36
+      ],
+      "id": 398978,
+      "title": "The Irishman",
+      "original_language": "en",
+      "original_title": "The Irishman",
+      "overview": "Pennsylvania, 1956. Frank Sheeran, a war veteran of Irish origin who works as a truck driver, accidentally meets mobster Russell Bufalino. Once Frank becomes his trusted man, Bufalino sends him to Chicago with the task of helping Jimmy Hoffa, a powerful union leader related to organized crime, with whom Frank will maintain a close friendship for nearly twenty years.",
+      "popularity": 8.332,
+      "poster_path": "/mbm8k3GFhXS0ROd9AD1gqYbIFbM.jpg",
+      "release_date": "2019-11-01",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.576,
+      "vote_count": 7469
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/lqxxwTRk0l7CubY6JkJdhnwJEkn.jpg",
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "id": 331482,
+      "title": "Little Women",
+      "original_language": "en",
+      "original_title": "Little Women",
+      "overview": "Four sisters come of age in America in the aftermath of the Civil War.",
+      "popularity": 8.2341,
+      "poster_path": "/yn5ihODtZ7ofn8pDYfxCmxh8AXI.jpg",
+      "release_date": "2019-12-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.9,
+      "vote_count": 6802
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/cjRUhKyt2Jo3V1KNzc5tpPNfccG.jpg",
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "id": 320288,
+      "title": "Dark Phoenix",
+      "original_language": "en",
+      "original_title": "Dark Phoenix",
+      "overview": "The X-Men face their most formidable and powerful foe when one of their own, Jean Grey, starts to spiral out of control. During a rescue mission in outer space, Jean is nearly killed when she's hit by a mysterious cosmic force. Once she returns home, this force not only makes her infinitely more powerful, but far more unstable. The X-Men must now band together to save her soul and battle aliens that want to use Grey's new abilities to rule the galaxy.",
+      "popularity": 8.1217,
+      "poster_path": "/cCTJPelKGLhALq3r51A9uMonxKj.jpg",
+      "release_date": "2019-06-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.963,
+      "vote_count": 7047
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/spYx9XQFODuqEVoPpvaJI1ksAVt.jpg",
+      "genre_ids": [
+        28,
+        53,
+        18
+      ],
+      "id": 522938,
+      "title": "Rambo: Last Blood",
+      "original_language": "en",
+      "original_title": "Rambo: Last Blood",
+      "overview": "After fighting his demons for decades, John Rambo now lives in peace on his family ranch in Arizona, but his rest is interrupted when Gabriela, the granddaughter of his housekeeper Mar\u00eda, disappears after crossing the border into Mexico to meet her biological father. Rambo, who has become a true father figure for Gabriela over the years, undertakes a desperate and dangerous journey to find her.",
+      "popularity": 8.061,
+      "poster_path": "/kTQ3J8oTTKofAVLYnds2cHUz9KO.jpg",
+      "release_date": "2019-09-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.525,
+      "vote_count": 4196
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/yXybBEC45p84D0Ky7GmQQYrclVr.jpg",
+      "genre_ids": [
+        28,
+        12,
+        14
+      ],
+      "id": 447404,
+      "title": "Pok\u00e9mon Detective Pikachu",
+      "original_language": "en",
+      "original_title": "Pok\u00e9mon Detective Pikachu",
+      "overview": "In a world where people collect pocket-size monsters (Pok\u00e9mon) to do battle, a boy comes across an intelligent monster who seeks to be a detective.",
+      "popularity": 8.0109,
+      "poster_path": "/uhWvnFgg3BNlcUz0Re1HfQqIcCD.jpg",
+      "release_date": "2019-05-03",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.907,
+      "vote_count": 7323
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/bo5M1dW76b3QuRFcTL8KPmN6WYj.jpg",
+      "genre_ids": [
+        16,
+        12,
+        35,
+        10751
+      ],
+      "id": 454640,
+      "title": "The Angry Birds Movie 2",
+      "original_language": "en",
+      "original_title": "The Angry Birds Movie 2",
+      "overview": "Red, Chuck, Bomb and the rest of their feathered friends are surprised when a green pig suggests that they put aside their differences and unite to fight a common threat. Aggressive birds from an island covered in ice are planning to use an elaborate weapon to destroy the fowl and swine.",
+      "popularity": 7.9973,
+      "poster_path": "/fKk4bfnouKEY5iPzYDMcVmtgDEy.jpg",
+      "release_date": "2019-08-02",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.046,
+      "vote_count": 1869
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/27ZkYMWynuK2qiDP6awc3MsCaOs.jpg",
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "id": 527641,
+      "title": "Five Feet Apart",
+      "original_language": "en",
+      "original_title": "Five Feet Apart",
+      "overview": "Seventeen-year-old Stella spends most of her time in the hospital as a cystic fibrosis patient. Her life is full of routines, boundaries and self-control \u2014 all of which get put to the test when she meets Will, an impossibly charming teen who has the same illness. There's an instant flirtation, though restrictions dictate that they must maintain a safe distance between them. As their connection intensifies, so does the temptation to throw the rules out the window and embrace that attraction.",
+      "popularity": 7.7157,
+      "poster_path": "/kreTuJBkUjVWePRfhHZuYfhNE1T.jpg",
+      "release_date": "2019-03-14",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.215,
+      "vote_count": 5902
+    }
+  ],
+  "total_pages": 15,
+  "total_results": 290
+}

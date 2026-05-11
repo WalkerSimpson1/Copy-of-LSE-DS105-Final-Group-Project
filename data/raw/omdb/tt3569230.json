@@ -1,0 +1,40 @@
+{
+  "Title": "Legend",
+  "Year": "2015",
+  "Rated": "R",
+  "Released": "20 Nov 2015",
+  "Runtime": "132 min",
+  "Genre": "Biography, Crime, Drama",
+  "Director": "Brian Helgeland",
+  "Writer": "Brian Helgeland, John Pearson",
+  "Actors": "Tom Hardy, Emily Browning, Taron Egerton",
+  "Plot": "Identical twin gangsters Ronald and Reginald Kray terrorize London during the 1960s.",
+  "Language": "English",
+  "Country": "United Kingdom, France, United States",
+  "Awards": "6 wins & 12 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMjE0MjkyODQ3NF5BMl5BanBnXkFtZTgwNDM1OTk1NjE@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.9/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "60%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "55/100"
+    }
+  ],
+  "Metascore": "55",
+  "imdbRating": "6.9",
+  "imdbVotes": "218,527",
+  "imdbID": "tt3569230",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$1,872,994",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

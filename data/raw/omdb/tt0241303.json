@@ -1,0 +1,40 @@
+{
+  "Title": "Chocolat",
+  "Year": "2000",
+  "Rated": "PG-13",
+  "Released": "19 Jan 2001",
+  "Runtime": "121 min",
+  "Genre": "Drama, Romance",
+  "Director": "Lasse Hallstr\u00f6m",
+  "Writer": "Joanne Harris, Robert Nelson Jacobs",
+  "Actors": "Juliette Binoche, Johnny Depp, Judi Dench",
+  "Plot": "Single mother Vianne Rocher and her young daughter arrive in a rural French town in the winter of 1959, and open an unusual chocolate shop that disrupts the moral fiber of the strictly Catholic townsfolk and mayor.",
+  "Language": "English, French",
+  "Country": "United Kingdom, United States",
+  "Awards": "Nominated for 5 Oscars. 7 wins & 35 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNGIwYzczYWItZmI5Yi00M2JiLTg4M2EtNzFhNjUzZTRjNmRhXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.2/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "63%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "64/100"
+    }
+  ],
+  "Metascore": "64",
+  "imdbRating": "7.2",
+  "imdbVotes": "209,154",
+  "imdbID": "tt0241303",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$71,509,363",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

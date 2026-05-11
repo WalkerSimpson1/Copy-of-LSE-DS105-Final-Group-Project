@@ -1,0 +1,40 @@
+{
+  "Title": "Smile 2",
+  "Year": "2024",
+  "Rated": "R",
+  "Released": "18 Oct 2024",
+  "Runtime": "127 min",
+  "Genre": "Horror, Mystery, Thriller",
+  "Director": "Parker Finn",
+  "Writer": "Parker Finn",
+  "Actors": "Naomi Scott, Rosemarie DeWitt, Lukas Gage",
+  "Plot": "About to embark on a world tour, global pop sensation Skye Riley begins experiencing increasingly terrifying and inexplicable events. Overwhelmed by the escalating horrors and the pressures of fame, Skye is forced to face her past.",
+  "Language": "English",
+  "Country": "United States, Canada",
+  "Awards": "5 wins & 17 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYTg5OTMyMGMtYzMwNC00NDMyLWE0OGUtMTQ1ODcwM2FjOTM4XkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.7/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "86%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "67/100"
+    }
+  ],
+  "Metascore": "67",
+  "imdbRating": "6.7",
+  "imdbVotes": "133,105",
+  "imdbID": "tt29268110",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$69,012,586",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

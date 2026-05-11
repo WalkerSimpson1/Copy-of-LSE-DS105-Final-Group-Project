@@ -1,0 +1,36 @@
+{
+  "Title": "Terrifier",
+  "Year": "2016",
+  "Rated": "Unrated",
+  "Released": "27 Mar 2018",
+  "Runtime": "85 min",
+  "Genre": "Horror",
+  "Director": "Damien Leone",
+  "Writer": "Damien Leone",
+  "Actors": "Jenna Kanell, Samantha Scaffidi, David Howard Thornton",
+  "Plot": "A maniac named Art the Clown terrorizes two friends on Halloween and everyone who gets in his way.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "1 win & 5 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BN2M5MzJlYzctNmZhOC00MTFmLWIxZmUtN2I4NzY5MTlmNDdmXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "5.5/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "63%"
+    }
+  ],
+  "Metascore": "N/A",
+  "imdbRating": "5.5",
+  "imdbVotes": "90,234",
+  "imdbID": "tt4281724",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$339,946",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

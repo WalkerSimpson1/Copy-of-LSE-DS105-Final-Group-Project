@@ -1,0 +1,40 @@
+{
+  "Title": "Wreck-It Ralph",
+  "Year": "2012",
+  "Rated": "PG",
+  "Released": "02 Nov 2012",
+  "Runtime": "101 min",
+  "Genre": "Animation, Adventure, Comedy",
+  "Director": "Rich Moore",
+  "Writer": "Rich Moore, Phil Johnston, Jim Reardon",
+  "Actors": "John C. Reilly, Jack McBrayer, Jane Lynch",
+  "Plot": "Ralph is tired of playing the role of a bad guy and embarks on a journey to become a video game hero. But he accidentally lets loose a deadly enemy that threatens the entire arcade.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "Nominated for 1 Oscar. 33 wins & 42 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNzMxNTExOTkyMF5BMl5BanBnXkFtZTcwMzEyNDc0OA@@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.7/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "87%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "72/100"
+    }
+  ],
+  "Metascore": "72",
+  "imdbRating": "7.7",
+  "imdbVotes": "494,419",
+  "imdbID": "tt1772341",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$189,422,889",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

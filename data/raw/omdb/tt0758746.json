@@ -1,0 +1,40 @@
+{
+  "Title": "Friday the 13th",
+  "Year": "2009",
+  "Rated": "R",
+  "Released": "13 Feb 2009",
+  "Runtime": "97 min",
+  "Genre": "Horror, Mystery, Thriller",
+  "Director": "Marcus Nispel",
+  "Writer": "Victor Miller, Damian Shannon, Mark Swift",
+  "Actors": "Jared Padalecki, Amanda Righetti, Derek Mears",
+  "Plot": "A group of young adults visit a boarded up campsite named Crystal Lake where they soon encounter the mysterious Jason Voorhees and his deadly intentions.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "2 wins & 5 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNTg1YzcwZDgtZmUzYi00NGI0LTlhN2YtNGMxZTI5MDc3ZmMyXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "5.5/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "26%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "34/100"
+    }
+  ],
+  "Metascore": "34",
+  "imdbRating": "5.5",
+  "imdbVotes": "125,807",
+  "imdbID": "tt0758746",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$65,002,019",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

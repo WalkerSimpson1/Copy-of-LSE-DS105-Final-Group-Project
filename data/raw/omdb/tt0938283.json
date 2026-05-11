@@ -1,0 +1,40 @@
+{
+  "Title": "The Last Airbender",
+  "Year": "2010",
+  "Rated": "PG",
+  "Released": "01 Jul 2010",
+  "Runtime": "103 min",
+  "Genre": "Action, Adventure, Family",
+  "Director": "M. Night Shyamalan",
+  "Writer": "M. Night Shyamalan",
+  "Actors": "Noah Ringer, Nicola Peltz Beckham, Jackson Rathbone",
+  "Plot": "Aang, a young successor to a long line of Avatars, must master all four elements and stop the Fire Nation from enslaving the Water Tribes and the Earth Kingdom.",
+  "Language": "English",
+  "Country": "United States, United Kingdom, Canada, Denmark, Vietnam",
+  "Awards": "8 wins & 12 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BOGEwNDlmZDQtMjA0My00NWMwLWJkNTAtODk2MGVjODBlNWFjXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "3.9/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "5%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "20/100"
+    }
+  ],
+  "Metascore": "20",
+  "imdbRating": "3.9",
+  "imdbVotes": "180,350",
+  "imdbID": "tt0938283",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$131,772,187",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

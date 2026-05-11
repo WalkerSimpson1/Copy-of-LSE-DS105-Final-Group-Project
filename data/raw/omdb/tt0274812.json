@@ -1,0 +1,40 @@
+{
+  "Title": "Secretary",
+  "Year": "2002",
+  "Rated": "R",
+  "Released": "11 Oct 2002",
+  "Runtime": "107 min",
+  "Genre": "Comedy, Drama, Romance",
+  "Director": "Steven Shainberg",
+  "Writer": "Erin Cressida Wilson, Mary Gaitskill, Steven Shainberg",
+  "Actors": "James Spader, Maggie Gyllenhaal, Jeremy Davies",
+  "Plot": "A timid young woman starts working for a demanding lawyer and finds a new way to deal with her self-harming urges.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "15 wins & 26 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMjA5ODIzMTQ4M15BMl5BanBnXkFtZTYwMDgwNDA3._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.9/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "78%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "63/100"
+    }
+  ],
+  "Metascore": "63",
+  "imdbRating": "6.9",
+  "imdbVotes": "108,541",
+  "imdbID": "tt0274812",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$4,059,680",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

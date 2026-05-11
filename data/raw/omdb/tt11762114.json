@@ -1,0 +1,40 @@
+{
+  "Title": "Mean Girls",
+  "Year": "2024",
+  "Rated": "PG-13",
+  "Released": "12 Jan 2024",
+  "Runtime": "112 min",
+  "Genre": "Comedy, Musical",
+  "Director": "Samantha Jayne, Arturo Perez Jr.",
+  "Writer": "Tina Fey, Rosalind Wiseman",
+  "Actors": "Angourie Rice, Rene\u00e9 Rapp, Auli'i Cravalho",
+  "Plot": "Cady Heron is a hit with the Plastics, an A-list girl clique at her new school. But everything changes when she makes the mistake of falling for Aaron Samuels, the ex-boyfriend of alpha Plastic Regina George.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "1 win & 5 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYzlhMTkxZWMtYzQwNi00OWI4LWI2ZGQtOWQ0OGM4NDlkYTdiXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "5.5/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "68%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "58/100"
+    }
+  ],
+  "Metascore": "58",
+  "imdbRating": "5.5",
+  "imdbVotes": "40,605",
+  "imdbID": "tt11762114",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$72,581,770",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

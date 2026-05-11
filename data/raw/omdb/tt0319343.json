@@ -1,0 +1,40 @@
+{
+  "Title": "Elf",
+  "Year": "2003",
+  "Rated": "PG",
+  "Released": "07 Nov 2003",
+  "Runtime": "97 min",
+  "Genre": "Adventure, Comedy, Family",
+  "Director": "Jon Favreau",
+  "Writer": "David Berenbaum",
+  "Actors": "Will Ferrell, James Caan, Bob Newhart",
+  "Plot": "A man raised by Santa's elves travels from the North Pole to New York City to meet his biological father, who doesn't know he exists and is in desperate need of some Christmas spirit.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "2 wins & 9 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNDQ0ZWE2NzgtNGNhMC00MDIwLWI1MjUtYjYxZGRiM2UyYTQzXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.1/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "85%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "66/100"
+    }
+  ],
+  "Metascore": "66",
+  "imdbRating": "7.1",
+  "imdbVotes": "345,306",
+  "imdbID": "tt0319343",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$179,757,261",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

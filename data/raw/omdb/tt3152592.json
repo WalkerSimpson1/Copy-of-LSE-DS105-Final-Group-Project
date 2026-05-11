@@ -1,0 +1,40 @@
+{
+  "Title": "Scoob!",
+  "Year": "2020",
+  "Rated": "PG",
+  "Released": "15 May 2020",
+  "Runtime": "93 min",
+  "Genre": "Animation, Adventure, Comedy",
+  "Director": "Tony Cervone",
+  "Writer": "Adam Sztykiel, Jack C. Donaldson, Derek Elliott",
+  "Actors": "Will Forte, Mark Wahlberg, Jason Isaacs",
+  "Plot": "Scooby and the gang face their most challenging mystery ever: a plot to unleash the ghost dog Cerberus upon the world. As they race to stop this dogpocalypse, the gang discovers that Scooby has an epic destiny greater than anyone ...",
+  "Language": "English",
+  "Country": "United States, Canada",
+  "Awards": "3 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNzUzMDk2ZDQtNWQ2ZC00NmQ0LTg2ODItZDc0MjA3YzVhNTE5XkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "5.6/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "48%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "43/100"
+    }
+  ],
+  "Metascore": "43",
+  "imdbRating": "5.6",
+  "imdbVotes": "32,545",
+  "imdbID": "tt3152592",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$2,188,425",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

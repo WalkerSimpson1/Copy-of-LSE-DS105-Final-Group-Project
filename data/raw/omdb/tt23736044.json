@@ -1,0 +1,40 @@
+{
+  "Title": "Monster",
+  "Year": "2023",
+  "Rated": "PG-13",
+  "Released": "22 Nov 2023",
+  "Runtime": "127 min",
+  "Genre": "Drama, Mystery, Thriller",
+  "Director": "Hirokazu Koreeda",
+  "Writer": "Y\u00fbji Sakamoto",
+  "Actors": "Sakura And\u00f4, Eita Nagayama, Soya Kurokawa",
+  "Plot": "A mother demands answers from her son's teacher when her son begins acting strangely.",
+  "Language": "Japanese, English",
+  "Country": "Japan",
+  "Awards": "11 wins & 41 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMGJjYzVhYjEtNWYwMy00YTk5LWExMjYtNTdjODMyZTU3MzQwXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.8/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "97%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "79/100"
+    }
+  ],
+  "Metascore": "79",
+  "imdbRating": "7.8",
+  "imdbVotes": "40,489",
+  "imdbID": "tt23736044",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$434,585",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

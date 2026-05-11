@@ -1,0 +1,40 @@
+{
+  "Title": "The Cabin in the Woods",
+  "Year": "2012",
+  "Rated": "R",
+  "Released": "13 Apr 2012",
+  "Runtime": "95 min",
+  "Genre": "Horror, Mystery, Thriller",
+  "Director": "Drew Goddard",
+  "Writer": "Joss Whedon, Drew Goddard",
+  "Actors": "Kristen Connolly, Chris Hemsworth, Anna Hutchison",
+  "Plot": "Five teens visit a remote cabin and explore its cellar, finding strange items. When Dana reads from a book there, she unleashes zombie killers. But the situation is more complex than it appears.",
+  "Language": "English, Japanese",
+  "Country": "Canada, United States",
+  "Awards": "20 wins & 34 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNTUxNzYyMjg2N15BMl5BanBnXkFtZTcwMTExNzExNw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.0/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "92%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "72/100"
+    }
+  ],
+  "Metascore": "72",
+  "imdbRating": "7.0",
+  "imdbVotes": "489,310",
+  "imdbID": "tt1259521",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$42,073,277",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

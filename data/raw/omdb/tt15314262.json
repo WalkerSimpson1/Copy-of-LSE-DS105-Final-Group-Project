@@ -1,0 +1,40 @@
+{
+  "Title": "The Beekeeper",
+  "Year": "2024",
+  "Rated": "R",
+  "Released": "12 Jan 2024",
+  "Runtime": "105 min",
+  "Genre": "Action, Crime, Thriller",
+  "Director": "David Ayer",
+  "Writer": "Kurt Wimmer",
+  "Actors": "Jason Statham, Emmy Raver-Lampman, Bobby Naderi",
+  "Plot": "A former operative of a powerful organization embarks on a brutal campaign for vengeance.",
+  "Language": "English, Japanese, Spanish",
+  "Country": "United Kingdom, United States",
+  "Awards": "1 win & 6 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNzg3YjVmZGYtOTc5MC00MDdiLTllOTYtZWQ0ODQ1MmMyNTExXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.3/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "71%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "53/100"
+    }
+  ],
+  "Metascore": "53",
+  "imdbRating": "6.3",
+  "imdbVotes": "179,196",
+  "imdbID": "tt15314262",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$66,220,535",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

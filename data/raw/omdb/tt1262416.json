@@ -1,0 +1,40 @@
+{
+  "Title": "Scream 4",
+  "Year": "2011",
+  "Rated": "R",
+  "Released": "15 Apr 2011",
+  "Runtime": "111 min",
+  "Genre": "Horror, Mystery",
+  "Director": "Wes Craven",
+  "Writer": "Kevin Williamson",
+  "Actors": "Neve Campbell, Courteney Cox, David Arquette",
+  "Plot": "Ten years after the original Woodsboro murders, one of the survivors returns home to promote their new book about surviving trauma, only for a new Ghostface killer to emerge, targeting a new group of teens.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "1 win & 6 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTk5OTcxNTUyNF5BMl5BanBnXkFtZTcwMDczMzE0NA@@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.2/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "61%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "52/100"
+    }
+  ],
+  "Metascore": "52",
+  "imdbRating": "6.2",
+  "imdbVotes": "187,316",
+  "imdbID": "tt1262416",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$38,180,928",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

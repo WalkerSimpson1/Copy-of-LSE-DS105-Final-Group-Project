@@ -1,0 +1,422 @@
+{
+  "page": 2,
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg",
+      "genre_ids": [
+        28,
+        878,
+        12
+      ],
+      "id": 786892,
+      "title": "Furiosa: A Mad Max Saga",
+      "original_language": "en",
+      "original_title": "Furiosa: A Mad Max Saga",
+      "overview": "As the world falls, young Furiosa is snatched from the Green Place of Many Mothers into the hands of a great biker horde led by the warlord Dementus. Sweeping through the wasteland, they encounter the citadel presided over by Immortan Joe. The two tyrants wage war for dominance, and Furiosa must survive many trials as she puts together the means to find her way home.",
+      "popularity": 14.7555,
+      "poster_path": "/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
+      "release_date": "2024-05-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.5,
+      "vote_count": 4820
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/fypydCipcWDKDTTCoPucBsdGYXW.jpg",
+      "genre_ids": [
+        878,
+        12,
+        28
+      ],
+      "id": 653346,
+      "title": "Kingdom of the Planet of the Apes",
+      "original_language": "en",
+      "original_title": "Kingdom of the Planet of the Apes",
+      "overview": "Several generations following Caesar's reign, apes \u2013 now the dominant species \u2013 live harmoniously while humans have been reduced to living in the shadows. As a new tyrannical ape leader builds his empire, one young ape undertakes a harrowing journey that will cause him to question all he's known about the past and to make choices that will define a future for apes and humans alike.",
+      "popularity": 14.5992,
+      "poster_path": "/gKkl37BQuKTanygYQG1pyYgLVgf.jpg",
+      "release_date": "2024-05-08",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.052,
+      "vote_count": 4223
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6ToGkmqn0KG0UGGGUAC1Ww0e5CM.jpg",
+      "genre_ids": [
+        80,
+        27,
+        9648
+      ],
+      "id": 1226578,
+      "title": "Longlegs",
+      "original_language": "en",
+      "original_title": "Longlegs",
+      "overview": "FBI Agent Lee Harker is a gifted new recruit assigned to the unsolved case of an elusive serial killer. As the case takes complex turns, unearthing evidence of the occult, Harker discovers a personal connection to the merciless killer and must race against time to stop him before he claims the lives of another innocent family.",
+      "popularity": 14.4141,
+      "poster_path": "/1EwNyiiNFd863H4e8nWEzutnZD7.jpg",
+      "release_date": "2024-07-10",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.529,
+      "vote_count": 2612
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/4hvK1uenpT7VVClzoNqXanvgdjX.jpg",
+      "genre_ids": [
+        28,
+        12,
+        18
+      ],
+      "id": 558449,
+      "title": "Gladiator II",
+      "original_language": "en",
+      "original_title": "Gladiator II",
+      "overview": "Years after witnessing the death of the revered hero Maximus at the hands of his uncle, Lucius is forced to enter the Colosseum after his home is conquered by the tyrannical Emperors who now lead Rome with an iron fist. With rage in his heart and the future of the Empire at stake, Lucius must look to his past to find strength and honor to return the glory of Rome to its people.",
+      "popularity": 14.0767,
+      "poster_path": "/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg",
+      "release_date": "2024-11-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.614,
+      "vote_count": 4370
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/eZzNdjNDvaSoyywy9ICg2UmFwul.jpg",
+      "genre_ids": [
+        18,
+        53
+      ],
+      "id": 974576,
+      "title": "Conclave",
+      "original_language": "en",
+      "original_title": "Conclave",
+      "overview": "After the unexpected death of the Pope, Cardinal Lawrence is tasked with managing the covert and ancient ritual of electing a new one. Sequestered in the Vatican with the Catholic Church\u2019s most powerful leaders until the process is complete, Lawrence finds himself at the center of a conspiracy that could lead to its downfall.",
+      "popularity": 13.9237,
+      "poster_path": "/vYEyxF1UT779RiEalpMjUT6kfdf.jpg",
+      "release_date": "2024-10-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.185,
+      "vote_count": 3360
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/1w8kutrRucTd3wlYyu5QlUDMiG1.jpg",
+      "genre_ids": [
+        12,
+        10751,
+        16
+      ],
+      "id": 762509,
+      "title": "Mufasa: The Lion King",
+      "original_language": "en",
+      "original_title": "Mufasa: The Lion King",
+      "overview": "Mufasa, a cub lost and alone, meets a sympathetic lion named Taka, the heir to a royal bloodline. The chance meeting sets in motion an expansive journey of a group of misfits searching for their destiny.",
+      "popularity": 13.8841,
+      "poster_path": "/jbOSUAWMGzGL1L4EaUF8K6zYFo7.jpg",
+      "release_date": "2024-12-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.304,
+      "vote_count": 2634
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/3q01ACG0MWm0DekhvkPFCXyPZSu.jpg",
+      "genre_ids": [
+        28,
+        35,
+        80
+      ],
+      "id": 573435,
+      "title": "Bad Boys: Ride or Die",
+      "original_language": "en",
+      "original_title": "Bad Boys: Ride or Die",
+      "overview": "After their late former Captain is framed, Lowrey and Burnett try to clear his name, only to end up on the run themselves.",
+      "popularity": 13.8751,
+      "poster_path": "/oGythE98MYleE6mZlGs5oBGkux1.jpg",
+      "release_date": "2024-06-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.323,
+      "vote_count": 3309
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/qvyOfwTC3qdbzkqdXWSSEMHtjBZ.jpg",
+      "genre_ids": [
+        18,
+        35,
+        10749
+      ],
+      "id": 1064213,
+      "title": "Anora",
+      "original_language": "en",
+      "original_title": "Anora",
+      "overview": "A young sex worker from Brooklyn gets her chance at a Cinderella story when she meets and impulsively marries the son of an oligarch. Once the news reaches Russia, her fairytale is threatened as his parents set out to get the marriage annulled.",
+      "popularity": 13.1911,
+      "poster_path": "/oN0o3owobFjePDc5vMdLRAd0jkd.jpg",
+      "release_date": "2024-10-14",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.063,
+      "vote_count": 3109
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/H5HjE7Xb9N09rbWn1zBfxgI8uz.jpg",
+      "genre_ids": [
+        28,
+        35,
+        10749
+      ],
+      "id": 746036,
+      "title": "The Fall Guy",
+      "original_language": "en",
+      "original_title": "The Fall Guy",
+      "overview": "Fresh off an almost career-ending accident, stuntman Colt Seavers has to track down a missing movie star, solve a conspiracy and try to win back the love of his life while still doing his day job.",
+      "popularity": 12.8309,
+      "poster_path": "/e7olqFmzcIX5c23kX4zSmLPJi8c.jpg",
+      "release_date": "2024-04-24",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.958,
+      "vote_count": 3697
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/iR79ciqhtaZ9BE7YFA1HpCHQgX4.jpg",
+      "genre_ids": [
+        27,
+        9648,
+        10402
+      ],
+      "id": 1100782,
+      "title": "Smile 2",
+      "original_language": "en",
+      "original_title": "Smile 2",
+      "overview": "About to embark on a new world tour, global pop sensation Skye Riley begins experiencing increasingly terrifying and inexplicable events. Overwhelmed by the escalating horrors and the pressures of fame, Skye is forced to face her dark past to regain control of her life before it spirals out of control.",
+      "popularity": 12.3679,
+      "poster_path": "/ht8Uv9QPv9y7K0RvUyJIaXOZTfd.jpg",
+      "release_date": "2024-10-16",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.586,
+      "vote_count": 2127
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/co7oxvpWxgd6FZU24DnljDDHYQA.jpg",
+      "genre_ids": [
+        878,
+        27,
+        53
+      ],
+      "id": 1064028,
+      "title": "Subservience",
+      "original_language": "en",
+      "original_title": "Subservience",
+      "overview": "With his wife out sick, a struggling father brings home a lifelike AI, only to have his self-aware new help want everything her new family has to offer... Like the affection of her owner and she'll kill to get it.",
+      "popularity": 11.7837,
+      "poster_path": "/gBenxR01Uy0Ev9RTIw6dVBPoyQU.jpg",
+      "release_date": "2024-08-15",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.619,
+      "vote_count": 989
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/bHfGHipZ32Oec94FDJO4mWs3aZ5.jpg",
+      "genre_ids": [
+        27
+      ],
+      "id": 1034541,
+      "title": "Terrifier 3",
+      "original_language": "en",
+      "original_title": "Terrifier 3",
+      "overview": "Five years after surviving Art the Clown's Halloween massacre, Sienna and Jonathan are still struggling to rebuild their shattered lives. As the holiday season approaches, they try to embrace the Christmas spirit and leave the horrors of the past behind. But just when they think they're safe, Art returns, determined to turn their holiday cheer into a new nightmare. The festive season quickly unravels as Art unleashes his twisted brand of terror, proving that no holiday is safe.",
+      "popularity": 11.6368,
+      "poster_path": "/ju10W5gl3PPK3b7TjEmVOZap51I.jpg",
+      "release_date": "2024-10-09",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.784,
+      "vote_count": 1929
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/accTIUygtg24TM7wT7uQMMdvYUW.jpg",
+      "genre_ids": [
+        35
+      ],
+      "id": 673593,
+      "title": "Mean Girls",
+      "original_language": "en",
+      "original_title": "Mean Girls",
+      "overview": "New student Cady Heron is welcomed into the top of the social food chain by the elite group of popular girls called \u2018The Plastics,\u2019 ruled by the conniving queen bee Regina George and her minions Gretchen and Karen. However, when Cady makes the major misstep of falling for Regina\u2019s ex-boyfriend Aaron Samuels, she finds herself prey in Regina\u2019s crosshairs. As Cady sets to take down the group\u2019s apex predator with the help of her outcast friends Janis and Damian, she must learn how to stay true to herself while navigating the most cutthroat jungle of all: high school.",
+      "popularity": 11.3376,
+      "poster_path": "/fbbj3viSUDEGT1fFFMNpHP1iUjw.jpg",
+      "release_date": "2024-01-10",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.88,
+      "vote_count": 717
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/kF8ljC7Y4p1UsmKBi2LxelZpqw.jpg",
+      "genre_ids": [
+        35,
+        14,
+        27
+      ],
+      "id": 917496,
+      "title": "Beetlejuice Beetlejuice",
+      "original_language": "en",
+      "original_title": "Beetlejuice Beetlejuice",
+      "overview": "After a family tragedy, three generations of the Deetz family return home to Winter River. Still haunted by Betelgeuse, Lydia's life is turned upside down when her teenage daughter, Astrid, accidentally opens the portal to the Afterlife.",
+      "popularity": 11.3317,
+      "poster_path": "/kKgQzkUCnQmeTPkyIwHly2t6ZFI.jpg",
+      "release_date": "2024-09-04",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.934,
+      "vote_count": 3090
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/cMfokHWle5lfCreoV08cbmkKv6G.jpg",
+      "genre_ids": [
+        16,
+        878,
+        12,
+        10751
+      ],
+      "id": 698687,
+      "title": "Transformers One",
+      "original_language": "en",
+      "original_title": "Transformers One",
+      "overview": "The untold origin story of Optimus Prime and Megatron, better known as sworn enemies, but once were friends bonded like brothers who changed the fate of Cybertron forever.",
+      "popularity": 10.9273,
+      "poster_path": "/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg",
+      "release_date": "2024-09-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.964,
+      "vote_count": 1596
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6XjMwQTvnICBz6TguiDKkDVHvgS.jpg",
+      "genre_ids": [
+        27,
+        878,
+        53
+      ],
+      "id": 762441,
+      "title": "A Quiet Place: Day One",
+      "original_language": "en",
+      "original_title": "A Quiet Place: Day One",
+      "overview": "As New York City is invaded by alien creatures who hunt by sound, a woman named Sam fights to survive with her cat.",
+      "popularity": 10.2212,
+      "poster_path": "/hU42CRk14JuPEdqZG3AWmagiPAP.jpg",
+      "release_date": "2024-06-26",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.65,
+      "vote_count": 3301
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/2gAStVyyv9C3BSEKhP0a1aM3Qy9.jpg",
+      "genre_ids": [
+        27,
+        14
+      ],
+      "id": 426063,
+      "title": "Nosferatu",
+      "original_language": "en",
+      "original_title": "Nosferatu",
+      "overview": "A gothic tale of obsession between a haunted young woman and the terrifying vampire infatuated with her, causing untold horror in its wake.",
+      "popularity": 10.1534,
+      "poster_path": "/5qGIxdEO841C0tdY8vOdLoRVrr0.jpg",
+      "release_date": "2024-12-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.708,
+      "vote_count": 3612
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/s7vWRjcfRVMW8tBIxhC3UhKxRoo.jpg",
+      "genre_ids": [
+        10749,
+        53
+      ],
+      "id": 1097549,
+      "title": "Babygirl",
+      "original_language": "en",
+      "original_title": "Babygirl",
+      "overview": "A high-powered CEO puts her career and family on the line when she begins a torrid affair with her much younger intern.",
+      "popularity": 9.7061,
+      "poster_path": "/ilwO6elz3mLV9CToT7C8pjVeKX0.jpg",
+      "release_date": "2024-12-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.697,
+      "vote_count": 1179
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/P82NAcEsLIYgQtrtn36tYsj41m.jpg",
+      "genre_ids": [
+        10751,
+        35,
+        12,
+        16
+      ],
+      "id": 748783,
+      "title": "The Garfield Movie",
+      "original_language": "en",
+      "original_title": "The Garfield Movie",
+      "overview": "Garfield, the world-famous, Monday-hating, lasagna-loving indoor cat, is about to have a wild outdoor adventure! After an unexpected reunion with his long-lost father \u2013 scruffy street cat Vic \u2013 Garfield and his canine friend Odie are forced from their perfectly pampered life into joining Vic in a hilarious, high-stakes heist.",
+      "popularity": 9.6416,
+      "poster_path": "/xYduFGuch9OwbCOEUiamml18ZoB.jpg",
+      "release_date": "2024-04-30",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.995,
+      "vote_count": 1427
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/en3GU5uGkKaYmSyetHV4csHHiH3.jpg",
+      "genre_ids": [
+        10752,
+        28,
+        18
+      ],
+      "id": 929590,
+      "title": "Civil War",
+      "original_language": "en",
+      "original_title": "Civil War",
+      "overview": "In the near future, a group of war journalists attempt to survive while reporting the truth as the United States stands on the brink of civil war.",
+      "popularity": 9.5445,
+      "poster_path": "/sh7Rg8Er3tFcN9BpKIPOMvALgZd.jpg",
+      "release_date": "2024-04-10",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.9,
+      "vote_count": 4285
+    }
+  ],
+  "total_pages": 9,
+  "total_results": 162
+}

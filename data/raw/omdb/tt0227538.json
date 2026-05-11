@@ -1,0 +1,40 @@
+{
+  "Title": "Spy Kids",
+  "Year": "2001",
+  "Rated": "PG",
+  "Released": "30 Mar 2001",
+  "Runtime": "88 min",
+  "Genre": "Action, Adventure, Comedy",
+  "Director": "Robert Rodriguez",
+  "Writer": "Robert Rodriguez",
+  "Actors": "Alexa PenaVega, Daryl Sabara, Antonio Banderas",
+  "Plot": "Two kids become spies in attempt to save their ex-spies parents from an evil mastermind. Armed with a bag of high tech gadgets, Carmen and Juni will bravely crisscross the globe on a mission to save their parents and maybe even th...",
+  "Language": "English, Spanish",
+  "Country": "United States",
+  "Awards": "3 wins & 10 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BZTQyNDA0ZDctZjFkMC00NDA1LWI3Y2QtOWY5OWE0NTQ2YzJjXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "5.6/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "92%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "71/100"
+    }
+  ],
+  "Metascore": "71",
+  "imdbRating": "5.6",
+  "imdbVotes": "131,798",
+  "imdbID": "tt0227538",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$112,719,001",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

@@ -1,0 +1,40 @@
+{
+  "Title": "Final Destination",
+  "Year": "2000",
+  "Rated": "R",
+  "Released": "17 Mar 2000",
+  "Runtime": "98 min",
+  "Genre": "Horror, Thriller",
+  "Director": "James Wong",
+  "Writer": "Glen Morgan, James Wong, Jeffrey Reddick",
+  "Actors": "Devon Sawa, Ali Larter, Kerr Smith",
+  "Plot": "After getting a premonition about a plane crash on his school trip, Alex, a student, saves a few of his classmates. However, their situation gets complicated when death starts chasing them.",
+  "Language": "English, French",
+  "Country": "United States, Canada",
+  "Awards": "3 wins & 5 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMjE1MjlmOWYtYzdjMS00OTgwLThjMDctZWU4N2FkZjgyNTJiXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.7/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "51%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "39/100"
+    }
+  ],
+  "Metascore": "39",
+  "imdbRating": "6.7",
+  "imdbVotes": "331,260",
+  "imdbID": "tt0195714",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$53,331,147",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

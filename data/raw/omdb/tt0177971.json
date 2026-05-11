@@ -1,0 +1,36 @@
+{
+  "Title": "The Perfect Storm",
+  "Year": "2000",
+  "Rated": "PG-13",
+  "Released": "30 Jun 2000",
+  "Runtime": "130 min",
+  "Genre": "Action, Adventure, Drama",
+  "Director": "Wolfgang Petersen",
+  "Writer": "Sebastian Junger, William D. Wittliff",
+  "Actors": "George Clooney, Mark Wahlberg, John C. Reilly",
+  "Plot": "An unusually intense storm pattern catches some commercial fishermen unaware and puts them in mortal danger.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "Nominated for 2 Oscars. 4 wins & 28 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BZmYyZjJiMTQtMzQyNi00ZjBkLTg4MjAtNWYxOWVlNmFlMGNhXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.5/10"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "59/100"
+    }
+  ],
+  "Metascore": "59",
+  "imdbRating": "6.5",
+  "imdbVotes": "186,840",
+  "imdbID": "tt0177971",
+  "Type": "movie",
+  "DVD": "02 Sep 2008",
+  "BoxOffice": "$182,618,434",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

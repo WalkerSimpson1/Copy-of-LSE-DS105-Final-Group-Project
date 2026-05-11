@@ -1,0 +1,40 @@
+{
+  "Title": "Peninsula",
+  "Year": "2020",
+  "Rated": "Not Rated",
+  "Released": "07 Aug 2020",
+  "Runtime": "116 min",
+  "Genre": "Action, Drama, Horror",
+  "Director": "Yeon Sang-ho",
+  "Writer": "Yeon Sang-ho, Ryu Yong-jae",
+  "Actors": "Gang Dong-won, Lee Jung-hyun, Lee Re",
+  "Plot": "A zombie virus has in the last four years spread to all South Korea. Four Koreans in Hong Kong sail through the blockade to Incheon for USD20,000,000 on a truck.",
+  "Language": "Korean, English, Cantonese",
+  "Country": "South Korea",
+  "Awards": "8 wins & 20 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNmQzODQyM2UtZjQyYy00ZTQ2LWExZDItYWU2ZGEwM2NjMmIzXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "5.5/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "55%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "51/100"
+    }
+  ],
+  "Metascore": "51",
+  "imdbRating": "5.5",
+  "imdbVotes": "42,670",
+  "imdbID": "tt8850222",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$1,231,407",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

@@ -1,0 +1,40 @@
+{
+  "Title": "The Legend of Zorro",
+  "Year": "2005",
+  "Rated": "PG",
+  "Released": "28 Oct 2005",
+  "Runtime": "129 min",
+  "Genre": "Action, Adventure, Drama",
+  "Director": "Martin Campbell",
+  "Writer": "Roberto Orci, Alex Kurtzman, Ted Elliott",
+  "Actors": "Antonio Banderas, Catherine Zeta-Jones, Rufus Sewell",
+  "Plot": "Despite trying to keep his swashbuckling to a minimum, a threat to California's pending statehood causes the adventure-loving Don Alejandro de la Vega and his wife, Elena, to take action.",
+  "Language": "English, Spanish",
+  "Country": "United States",
+  "Awards": "2 wins & 3 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BZjM3OGM3ZjYtYTA3YS00OTc5LWE0M2UtZTNiZjc2Yzg0ZTlhXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.0/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "27%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "47/100"
+    }
+  ],
+  "Metascore": "47",
+  "imdbRating": "6.0",
+  "imdbVotes": "112,175",
+  "imdbID": "tt0386140",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$46,464,023",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

@@ -1,0 +1,40 @@
+{
+  "Title": "Mr. Bean's Holiday",
+  "Year": "2007",
+  "Rated": "G",
+  "Released": "24 Aug 2007",
+  "Runtime": "90 min",
+  "Genre": "Comedy, Family",
+  "Director": "Steve Bendelack",
+  "Writer": "Rowan Atkinson, Richard Curtis, Simon McBurney",
+  "Actors": "Rowan Atkinson, Willem Dafoe, Steve Pemberton",
+  "Plot": "Mr. Bean wins a trip to Cannes where he unwittingly separates a young boy from his father and must help the two reunite. Along the way, he discovers the wonders of France, bicycling, and true love.",
+  "Language": "English, French, Spanish, Russian",
+  "Country": "United Kingdom, France, Germany, United States",
+  "Awards": "2 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BZTFlZTIxMzYtZTU4Ny00YjZiLTg0OGMtOTFmNmI1ZDVmODQ3XkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.4/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "50%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "56/100"
+    }
+  ],
+  "Metascore": "56",
+  "imdbRating": "6.4",
+  "imdbVotes": "140,247",
+  "imdbID": "tt0453451",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$33,302,167",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

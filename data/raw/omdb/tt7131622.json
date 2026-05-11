@@ -1,0 +1,40 @@
+{
+  "Title": "Once Upon a Time... in Hollywood",
+  "Year": "2019",
+  "Rated": "R",
+  "Released": "26 Jul 2019",
+  "Runtime": "161 min",
+  "Genre": "Comedy, Drama",
+  "Director": "Quentin Tarantino",
+  "Writer": "Quentin Tarantino",
+  "Actors": "Leonardo DiCaprio, Brad Pitt, Margot Robbie",
+  "Plot": "As Hollywood's Golden Age is winding down during the summer of 1969, television actor Rick Dalton and his stunt double Cliff Booth endeavor to achieve lasting success in Hollywood while meeting several colorful characters along th...",
+  "Language": "English, Italian, Spanish, German",
+  "Country": "United States, United Kingdom, China",
+  "Awards": "Won 2 Oscars. 148 wins & 378 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMzMzNmViNjYtN2ViNi00NDM3LWFlMmItNDYyMGIzY2EzZjE2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.6/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "86%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "84/100"
+    }
+  ],
+  "Metascore": "84",
+  "imdbRating": "7.6",
+  "imdbVotes": "959,546",
+  "imdbID": "tt7131622",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$142,502,728",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

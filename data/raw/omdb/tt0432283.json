@@ -1,0 +1,40 @@
+{
+  "Title": "Fantastic Mr. Fox",
+  "Year": "2009",
+  "Rated": "PG",
+  "Released": "25 Nov 2009",
+  "Runtime": "87 min",
+  "Genre": "Animation, Adventure, Comedy",
+  "Director": "Wes Anderson",
+  "Writer": "Roald Dahl, Wes Anderson, Noah Baumbach",
+  "Actors": "George Clooney, Meryl Streep, Bill Murray",
+  "Plot": "An urbane fox cannot resist returning to his farm raiding ways and then must help his community survive the farmers' retaliation.",
+  "Language": "English, French",
+  "Country": "United States, United Kingdom",
+  "Awards": "Nominated for 2 Oscars. 32 wins & 63 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYTA1ZTIxZDUtNGFjYS00YTc5LTgzNDMtZWNjYjBlMzI2OTk3XkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.9/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "93%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "83/100"
+    }
+  ],
+  "Metascore": "83",
+  "imdbRating": "7.9",
+  "imdbVotes": "296,911",
+  "imdbID": "tt0432283",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$21,002,919",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

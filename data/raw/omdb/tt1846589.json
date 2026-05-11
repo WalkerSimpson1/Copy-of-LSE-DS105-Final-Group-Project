@@ -1,0 +1,40 @@
+{
+  "Title": "Hunter Killer",
+  "Year": "2018",
+  "Rated": "R",
+  "Released": "26 Oct 2018",
+  "Runtime": "121 min",
+  "Genre": "Action, Thriller",
+  "Director": "Donovan Marsh",
+  "Writer": "Arne Schmidt, Jamie Moss, George Wallace",
+  "Actors": "Gerard Butler, Gary Oldman, Common",
+  "Plot": "An untested American submarine captain teams with U.S. Navy Seals to rescue the Russian president, who has been kidnapped by a rogue general.",
+  "Language": "English, Russian",
+  "Country": "United Kingdom, China, France, United States",
+  "Awards": "1 win total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMjgxODllMTMtMzk1My00NGIyLTk0OGItMTEwNDUxZWRmN2YwXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.6/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "38%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "43/100"
+    }
+  ],
+  "Metascore": "43",
+  "imdbRating": "6.6",
+  "imdbVotes": "79,706",
+  "imdbID": "tt1846589",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$15,767,460",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

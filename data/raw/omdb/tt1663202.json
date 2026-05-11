@@ -1,0 +1,40 @@
+{
+  "Title": "The Revenant",
+  "Year": "2016",
+  "Rated": "R",
+  "Released": "08 Jan 2016",
+  "Runtime": "156 min",
+  "Genre": "Action, Drama, Western",
+  "Director": "Alejandro G. I\u00f1\u00e1rritu",
+  "Writer": "Mark L. Smith, Alejandro G. I\u00f1\u00e1rritu, Michael Punke",
+  "Actors": "Leonardo DiCaprio, Tom Hardy, Will Poulter",
+  "Plot": "A frontiersman on a fur trading expedition in the 1820s fights for survival after being mauled by a bear and left for dead by members of his own hunting team.",
+  "Language": "English, Pawnee, French",
+  "Country": "United States, Hong Kong, Taiwan, Argentina",
+  "Awards": "Won 3 Oscars. 94 wins & 193 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BYTgwNmQzZDctMjNmOS00OTExLTkwM2UtNzJmOTJhODFjOTdlXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.0/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "78%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "76/100"
+    }
+  ],
+  "Metascore": "76",
+  "imdbRating": "8.0",
+  "imdbVotes": "947,792",
+  "imdbID": "tt1663202",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$184,247,394",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

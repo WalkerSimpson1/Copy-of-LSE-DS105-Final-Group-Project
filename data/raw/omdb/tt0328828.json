@@ -1,0 +1,40 @@
+{
+  "Title": "American Wedding",
+  "Year": "2003",
+  "Rated": "R",
+  "Released": "01 Aug 2003",
+  "Runtime": "96 min",
+  "Genre": "Comedy",
+  "Director": "Jesse Dylan",
+  "Writer": "Adam Herz",
+  "Actors": "Jason Biggs, Alyson Hannigan, Seann William Scott",
+  "Plot": "It's the wedding of Jim and Michelle and the gathering of their families and friends, including Jim's old friends from high school and Michelle's little sister.",
+  "Language": "English",
+  "Country": "United States, Germany",
+  "Awards": "3 wins & 6 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BOWZjMjdhODAtMzc3NS00ZWRiLThjMDEtMzUwMTY2MTI4ZjNmXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.3/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "53%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "43/100"
+    }
+  ],
+  "Metascore": "43",
+  "imdbRating": "6.3",
+  "imdbVotes": "227,772",
+  "imdbID": "tt0328828",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$104,565,114",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

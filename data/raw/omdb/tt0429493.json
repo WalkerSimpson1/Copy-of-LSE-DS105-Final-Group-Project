@@ -1,0 +1,40 @@
+{
+  "Title": "The A-Team",
+  "Year": "2010",
+  "Rated": "PG-13",
+  "Released": "11 Jun 2010",
+  "Runtime": "117 min",
+  "Genre": "Action, Adventure, Crime",
+  "Director": "Joe Carnahan",
+  "Writer": "Joe Carnahan, Brian Bloom, Skip Woods",
+  "Actors": "Liam Neeson, Bradley Cooper, Sharlto Copley",
+  "Plot": "A group of Iraq War veterans look to clear their name with the U.S. Military, who suspect the four men of committing a crime for which they were framed.",
+  "Language": "English, Spanish, French, Swahili, German",
+  "Country": "United States, United Kingdom",
+  "Awards": "2 wins & 4 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTc4ODc4NTQ1N15BMl5BanBnXkFtZTcwNDUxODUyMw@@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.7/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "48%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "47/100"
+    }
+  ],
+  "Metascore": "47",
+  "imdbRating": "6.7",
+  "imdbVotes": "274,752",
+  "imdbID": "tt0429493",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$77,222,099",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

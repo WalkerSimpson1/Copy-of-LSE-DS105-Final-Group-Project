@@ -1,0 +1,419 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "/5n417Ff5GXOGCOKj3ZLMRAxEP0o.jpg",
+      "genre_ids": [
+        18,
+        9648
+      ],
+      "id": 249397,
+      "title": "Nymphomaniac: Vol. II",
+      "original_language": "en",
+      "original_title": "Nymphomaniac: Vol. II",
+      "overview": "The continuation of Joe's sexually dictated life delves into the darker aspects of her adult life and what led to her being in Seligman's care.",
+      "popularity": 54.3962,
+      "poster_path": "/iLUNqgNKuWn667kXCKztSxYbT3k.jpg",
+      "release_date": "2013-12-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.707,
+      "vote_count": 3124
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6NQqojkmxGe3sxs9bNx6Mi9BuOd.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 184314,
+      "title": "Young & Beautiful",
+      "original_language": "fr",
+      "original_title": "Jeune & Jolie",
+      "overview": "Isabelle, a 17-year-old student, loses her virginity during a quick holiday romance. When she returns home, she begins a secret life as a prostitute for a year.",
+      "popularity": 36.4429,
+      "poster_path": "/4RSjzqKIqL5g2OxVIEZQ6ksP1MW.jpg",
+      "release_date": "2013-08-21",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.505,
+      "vote_count": 1315
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/7Nwnmyzrtd0FkcRyPqmdzTPppQa.jpg",
+      "genre_ids": [
+        80,
+        18,
+        35
+      ],
+      "id": 106646,
+      "title": "The Wolf of Wall Street",
+      "original_language": "en",
+      "original_title": "The Wolf of Wall Street",
+      "overview": "A New York stockbroker refuses to cooperate in a large securities fraud case involving corruption on Wall Street, corporate banking world and mob infiltration. Based on Jordan Belfort's autobiography.",
+      "popularity": 25.0972,
+      "poster_path": "/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg",
+      "release_date": "2013-12-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.0,
+      "vote_count": 25828
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/8tDhIbueuM4PK9b1q0Rshzgovee.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 258216,
+      "title": "Nymphomaniac: Vol. I",
+      "original_language": "en",
+      "original_title": "Nymphomaniac: Vol. I",
+      "overview": "A man named Seligman finds a fainted wounded woman in an alley and he brings her home. She tells him that her name is Joe and that she is nymphomaniac. Joe tells her life and sexual experiences with hundreds of men since she was a young teenager while Seligman tells about his hobbies, such as fly fishing, reading about Fibonacci numbers or listening to organ music.",
+      "popularity": 23.4827,
+      "poster_path": "/piikL8vRh3s1ysHGTIqaZpdjfNU.jpg",
+      "release_date": "2013-12-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.845,
+      "vote_count": 3629
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+      "genre_ids": [
+        16,
+        10751,
+        12,
+        14
+      ],
+      "id": 109445,
+      "title": "Frozen",
+      "original_language": "en",
+      "original_title": "Frozen",
+      "overview": "Young princess Anna of Arendelle dreams about finding true love at her sister Elsa\u2019s coronation. Fate takes her on a dangerous journey in an attempt to end the eternal winter that has fallen over the kingdom. She's accompanied by ice delivery man Kristoff, his reindeer Sven, and snowman Olaf. On an adventure where she will find out what friendship, courage, family, and true love really means.",
+      "popularity": 20.1303,
+      "poster_path": "/kgwjIb2JDHRhNk13lmSxiClFjVk.jpg",
+      "release_date": "2013-11-20",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.2,
+      "vote_count": 17521
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/iVped1djsF0tvGkvnHbzsE3ZPTF.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "id": 68721,
+      "title": "Iron Man 3",
+      "original_language": "en",
+      "original_title": "Iron Man 3",
+      "overview": "When Tony Stark's world is torn apart by a formidable terrorist called the Mandarin, he starts an odyssey of rebuilding and retribution.",
+      "popularity": 19.0399,
+      "poster_path": "/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg",
+      "release_date": "2013-04-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.931,
+      "vote_count": 23364
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/ecKQlAEG95k62SMGhvX83oEqANK.jpg",
+      "genre_ids": [
+        27,
+        53
+      ],
+      "id": 138843,
+      "title": "The Conjuring",
+      "original_language": "en",
+      "original_title": "The Conjuring",
+      "overview": "Paranormal investigators Ed and Lorraine Warren work to help a family terrorized by a dark presence in their farmhouse. Forced to confront a powerful entity, the Warrens find themselves caught in the most terrifying case of their lives.",
+      "popularity": 18.1341,
+      "poster_path": "/wVYREutTvI2tmxr6ujrHT704wGF.jpg",
+      "release_date": "2013-07-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.536,
+      "vote_count": 12652
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/31VpBgUX5O4Z3dn5ZbX8HLqoXH3.jpg",
+      "genre_ids": [
+        28,
+        27,
+        878,
+        53
+      ],
+      "id": 72190,
+      "title": "World War Z",
+      "original_language": "en",
+      "original_title": "World War Z",
+      "overview": "Life for former United Nations investigator Gerry Lane and his family seems content. Suddenly, the world is plagued by a mysterious infection turning whole human populations into rampaging mindless zombies. After barely escaping the chaos, Lane is persuaded to go on a mission to investigate this disease. What follows is a perilous trek around the world where Lane must brave horrific dangers and long odds to find answers before human civilization falls.",
+      "popularity": 17.2219,
+      "poster_path": "/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
+      "release_date": "2013-06-19",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.826,
+      "vote_count": 16462
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/9X7Im1YuBhyHYVD8r7CAONPJR5k.jpg",
+      "genre_ids": [
+        28,
+        878,
+        12
+      ],
+      "id": 68726,
+      "title": "Pacific Rim",
+      "original_language": "en",
+      "original_title": "Pacific Rim",
+      "overview": "Using massive piloted robots to combat the alien threat, earth's survivors take the fight to the invading alien force lurking in the depths of the Pacific Ocean. Nearly defenseless in the face of the relentless enemy, the forces of mankind have no choice but to turn to two unlikely heroes who now stand as earth's final hope against the mounting apocalypse.",
+      "popularity": 14.1702,
+      "poster_path": "/8wo4eN8dWKaKlxhSvBz19uvj8gA.jpg",
+      "release_date": "2013-07-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.92,
+      "vote_count": 13294
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/xEY0MV2jSQBz9iOJfCFvLTiPGMA.jpg",
+      "genre_ids": [
+        53,
+        80
+      ],
+      "id": 75656,
+      "title": "Now You See Me",
+      "original_language": "en",
+      "original_title": "Now You See Me",
+      "overview": "An FBI agent and an Interpol detective track a team of illusionists who pull off bank heists during their performances and reward their audiences with the money.",
+      "popularity": 14.1406,
+      "poster_path": "/tWsNYbrqy1p1w6K9zRk0mSchztT.jpg",
+      "release_date": "2013-05-29",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.331,
+      "vote_count": 16716
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/69EFgWWPFWbRNHmQgYdSnyJ94Ge.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "id": 49521,
+      "title": "Man of Steel",
+      "original_language": "en",
+      "original_title": "Man of Steel",
+      "overview": "A young boy learns that he has extraordinary powers and is not of this earth. As a young man, he journeys to discover where he came from and what he was sent here to do. But the hero in him must emerge if he is to save the world from annihilation and become the symbol of hope for all mankind.",
+      "popularity": 13.8653,
+      "poster_path": "/cB46TSg3kGjq2eVy5kVUhlpUa1H.jpg",
+      "release_date": "2013-06-12",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.643,
+      "vote_count": 16124
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/nG5zmbVeYlcDhckrPAe06fArywn.jpg",
+      "genre_ids": [
+        10749,
+        878,
+        18
+      ],
+      "id": 152601,
+      "title": "Her",
+      "original_language": "en",
+      "original_title": "Her",
+      "overview": "In the not so distant future, Theodore, a lonely writer, purchases a newly developed operating system designed to meet the user's every need. To Theodore's surprise, a romantic relationship develops between him and his operating system. This unconventional love story blends science fiction and romance in a sweet tale that explores the nature of love and the ways that technology isolates and connects us all.",
+      "popularity": 13.7618,
+      "poster_path": "/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg",
+      "release_date": "2013-12-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.839,
+      "vote_count": 15249
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/hwPnxzIgQFfXl5zP0Yh8bViCMzf.jpg",
+      "genre_ids": [
+        14,
+        12,
+        28
+      ],
+      "id": 57158,
+      "title": "The Hobbit: The Desolation of Smaug",
+      "original_language": "en",
+      "original_title": "The Hobbit: The Desolation of Smaug",
+      "overview": "The Dwarves, Bilbo and Gandalf have successfully escaped the Misty Mountains, and Bilbo has gained the One Ring. They all continue their journey to get their gold back from the Dragon, Smaug.",
+      "popularity": 13.152,
+      "poster_path": "/xQYiXsheRCDBA39DOrmaw1aSpbk.jpg",
+      "release_date": "2013-12-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.6,
+      "vote_count": 14141
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/5QEOy0QEpad9QsXeMxuGHPXMale.jpg",
+      "genre_ids": [
+        28,
+        12,
+        14
+      ],
+      "id": 76338,
+      "title": "Thor: The Dark World",
+      "original_language": "en",
+      "original_title": "Thor: The Dark World",
+      "overview": "Thor fights to restore order across the cosmos\u2026 but an ancient race led by the vengeful Malekith returns to plunge the universe back into darkness. Faced with an enemy that even Odin and Asgard cannot withstand, Thor must embark on his most perilous and personal journey yet, one that will reunite him with Jane Foster and force him to sacrifice everything to save us all.",
+      "popularity": 12.9075,
+      "poster_path": "/wp6OxE4poJ4G7c0U2ZIXasTSMR7.jpg",
+      "release_date": "2013-10-30",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.509,
+      "vote_count": 18276
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/n1ItmvzsDV5yLgDodSCLZpFlsP6.jpg",
+      "genre_ids": [
+        18,
+        53,
+        80
+      ],
+      "id": 146233,
+      "title": "Prisoners",
+      "original_language": "en",
+      "original_title": "Prisoners",
+      "overview": "Keller Dover is facing every parent\u2019s worst nightmare. His six-year-old daughter, Anna, is missing, together with her young friend, Joy, and as minutes turn to hours, panic sets in. The only lead is a dilapidated RV that had earlier been parked on their street.",
+      "popularity": 12.6844,
+      "poster_path": "/jsS3a3ep2KyBVmmiwaz3LvK49b1.jpg",
+      "release_date": "2013-09-19",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.103,
+      "vote_count": 12992
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/uD267eSiACfWLxp47t3gYymOQRj.jpg",
+      "genre_ids": [
+        16,
+        35,
+        10751
+      ],
+      "id": 93456,
+      "title": "Despicable Me 2",
+      "original_language": "en",
+      "original_title": "Despicable Me 2",
+      "overview": "Gru is recruited by the Anti-Villain League to help deal with a powerful new super criminal.",
+      "popularity": 11.7693,
+      "poster_path": "/5Fh4NdoEnCjCK9wLjdJ9DJNFl2b.jpg",
+      "release_date": "2013-06-26",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.944,
+      "vote_count": 11965
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/wFN8llYh215M8i2fqWAcPV8CSyL.jpg",
+      "genre_ids": [
+        16,
+        12,
+        10751,
+        35
+      ],
+      "id": 49519,
+      "title": "The Croods",
+      "original_language": "en",
+      "original_title": "The Croods",
+      "overview": "The prehistoric Croods family live in a particularly dangerous moment in time. Patriarch Grug, his mate Ugga, teenage daughter Eep, son Thunk, and feisty Gran gather food by day and huddle together in a cave at night. When a more evolved caveman named Guy arrives on the scene, Grug is distrustful, but it soon becomes apparent that Guy is correct about the impending destruction of their world.",
+      "popularity": 11.3885,
+      "poster_path": "/27zvjVOtOi5ped1HSlJKNsKXkFH.jpg",
+      "release_date": "2013-03-15",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.9,
+      "vote_count": 7509
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/90NFgsSsWMfOMwMw26x226bTW0v.jpg",
+      "genre_ids": [
+        35,
+        80
+      ],
+      "id": 138832,
+      "title": "We're the Millers",
+      "original_language": "en",
+      "original_title": "We're the Millers",
+      "overview": "A veteran pot dealer creates a fake family as part of his plan to move a huge shipment of weed into the U.S. from Mexico.",
+      "popularity": 11.1639,
+      "poster_path": "/qF2LJ0jwWrtXSuT4AFD5OS2IqaT.jpg",
+      "release_date": "2013-08-07",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.84,
+      "vote_count": 9424
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/259QYLcZEkTqwAZAWSC5GeSthaF.jpg",
+      "genre_ids": [
+        28,
+        53
+      ],
+      "id": 204082,
+      "title": "Homefront",
+      "original_language": "en",
+      "original_title": "Homefront",
+      "overview": "Phil Broker, a retired DEA agent, leads a quiet life with his daughter Maddy, until a school bullying incident draws them into a conflict with Morgan \u201cGator\u201d Bodine, a local crime boss.",
+      "popularity": 11.0694,
+      "poster_path": "/xcFLM44jgl015wLe7lWC1C1bEEM.jpg",
+      "release_date": "2013-11-12",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.936,
+      "vote_count": 3808
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6RDgtEBzjuF7W25DVziXRABchpX.jpg",
+      "genre_ids": [
+        27
+      ],
+      "id": 109428,
+      "title": "Evil Dead",
+      "original_language": "en",
+      "original_title": "Evil Dead",
+      "overview": "Mia, a drug addict, is determined to kick the habit. To that end, she asks her brother, David, his girlfriend, Natalie and their friends Olivia and Eric to accompany her to their family's remote forest cabin to help her through withdrawal. Eric finds a mysterious Book of the Dead at the cabin and reads aloud from it, awakening an ancient demon. All hell breaks loose when the malevolent entity possesses Mia.",
+      "popularity": 11.0449,
+      "poster_path": "/1gDV0Lm9y8ufIKzyf0h0GBgb9Zj.jpg",
+      "release_date": "2013-04-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.588,
+      "vote_count": 4987
+    }
+  ],
+  "total_pages": 15,
+  "total_results": 281
+}

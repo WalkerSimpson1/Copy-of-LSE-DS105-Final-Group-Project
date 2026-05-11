@@ -1,0 +1,836 @@
+imdb_id,title,release_date,release_year,original_language,country,director,runtime,rated,tmdb_rating,tmdb_votes,imdb_rating,imdb_votes,rotten_tomatoes_10,metascore_10,user_score,critic_score,user_critic_gap
+tt0213847,Malena,2000-10-27,2000,it,"Italy, United States",Giuseppe Tornatore,108,R,7.4,2495,7.4,123235,5.4,5.4,7.4,5.4,2.0
+tt0172495,Gladiator,2000-05-04,2000,en,"United States, United Kingdom, Malta, Morocco",Ridley Scott,155,R,8.2,20802,8.5,1844518,8.0,6.7,8.35,7.35,1.0
+tt0209144,Memento,2000-10-11,2000,en,United States,Christopher Nolan,113,R,8.177,16152,8.4,1432382,9.3,8.3,8.288499999999999,8.8,-0.5115000000000016
+tt0175142,Scary Movie,2000-07-07,2000,en,United States,Keenen Ivory Wayans,88,R,6.39,7712,6.3,319036,5.2,4.8,6.345,5.0,1.3449999999999998
+tt0144084,American Psycho,2000-04-13,2000,en,United States,Mary Harron,102,R,7.408,12220,7.6,827026,6.9,6.4,7.504,6.65,0.8539999999999992
+tt0120917,The Emperor's New Groove,2000-12-15,2000,en,"United States, Japan, France",Mark Dindal,78,G,7.558,7261,7.4,246493,8.6,7.0,7.479,7.8,-0.32099999999999973
+tt0208092,Snatch,2000-09-01,2000,en,"United Kingdom, United States",Guy Ritchie,102,R,7.821,9928,8.2,976126,7.4,5.5,8.0105,6.45,1.5605000000000002
+tt0118694,In the Mood for Love,2000-09-29,2000,cn,"Hong Kong, France",Wong Kar-Wai,98,PG,8.088,3233,8.0,184505,9.2,8.7,8.044,8.95,-0.9059999999999988
+tt0163978,The Beach,2000-02-03,2000,en,"United Kingdom, United States",Danny Boyle,119,R,6.483,4693,6.6,266041,2.1,4.3,6.541499999999999,3.2,3.341499999999999
+tt0160127,Charlie's Angels,2000-11-02,2000,en,"Germany, United States",McG,98,PG-13,5.853,4493,5.6,206779,6.8,5.2,5.7265,6.0,-0.2735000000000003
+tt0162222,Cast Away,2000-12-22,2000,en,United States,Robert Zemeckis,143,PG-13,7.661,12222,7.8,676631,8.8,7.4,7.730499999999999,8.100000000000001,-0.36950000000000216
+tt0134084,Scream 3,2000-02-04,2000,en,United States,Wes Craven,116,R,6.009,4023,5.7,178300,4.5,5.6,5.8545,5.05,0.8045
+tt0190332,"Crouching Tiger, Hidden Dragon",2000-07-06,2000,zh,"Taiwan, China, Hong Kong, United States",Ang Lee,120,PG-13,7.435,3544,7.9,293086,9.6,9.4,7.6675,9.5,-1.8324999999999996
+tt0195714,Final Destination,2000-03-17,2000,en,"United States, Canada",James Wong,98,R,6.6,6629,6.7,331260,5.1,3.9,6.65,4.5,2.1500000000000004
+tt0187393,The Patriot,2000-06-28,2000,en,"Germany, United States",Roland Emmerich,165,R,7.2,4274,7.2,305970,6.2,6.3,7.2,6.25,0.9500000000000002
+tt0190865,Vertical Limit,2000-12-08,2000,en,"Germany, United States",Martin Campbell,124,PG-13,5.993,1137,6.0,67868,4.9,4.8,5.9965,4.85,1.1465000000000005
+tt0266308,Battle Royale,2000-12-16,2000,ja,Japan,Kinji Fukasaku,114,Not Rated,7.27,3795,7.5,206168,9.0,8.1,7.385,8.55,-1.165000000000001
+tt0200550,Coyote Ugly,2000-07-30,2000,en,United States,David McNally,100,PG-13,6.263,2266,5.8,125922,2.3,2.7,6.031499999999999,2.5,3.5314999999999994
+tt0180093,Requiem for a Dream,2000-10-06,2000,en,United States,Darren Aronofsky,102,NC-17,8.012,10917,8.3,966708,8.0,7.1,8.156,7.55,0.6060000000000008
+tt0164052,Hollow Man,2000-08-04,2000,en,"Germany, United States",Paul Verhoeven,112,R,5.96,2754,5.9,144058,2.5,2.4,5.93,2.45,3.4799999999999995
+tt0120630,Chicken Run,2000-06-23,2000,en,"United Kingdom, France, United States","Peter Lord, Nick Park",84,G,6.84,5384,7.1,223786,9.7,8.8,6.97,9.25,-2.2800000000000002
+tt0170016,How the Grinch Stole Christmas,2000-11-17,2000,en,"Germany, United States",Ron Howard,104,PG,6.779,8249,6.4,331546,5.0,4.6,6.5895,4.8,1.7895000000000003
+tt0183505,"Me, Myself & Irene",2000-06-22,2000,en,United States,"Bobby Farrelly, Peter Farrelly",116,R,6.613,4220,6.6,263976,4.7,4.9,6.6065000000000005,4.800000000000001,1.8064999999999998
+tt0210945,Remember the Titans,2000-09-29,2000,en,United States,Boaz Yakin,113,PG,7.6,2918,7.8,246651,7.2,4.8,7.699999999999999,6.0,1.6999999999999993
+tt0138749,The Road to El Dorado,2000-03-31,2000,en,"United States, Canada, France","Bibo Bergeron, Don Paul, Jeffrey Katzenberg",89,PG,7.3,4023,6.9,118185,4.9,5.1,7.1,5.0,2.0999999999999996
+tt0217869,Unbreakable,2000-11-22,2000,en,United States,M. Night Shyamalan,106,PG-13,7.144,9892,7.3,465464,7.1,6.2,7.2219999999999995,6.65,0.5719999999999992
+tt0207201,What Women Want,2000-12-15,2000,en,United States,Nancy Meyers,127,PG-13,6.5,4361,6.5,236520,5.3,4.7,6.5,5.0,1.5
+tt0208003,Big Momma's House,2000-05-31,2000,en,"Germany, United States",Raja Gosnell,99,PG-13,5.817,2453,5.3,94730,3.1,3.3,5.5585,3.2,2.3585000000000003
+tt0212338,Meet the Parents,2000-10-06,2000,en,United States,Jay Roach,108,PG-13,6.7,6362,7.0,375598,8.5,7.3,6.85,7.9,-1.0500000000000007
+tt0187078,Gone in Sixty Seconds,2000-06-09,2000,en,United States,Dominic Sena,118,PG-13,6.457,4842,6.5,308693,2.5,3.5,6.4785,3.0,3.4785000000000004
+tt0161081,What Lies Beneath,2000-07-21,2000,en,United States,Robert Zemeckis,130,PG-13,6.4,2015,6.6,141301,4.9,5.1,6.5,5.0,1.5
+tt0241303,Chocolat,2000-12-22,2000,en,"United Kingdom, United States",Lasse Hallström,121,PG-13,6.973,3495,7.2,209154,6.3,6.4,7.0865,6.35,0.7365000000000004
+tt0120737,The Lord of the Rings: The Fellowship of the Ring,2001-12-18,2001,en,"New Zealand, United States",Peter Jackson,178,PG-13,8.432,27428,8.9,2203785,9.1,9.2,8.666,9.149999999999999,-0.4839999999999982
+tt0245429,Spirited Away,2001-07-20,2001,ja,"Japan, United States",Hayao Miyazaki,124,PG,8.534,18242,8.6,964088,9.6,9.6,8.567,9.6,-1.0329999999999995
+tt0126029,Shrek,2001-05-18,2001,en,United States,"Andrew Adamson, Vicky Jenson",90,PG,7.759,18652,7.9,803764,8.8,8.4,7.8295,8.600000000000001,-0.7705000000000011
+tt0241527,Harry Potter and the Philosopher's Stone,2001-11-16,2001,en,"United Kingdom, United States",Chris Columbus,152,PG,7.898,29464,7.7,944457,8.0,6.5,7.7989999999999995,7.25,0.5489999999999995
+tt0198781,"Monsters, Inc.",2001-11-01,2001,en,United States,"Pete Docter, David Silverman, Lee Unkrich",92,G,7.8,19692,8.1,1072549,9.6,7.9,7.949999999999999,8.75,-0.8000000000000007
+tt0209163,The Mummy Returns,2001-05-04,2001,en,"United States, Morocco, United Kingdom, Jordan",Stephen Sommers,130,PG-13,6.398,7630,6.4,362637,4.6,4.8,6.399,4.699999999999999,1.6990000000000007
+tt0240772,Ocean's Eleven,2001-12-07,2001,en,United States,Steven Soderbergh,116,PG-13,7.458,12488,7.7,668514,8.3,7.4,7.579000000000001,7.8500000000000005,-0.2709999999999999
+tt0265086,Black Hawk Down,2001-12-28,2001,en,"United States, United Kingdom",Ridley Scott,144,R,7.392,6329,7.7,454170,7.7,7.4,7.546,7.550000000000001,-0.004000000000000448
+tt0266915,Rush Hour 2,2001-08-03,2001,en,"United States, Hong Kong",Brett Ratner,90,PG-13,6.759,4565,6.7,256979,5.0,4.8,6.7295,4.9,1.8294999999999995
+tt0257106,Scary Movie 2,2001-07-04,2001,en,United States,Keenen Ivory Wayans,83,R,5.8,5119,5.4,190597,1.3,2.9,5.6,2.1,3.4999999999999996
+tt0211915,Amélie,2001-04-25,2001,fr,"France, Germany",Jean-Pierre Jeunet,122,R,7.919,12354,8.3,839094,9.0,7.0,8.1095,8.0,0.1095000000000006
+tt0268978,A Beautiful Mind,2001-12-14,2001,en,United States,Ron Howard,135,PG-13,7.855,11034,8.2,1052138,7.4,7.2,8.0275,7.300000000000001,0.7274999999999991
+tt0166924,Mulholland Drive,2001-06-06,2001,en,"France, United States",David Lynch,147,R,7.8,6998,7.9,415244,8.3,8.7,7.85,8.5,-0.6500000000000004
+tt0286112,Shaolin Soccer,2001-07-05,2001,cn,"Hong Kong, China",Stephen Chow,87,PG-13,7.153,2508,7.3,95575,8.9,6.8,7.2265,7.85,-0.6234999999999999
+tt0247638,The Princess Diaries,2001-08-03,2001,en,"United States, United Kingdom",Garry Marshall,115,G,6.961,5254,6.4,177641,4.9,5.2,6.6805,5.050000000000001,1.6304999999999996
+tt0250494,Legally Blonde,2001-07-13,2001,en,United States,Robert Luketic,96,PG-13,6.805,4513,6.5,277674,7.2,5.9,6.6525,6.550000000000001,0.10249999999999915
+tt0139654,Training Day,2001-10-05,2001,en,United States,Antoine Fuqua,122,R,7.519,6551,7.8,516062,7.4,7.1,7.6594999999999995,7.25,0.40949999999999953
+tt0246578,Donnie Darko,2001-01-19,2001,en,United States,Richard Kelly,113,R,7.8,13357,8.0,906192,8.8,8.8,7.9,8.8,-0.9000000000000004
+tt0254455,Sex and Lucía,2001-08-24,2001,es,"Spain, France",Julio Medem,128,TV-MA,6.669,623,7.0,40124,7.1,6.5,6.8345,6.8,0.03450000000000042
+tt0213149,Pearl Harbor,2001-05-21,2001,en,United States,Michael Bay,183,PG-13,6.9,6972,6.3,367857,2.4,4.4,6.6,3.4000000000000004,3.1999999999999993
+tt0252866,American Pie 2,2001-08-10,2001,en,United States,J.B. Rogers,108,R,6.251,5284,6.5,283386,5.1,4.3,6.375500000000001,4.699999999999999,1.6755000000000013
+tt0230600,The Others,2001-08-02,2001,en,"Spain, France, United States",Alejandro Amenábar,104,PG-13,7.617,7129,7.6,424115,8.4,7.4,7.608499999999999,7.9,-0.291500000000001
+tt0256103,Intimacy,2001-01-20,2001,en,"France, United Kingdom, Germany",Patrice Chéreau,119,Unrated,6.252,548,6.0,13626,6.6,6.9,6.1259999999999994,6.75,-0.6240000000000006
+tt0254686,The Piano Teacher,2001-09-05,2001,fr,"France, Austria, Germany",Michael Haneke,131,R,7.3,1267,7.5,78387,7.5,7.9,7.4,7.7,-0.2999999999999998
+tt0212720,A.I. Artificial Intelligence,2001-06-29,2001,en,United States,Steven Spielberg,146,PG-13,7.055,6628,7.2,337075,7.6,6.5,7.1274999999999995,7.05,0.07749999999999968
+tt0237534,Brotherhood of the Wolf,2001-01-31,2001,fr,France,Christophe Gans,142,R,6.723,1705,7.0,76333,7.4,5.7,6.8614999999999995,6.550000000000001,0.3114999999999988
+tt0218922,Original Sin,2001-05-08,2001,en,"United Kingdom, France, Mexico, United States",Michael Cristofer,116,R,6.133,898,6.0,62238,1.2,3.3,6.0665,2.25,3.8164999999999996
+tt0215750,Enemy at the Gates,2001-02-28,2001,en,"Ireland, United Kingdom, France, Germany, United States",Jean-Jacques Annaud,131,R,7.417,4010,7.5,291849,5.3,5.3,7.4585,5.3,2.1585
+tt0245574,Y Tu Mamá También,2001-06-08,2001,es,Mexico,Alfonso Cuarón,106,R,7.4,1737,7.7,136419,9.0,8.9,7.550000000000001,8.95,-1.3999999999999986
+tt0245674,Thir13en Ghosts,2001-10-25,2001,en,"Canada, United States",Steve Beck,91,R,6.286,2345,5.6,100519,1.9,3.0,5.943,2.45,3.4929999999999994
+tt0256380,Shallow Hal,2001-11-01,2001,en,"United States, Germany","Bobby Farrelly, Peter Farrelly",114,PG-13,6.167,3135,6.0,152718,4.9,4.8,6.0835,4.85,1.2335000000000003
+tt0216651,Vampire Hunter D: Bloodlust,2001-04-21,2001,ja,"Japan, Hong Kong, United States",Yoshiaki Kawajiri,103,R,7.672,788,7.7,40524,7.0,6.2,7.686,6.6,1.0860000000000003
+tt0133152,Planet of the Apes,2001-07-26,2001,en,United States,Tim Burton,120,PG-13,5.769,4398,5.7,241183,4.2,5.0,5.734500000000001,4.6,1.134500000000001
+tt0183790,A Knight's Tale,2001-05-11,2001,en,United States,Brian Helgeland,132,PG-13,6.873,3369,7.0,218004,5.9,5.6,6.9365000000000006,5.75,1.1865000000000006
+tt0277371,Not Another Teen Movie,2001-12-07,2001,en,United States,Joel Gallen,89,R,5.812,2278,5.8,123556,3.2,3.2,5.806,3.2,2.606
+tt0295701,xXx,2002-08-09,2002,en,United States,Rob Cohen,124,PG-13,5.986,4880,5.9,192071,4.8,4.8,5.943,4.8,1.1429999999999998
+tt0274812,Secretary,2002-09-20,2002,en,United States,Steven Shainberg,107,R,6.79,1885,6.9,108541,7.8,6.3,6.845000000000001,7.05,-0.20499999999999918
+tt0290673,Irreversible,2002-05-22,2002,fr,France,Gaspar Noé,97,Not Rated,7.2,3263,7.3,161409,6.0,5.1,7.25,5.55,1.7000000000000002
+tt0167261,The Lord of the Rings: The Two Towers,2002-12-18,2002,en,"New Zealand, United States",Peter Jackson,179,PG-13,8.416,23782,8.8,1954618,9.5,8.7,8.608,9.1,-0.4919999999999991
+tt0145487,Spider-Man,2002-05-01,2002,en,United States,Sam Raimi,121,PG-13,7.3,20570,7.4,958249,9.0,7.3,7.35,8.15,-0.8000000000000007
+tt0295297,Harry Potter and the Chamber of Secrets,2002-11-13,2002,en,"United Kingdom, United States",Chris Columbus,161,PG,7.702,23490,7.5,759564,8.2,6.3,7.601,7.25,0.351
+tt0268380,Ice Age,2002-03-14,2002,en,United States,"Chris Wedge, Carlos Saldanha",81,PG,7.37,14225,7.5,560233,7.6,6.1,7.4350000000000005,6.85,0.5850000000000009
+tt0317248,City of God,2002-08-30,2002,pt,Brazil,"Kátia Lund, Fernando Meirelles",130,R,8.43,8146,8.6,869206,9.1,7.9,8.515,8.5,0.015000000000000568
+tt0250797,Unfaithful,2002-05-10,2002,en,"United States, Germany, Switzerland",Adrian Lyne,124,R,6.685,1703,6.7,106118,5.1,6.3,6.6925,5.699999999999999,0.9925000000000006
+tt0253474,The Pianist,2002-09-17,2002,en,"France, Poland, Germany, United Kingdom, United States",Roman Polanski,150,R,8.4,10093,8.5,1010154,9.5,8.5,8.45,9.0,-0.5500000000000007
+tt0289043,28 Days Later,2002-10-31,2002,en,"United Kingdom, United States",Danny Boyle,113,R,7.241,8440,7.5,539380,8.7,7.3,7.3705,8.0,-0.6295000000000002
+tt0264464,Catch Me If You Can,2002-12-16,2002,en,"United States, Canada",Steven Spielberg,141,PG-13,7.977,17009,8.1,1233450,9.6,7.5,8.038499999999999,8.55,-0.5115000000000016
+tt0275847,Lilo & Stitch,2002-06-21,2002,en,"United States, Japan","Dean DeBlois, Chris Sanders",85,PG,7.559,7058,7.4,243669,8.6,7.5,7.4795,8.05,-0.5705000000000009
+tt0121765,Star Wars: Episode II - Attack of the Clones,2002-05-15,2002,en,"United States, United Kingdom",George Lucas,142,PG,6.6,14279,6.6,815170,6.2,5.4,6.6,5.800000000000001,0.7999999999999989
+tt0164184,The Sum of All Fears,2002-05-31,2002,en,"United States, Germany, Canada",Phil Alden Robinson,124,PG-13,6.37,1941,6.5,133688,5.8,4.5,6.4350000000000005,5.15,1.2850000000000001
+tt0258463,The Bourne Identity,2002-06-14,2002,en,"United States, Germany, Czech Republic, Greece",Doug Liman,119,PG-13,7.476,10042,7.8,609951,8.4,6.8,7.638,7.6,0.038000000000000256
+tt0310793,Bowling for Columbine,2002-10-09,2002,en,"United States, Canada, Germany",Michael Moore,120,R,7.512,1682,8.0,151563,9.5,7.2,7.756,8.35,-0.5939999999999994
+tt0120912,Men in Black II,2002-07-03,2002,en,United States,Barry Sonnenfeld,88,PG-13,6.384,10609,6.2,428899,3.8,4.9,6.292,4.35,1.9420000000000002
+tt0181689,Minority Report,2002-06-20,2002,en,United States,Steven Spielberg,145,PG-13,7.353,9576,7.6,617708,8.9,8.0,7.4765,8.45,-0.9734999999999996
+tt0298130,The Ring,2002-10-18,2002,en,"United States, Japan",Gore Verbinski,115,PG-13,6.699,6645,7.1,400067,7.2,5.7,6.8995,6.45,0.44949999999999957
+tt0293662,The Transporter,2002-10-02,2002,en,"France, United States","Louis Leterrier, Corey Yuen",92,PG-13,6.721,5789,6.8,336692,5.3,5.1,6.7605,5.199999999999999,1.560500000000001
+tt0298203,8 Mile,2002-11-08,2002,en,United States,Curtis Hanson,110,R,7.1,7788,7.2,347308,7.6,7.7,7.15,7.65,-0.5
+tt0286106,Signs,2002-08-02,2002,en,United States,M. Night Shyamalan,106,PG-13,6.698,6231,6.8,409811,7.6,5.9,6.7490000000000006,6.75,-0.0009999999999994458
+tt0133240,Treasure Planet,2002-11-26,2002,en,United States,"Ron Clements, John Musker",95,PG,7.565,4581,7.2,146751,6.8,6.0,7.3825,6.4,0.9824999999999999
+tt0166813,Spirit: Stallion of the Cimarron,2002-05-24,2002,en,"United States, Canada","Kelly Asbury, Lorna Cook",83,G,7.686,4868,7.2,92551,6.9,5.2,7.443,6.050000000000001,1.392999999999999
+tt0187738,Blade II,2002-03-22,2002,en,"United States, Germany",Guillermo del Toro,117,R,6.558,5176,6.7,251178,5.7,5.2,6.629,5.45,1.1789999999999994
+tt0245844,The Count of Monte Cristo,2002-01-23,2002,en,"Ireland, Switzerland, United Kingdom, United States",Kevin Reynolds,131,PG-13,7.7,2006,7.7,156774,7.4,6.1,7.7,6.75,0.9500000000000002
+tt0302640,The Hot Chick,2002-12-13,2002,en,United States,Tom Brady,104,PG-13,6.359,2158,5.6,108672,2.1,2.9,5.9795,2.5,3.4795
+tt0347618,The Cat Returns,2002-07-19,2002,ja,Japan,Hiroyuki Morita,75,G,7.126,2437,7.1,71500,8.8,7.0,7.1129999999999995,7.9,-0.7870000000000008
+tt0267913,Scooby-Doo,2002-06-14,2002,en,United States,Raja Gosnell,86,PG,6.099,4757,5.4,138973,3.2,3.5,5.7495,3.35,2.3995
+tt0217505,Gangs of New York,2002-12-14,2002,en,"United States, Italy",Martin Scorsese,167,R,7.315,7177,7.5,502256,7.2,7.2,7.407500000000001,7.2,0.20750000000000046
+tt0338564,Infernal Affairs,2002-12-12,2002,cn,Hong Kong,"Wai Keung Lau, Alan Mak",101,R,7.805,1851,8.0,137536,9.4,7.5,7.9025,8.45,-0.5474999999999994
+tt0290095,The Tuxedo,2002-09-27,2002,en,United States,Kevin Donovan,98,PG-13,5.738,2151,5.4,91605,2.2,3.0,5.569000000000001,2.6,2.9690000000000007
+tt0167260,The Lord of the Rings: The Return of the King,2003-12-17,2003,en,"New Zealand, United States",Peter Jackson,201,PG-13,8.496,26424,9.0,2161991,9.4,9.4,8.748000000000001,9.4,-0.6519999999999992
+tt0266543,Finding Nemo,2003-05-30,2003,en,"United States, Japan, Australia, Kazakhstan, Armenia","Andrew Stanton, Lee Unkrich",100,G,7.818,20482,8.2,1196544,9.9,9.0,8.009,9.45,-1.440999999999999
+tt0325980,Pirates of the Caribbean: The Curse of the Black Pearl,2003-07-09,2003,en,United States,Gore Verbinski,143,PG-13,7.821,22135,8.1,1323403,7.9,6.3,7.9605,7.1,0.8605
+tt0364569,Oldboy,2003-11-21,2003,ko,South Korea,Park Chan-wook,120,R,8.2,9786,8.3,710562,8.2,7.8,8.25,8.0,0.25
+tt0266697,Kill Bill: Vol. 1,2003-10-10,2003,en,United States,Quentin Tarantino,111,R,8.0,18847,8.2,1305508,8.5,6.9,8.1,7.7,0.39999999999999947
+tt0309987,The Dreamers,2003-10-10,2003,en,"United Kingdom, France, Italy, United States",Bernardo Bertolucci,115,NC-17,7.2,3073,7.1,140589,5.9,6.3,7.15,6.1,1.0500000000000007
+tt0309698,Identity,2003-04-25,2003,en,United States,James Mangold,90,R,7.179,4323,7.3,285988,6.3,6.4,7.2395,6.35,0.8895
+tt0234215,The Matrix Reloaded,2003-05-15,2003,en,United States,"Lana Wachowski, Lilly Wachowski",138,R,7.072,11897,7.2,666077,7.4,6.2,7.136,6.800000000000001,0.3359999999999994
+tt0328880,Brother Bear,2003-10-23,2003,en,"United States, Japan","Aaron Blaise, Robert Walker",85,G,7.3,5729,6.9,135323,3.8,4.8,7.1,4.3,2.8
+tt0363226,Zatoichi,2003-09-06,2003,ja,Japan,Takeshi Kitano,116,R,7.242,956,7.4,53145,8.7,7.5,7.321,8.1,-0.7789999999999999
+tt0181852,Terminator 3: Rise of the Machines,2003-07-02,2003,en,"United Kingdom, Germany, United States",Jonathan Mostow,109,R,6.2,7210,6.3,435195,7.0,6.6,6.25,6.8,-0.5499999999999998
+tt0286716,Hulk,2003-06-19,2003,en,United States,Ang Lee,138,PG-13,5.578,6240,5.7,290412,6.3,5.4,5.639,5.85,-0.2109999999999994
+tt0242653,The Matrix Revolutions,2003-11-05,2003,en,"United States, Australia","Lana Wachowski, Lilly Wachowski",129,R,6.751,10758,6.7,572491,3.3,4.7,6.7255,4.0,2.7255000000000003
+tt0368909,Ong-Bak,2003-01-31,2003,th,"Thailand, Hong Kong, France",Prachya Pinkaew,105,R,7.136,1870,7.1,80955,8.5,6.9,7.118,7.7,-0.5819999999999999
+tt0315327,Bruce Almighty,2003-05-23,2003,en,United States,Tom Shadyac,101,PG-13,6.725,11447,6.8,466929,4.8,4.6,6.762499999999999,4.699999999999999,2.0625
+tt0319061,Big Fish,2003-12-10,2003,en,United States,Tim Burton,125,PG-13,7.758,7732,8.0,476443,7.6,5.8,7.879,6.699999999999999,1.1790000000000003
+tt0337592,Love Don't Co$t a Thing,2003-12-12,2003,en,United States,Troy Byer,100,PG-13,7.58,683,5.2,9596,1.3,3.7,6.390000000000001,2.5,3.8900000000000006
+tt0325710,The Last Samurai,2003-12-05,2003,en,"United States, New Zealand, Japan",Edward Zwick,154,R,7.604,7498,7.8,499167,6.5,5.5,7.702,6.0,1.702
+tt0251127,How to Lose a Guy in 10 Days,2003-02-07,2003,en,"United States, Germany",Donald Petrie,116,PG-13,6.862,4444,6.5,320607,4.2,4.5,6.681,4.35,2.3310000000000004
+tt0335266,Lost in Translation,2003-09-18,2003,en,"United States, Japan",Sofia Coppola,102,R,7.4,8046,7.7,525233,9.5,9.1,7.550000000000001,9.3,-1.75
+tt0306047,Scary Movie 3,2003-10-24,2003,en,"United States, Canada",David Zucker,84,PG-13,5.962,4451,5.6,170244,3.6,4.9,5.781,4.25,1.5309999999999997
+tt0314331,Love Actually,2003-09-07,2003,en,"United Kingdom, France, United States",Richard Curtis,135,R,7.096,7362,7.5,577665,6.5,5.5,7.298,6.0,1.298
+tt0295700,Wrong Turn,2003-05-30,2003,en,"United States, Germany, Canada",Rob Schmidt,84,R,6.387,2980,6.1,144481,4.0,3.2,6.243499999999999,3.6,2.643499999999999
+tt0172156,Bad Boys II,2003-07-18,2003,en,United States,Michael Bay,147,R,6.655,5912,6.6,288014,2.3,3.8,6.6274999999999995,3.05,3.5774999999999997
+tt0317740,The Italian Job,2003-05-30,2003,en,"United Kingdom, Italy, Germany, United States",F. Gary Gray,111,PG-13,6.787,5980,7.0,405378,7.2,6.8,6.8934999999999995,7.0,-0.10650000000000048
+tt0320691,Underworld,2003-09-19,2003,en,"United States, United Kingdom, Germany, Hungary",Len Wiseman,121,R,6.848,6569,7.0,299220,3.0,4.2,6.9239999999999995,3.6,3.3239999999999994
+tt0287978,Daredevil,2003-02-14,2003,en,"United States, Switzerland",Mark Steven Johnson,103,PG-13,5.293,5439,5.3,239118,4.2,4.2,5.2965,4.2,1.0964999999999998
+tt0302886,Old School,2003-02-21,2003,en,United States,Todd Phillips,88,R,6.629,2095,7.0,255772,6.0,5.4,6.8145,5.7,1.1144999999999996
+tt0309593,Final Destination 2,2003-01-31,2003,en,"United States, Canada",David R. Ellis,90,R,6.3,4795,6.2,215711,5.2,3.8,6.25,4.5,1.75
+tt0327056,Mystic River,2003-10-08,2003,en,"United States, Australia",Clint Eastwood,138,R,7.743,7410,7.9,515917,8.9,8.4,7.8215,8.65,-0.8285
+tt0319343,Elf,2003-11-07,2003,en,United States,Jon Favreau,97,PG,6.666,4520,7.1,345306,8.5,6.6,6.883,7.55,-0.6669999999999998
+tt0332379,School of Rock,2003-10-03,2003,en,"Germany, United States",Richard Linklater,109,PG-13,7.082,6153,7.2,353463,9.2,8.2,7.141,8.7,-1.5589999999999993
+tt0314353,Tears of the Sun,2003-03-07,2003,en,United States,Antoine Fuqua,121,R,6.889,2600,6.6,137079,3.4,4.8,6.7445,4.1,2.6445000000000007
+tt0324216,The Texas Chainsaw Massacre,2003-05-21,2003,en,United States,Marcus Nispel,98,R,6.3,2885,6.2,158409,3.7,3.8,6.25,3.75,2.5
+tt0328828,American Wedding,2003-08-01,2003,en,"United States, Germany",Jesse Dylan,96,R,6.216,4378,6.3,227772,5.3,4.3,6.258,4.8,1.4580000000000002
+tt0338013,Eternal Sunshine of the Spotless Mind,2004-03-19,2004,en,United States,Michel Gondry,108,R,8.09,16270,8.3,1166070,9.3,8.9,8.195,9.100000000000001,-0.9050000000000011
+tt0381707,White Chicks,2004-06-23,2004,en,United States,Keenen Ivory Wayans,109,PG-13,6.931,4493,5.9,190250,1.5,4.1,6.4155,2.8,3.6155
+tt0347149,Howl's Moving Castle,2004-09-09,2004,ja,"Japan, United States",Hayao Miyazaki,119,PG,8.386,11011,8.2,507343,8.8,8.2,8.293,8.5,-0.20700000000000074
+tt0304141,Harry Potter and the Prisoner of Azkaban,2004-05-31,2004,en,"United Kingdom, United States",Alfonso Cuarón,142,PG,8.007,23062,7.9,761199,9.0,8.2,7.9535,8.6,-0.6464999999999996
+tt0332452,Troy,2004-05-13,2004,en,"United Kingdom, Malta, Bulgaria, United States",Wolfgang Petersen,163,R,7.169,10990,7.3,609875,5.3,5.6,7.2345,5.449999999999999,1.7845000000000004
+tt0328107,Man on Fire,2004-04-23,2004,en,"Switzerland, United Kingdom, United States, Mexico",Tony Scott,146,R,7.462,5636,7.7,416346,3.9,4.7,7.5809999999999995,4.3,3.2809999999999997
+tt0332280,The Notebook,2004-06-25,2004,en,United States,Nick Cassavetes,123,PG-13,7.887,12483,7.8,686952,5.4,5.3,7.8435,5.35,2.4935
+tt0411705,9 Songs,2004-07-16,2004,en,United Kingdom,Michael Winterbottom,71,Not Rated,5.542,575,4.7,25324,2.3,4.3,5.121,3.3,1.8210000000000006
+tt0298148,Shrek 2,2004-05-19,2004,en,United States,"Andrew Adamson, Kelly Asbury, Conrad Vernon",93,PG,7.311,13367,7.4,550541,8.9,7.5,7.3555,8.2,-0.8444999999999991
+tt0377092,Mean Girls,2004-04-30,2004,en,"United States, Canada",Mark Waters,97,PG-13,7.223,9410,7.1,485269,8.4,6.6,7.1615,7.5,-0.3384999999999998
+tt0265208,The Girl Next Door,2004-04-09,2004,en,United States,Luke Greenfield,109,R,6.739,3979,6.7,257258,5.6,4.7,6.7195,5.15,1.5694999999999997
+tt0376541,Closer,2004-12-03,2004,en,"United Kingdom, United States",Mike Nichols,104,R,6.834,3725,7.1,248733,6.7,6.5,6.967,6.6,0.367
+tt0335345,The Passion of the Christ,2004-02-25,2004,en,United States,Mel Gibson,127,R,7.536,5178,7.3,273731,5.0,4.7,7.417999999999999,4.85,2.5679999999999996
+tt0373074,Kung Fu Hustle,2004-02-10,2004,cn,"Hong Kong, China, United States",Stephen Chow,99,R,7.489,3151,7.7,162566,9.0,7.8,7.5945,8.4,-0.8055000000000003
+tt0387564,Saw,2004-10-01,2004,en,United States,James Wan,103,R,7.42,10013,7.6,508842,5.0,4.6,7.51,4.8,2.71
+tt0378194,Kill Bill: Vol. 2,2004-04-16,2004,en,United States,Quentin Tarantino,137,R,7.9,15003,8.0,869309,8.4,8.3,7.95,8.350000000000001,-0.40000000000000124
+tt0365748,Shaun of the Dead,2004-04-09,2004,en,"United Kingdom, France, United States",Edgar Wright,99,R,7.542,9289,7.8,630456,9.2,7.6,7.670999999999999,8.399999999999999,-0.7289999999999992
+tt0307453,Shark Tale,2004-09-20,2004,en,United States,"Bibo Bergeron, Vicky Jenson, Rob Letterman",90,PG,6.0,6680,6.0,211362,3.5,4.8,6.0,4.15,1.8499999999999996
+tt0362227,The Terminal,2004-06-17,2004,en,United States,Steven Spielberg,128,PG-13,7.352,8653,7.4,531834,6.1,5.5,7.376,5.8,1.5760000000000005
+tt0343660,50 First Dates,2004-02-13,2004,en,United States,Peter Segal,99,PG-13,6.871,7691,6.8,413878,4.5,4.8,6.8355,4.65,2.1854999999999993
+tt0316654,Spider-Man 2,2004-06-25,2004,en,United States,Sam Raimi,127,PG-13,7.3,16272,7.5,777496,9.3,8.3,7.4,8.8,-1.4000000000000004
+tt0345950,The SpongeBob SquarePants Movie,2004-11-19,2004,en,United States,"Stephen Hillenburg, Mark Osborne",87,PG,7.1,3174,7.2,110156,6.8,6.7,7.15,6.75,0.40000000000000036
+tt0319262,The Day After Tomorrow,2004-05-26,2004,en,United States,Roland Emmerich,124,PG-13,6.6,8812,6.5,509136,4.5,4.7,6.55,4.6,1.9500000000000002
+tt0289879,The Butterfly Effect,2004-01-17,2004,en,"United States, Canada","Eric Bress, J. Mackye Gruber",113,R,7.6,8187,7.6,553359,3.4,3.0,7.6,3.2,4.3999999999999995
+tt0372183,The Bourne Supremacy,2004-07-23,2004,en,"United States, Germany, India, Russia",Paul Greengrass,108,PG-13,7.329,8115,7.7,510436,8.1,7.3,7.5145,7.699999999999999,-0.18549999999999933
+tt0405159,Million Dollar Baby,2004-12-05,2004,en,United States,Clint Eastwood,132,PG-13,8.0,10314,8.1,765230,9.0,8.6,8.05,8.8,-0.75
+tt0363547,Dawn of the Dead,2004-03-19,2004,en,"United States, Canada, Japan, France",Zack Snyder,101,R,7.052,4445,7.2,287091,7.7,5.9,7.1259999999999994,6.800000000000001,0.32599999999999874
+tt0350258,Ray,2004-10-29,2004,en,United States,Taylor Hackford,152,PG-13,7.448,2194,7.7,160266,8.0,7.3,7.574,7.65,-0.07600000000000051
+tt0330793,The Punisher,2004-04-15,2004,en,"United States, Germany, Japan",Jonathan Hensleigh,124,R,6.361,3110,6.4,177539,3.0,3.3,6.3805,3.15,3.2304999999999997
+tt0368933,The Princess Diaries 2: Royal Engagement,2004-08-06,2004,en,United States,Garry Marshall,113,G,6.713,3399,5.9,96034,2.5,4.3,6.3065,3.4,2.9065
+tt0356470,A Cinderella Story,2004-07-16,2004,en,"United States, Canada",Mark Rosman,95,PG,6.589,3369,5.9,100465,1.1,2.5,6.2445,1.8,4.444500000000001
+tt0337563,13 Going on 30,2004-04-13,2004,en,United States,Gary Winick,98,PG-13,6.771,5518,6.3,246818,6.5,5.7,6.5355,6.1,0.4355000000000002
+tt0330373,Harry Potter and the Goblet of Fire,2005-11-16,2005,en,"United Kingdom, United States",Mike Newell,157,PG-13,7.801,22070,7.7,746138,8.8,8.1,7.750500000000001,8.45,-0.6994999999999987
+tt0320661,Kingdom of Heaven,2005-05-03,2005,en,"United Kingdom, Germany, Spain, Morocco, United States, Italy, France",Ridley Scott,144,R,7.0,4898,7.3,347384,3.9,6.3,7.15,5.1,2.0500000000000007
+tt0372784,Batman Begins,2005-06-10,2005,en,"United States, United Kingdom",Christopher Nolan,140,PG-13,7.7,22514,8.2,1709629,8.5,7.0,7.949999999999999,7.75,0.1999999999999993
+tt0351283,Madagascar,2005-05-25,2005,en,"United States, Canada, United Kingdom","Eric Darnell, Tom McGrath",86,PG,6.922,11680,6.9,473809,5.5,5.7,6.911,5.6,1.311
+tt0360486,Constantine,2005-02-08,2005,en,"Germany, United States",Francis Lawrence,121,R,7.123,7964,7.0,404706,4.6,5.0,7.0615000000000006,4.8,2.2615000000000007
+tt0414387,Pride & Prejudice,2005-09-16,2005,en,"United Kingdom, France, United States",Joe Wright,129,PG,8.05,8725,7.8,368401,8.7,8.2,7.925000000000001,8.45,-0.5249999999999986
+tt0121766,Star Wars: Episode III - Revenge of the Sith,2005-05-17,2005,en,"United States, Italy, Switzerland, Thailand, United Kingdom",George Lucas,140,PG-13,7.465,14870,7.7,912634,7.9,6.8,7.5825,7.35,0.23249999999999993
+tt0363771,"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",2005-12-07,2005,en,"United Kingdom, United States",Andrew Adamson,143,PG,7.134,11453,6.9,450246,7.6,7.5,7.017,7.55,-0.5329999999999995
+tt0399146,A History of Violence,2005-09-23,2005,en,"United States, Canada, United Kingdom, Germany",David Cronenberg,96,R,7.163,3702,7.4,271336,8.8,8.2,7.2815,8.5,-1.2184999999999997
+tt0356910,Mr. & Mrs. Smith,2005-06-07,2005,en,United States,Doug Liman,120,PG-13,6.692,11177,6.5,588762,6.0,5.5,6.596,5.75,0.8460000000000001
+tt0367594,Charlie and the Chocolate Factory,2005-07-13,2005,en,"United Kingdom, United States",Tim Burton,115,PG,7.038,16066,6.7,566515,8.3,7.2,6.869,7.75,-0.8810000000000002
+tt0360717,King Kong,2005-12-12,2005,en,"United States, New Zealand, Germany",Peter Jackson,187,PG-13,6.887,8465,7.2,465049,8.4,8.1,7.0435,8.25,-1.2065000000000001
+tt0121164,Corpse Bride,2005-09-12,2005,en,"United States, United Kingdom","Tim Burton, Mike Johnson",77,PG,7.585,10132,7.4,324184,8.5,8.3,7.4925,8.4,-0.9075000000000006
+tt0407304,War of the Worlds,2005-06-28,2005,en,United States,Steven Spielberg,117,PG-13,6.5,9126,6.6,502091,7.6,7.3,6.55,7.449999999999999,-0.8999999999999995
+tt0388795,Brokeback Mountain,2005-10-22,2005,en,"Canada, United States",Ang Lee,134,R,7.785,7519,7.7,414080,8.8,8.7,7.7425,8.75,-1.0075000000000003
+tt0398165,The Longest Yard,2005-05-27,2005,en,United States,Peter Segal,113,PG-13,6.668,3660,6.4,209884,3.1,4.8,6.534000000000001,3.95,2.5840000000000005
+tt0358082,Robots,2005-03-10,2005,en,"United States, United Kingdom","Chris Wedge, Carlos Saldanha",91,PG,6.482,4889,6.4,173700,6.4,6.4,6.441000000000001,6.4,0.04100000000000037
+tt0435625,The Descent,2005-07-08,2005,en,United Kingdom,Neil Marshall,99,R,6.979,4360,7.2,270097,8.7,7.1,7.0895,7.8999999999999995,-0.8104999999999993
+tt0379786,Serenity,2005-09-25,2005,en,United States,Joss Whedon,119,PG-13,7.36,3852,7.8,314280,8.2,7.4,7.58,7.8,-0.21999999999999975
+tt0120667,Fantastic Four,2005-06-29,2005,en,"Germany, United States, Canada",Tim Story,106,PG-13,5.8,9953,5.7,373343,2.8,4.0,5.75,3.4,2.35
+tt0399295,Lord of War,2005-09-16,2005,en,"Germany, United States, France",Andrew Niccol,122,R,7.343,5306,7.6,358467,6.2,6.2,7.4715,6.2,1.2714999999999996
+tt0432348,Saw II,2005-10-28,2005,en,"Canada, United States",Darren Lynn Bousman,93,R,6.606,5843,6.6,294183,3.9,4.0,6.603,3.95,2.6529999999999996
+tt0371724,The Hitchhiker's Guide to the Galaxy,2005-04-28,2005,en,"United Kingdom, United States",Garth Jennings,109,PG,6.684,4216,6.7,215254,6.1,6.3,6.692,6.199999999999999,0.4920000000000009
+tt0371606,Chicken Little,2005-11-04,2005,en,United States,Mark Dindal,81,G,5.904,4131,5.7,106831,3.6,4.8,5.802,4.2,1.6019999999999994
+tt0401792,Sin City,2005-04-01,2005,en,United States,"Frank Miller, Quentin Tarantino, Robert Rodriguez",124,R,7.464,8794,8.0,816686,7.6,7.4,7.732,7.5,0.2320000000000002
+tt0405422,The 40 Year Old Virgin,2005-08-11,2005,en,United States,Judd Apatow,116,R,6.422,7192,7.1,498107,8.5,7.3,6.760999999999999,7.9,-1.1390000000000011
+tt0395699,The Pacifier,2005-03-04,2005,en,United States,Adam Shankman,95,PG,6.067,3240,5.6,102778,2.1,3.0,5.8335,2.55,3.2835
+tt0396269,Wedding Crashers,2005-07-13,2005,en,United States,David Dobkin,119,R,6.497,4683,7.0,395754,7.5,6.4,6.7485,6.95,-0.20150000000000023
+tt0405325,Sky High,2005-07-29,2005,en,United States,Mike Mitchell,100,PG,6.256,2452,6.3,99329,7.4,6.2,6.2780000000000005,6.800000000000001,-0.5220000000000002
+tt0396752,Nanny McPhee,2005-10-21,2005,en,"United Kingdom, France, United States",Kirk Jones,97,PG,6.688,3211,6.6,90583,7.4,5.9,6.644,6.65,-0.006000000000000227
+tt0397065,House of Wax,2005-05-05,2005,en,"Australia, United States",Jaume Collet-Serra,113,R,6.024,3317,5.5,141139,2.7,4.1,5.7620000000000005,3.4,2.3620000000000005
+tt0393162,Coach Carter,2005-01-14,2005,en,"United States, Germany",Thomas Carter,136,PG-13,7.573,3266,7.4,190878,6.3,5.7,7.4865,6.0,1.4865000000000004
+tt0386588,Hitch,2005-02-11,2005,en,United States,Andy Tennant,118,PG-13,6.579,6199,6.6,343989,6.8,5.8,6.589499999999999,6.3,0.2894999999999994
+tt0458352,The Devil Wears Prada,2006-06-29,2006,en,"United States, France",David Frankel,109,PG-13,7.4,13210,7.0,524526,7.5,6.2,7.2,6.85,0.35000000000000053
+tt0472043,Apocalypto,2006-12-07,2006,en,"United States, Mexico",Mel Gibson,139,R,7.601,6225,7.8,355188,6.5,6.8,7.7005,6.65,1.0504999999999995
+tt0383574,Pirates of the Caribbean: Dead Man's Chest,2006-07-06,2006,en,United States,Gore Verbinski,151,PG-13,7.375,17075,7.4,825206,5.3,5.3,7.3875,5.3,2.0875000000000004
+tt0317219,Cars,2006-06-08,2006,en,United States,"John Lasseter, Joe Ranft",116,G,7.025,15047,7.3,528959,7.4,7.3,7.1625,7.35,-0.1875
+tt0482571,The Prestige,2006-10-19,2006,en,"United Kingdom, United States",Christopher Nolan,130,PG-13,8.207,17504,8.5,1583310,7.7,6.6,8.3535,7.15,1.2035
+tt0407887,The Departed,2006-10-04,2006,en,"United States, Hong Kong",Martin Scorsese,151,R,8.16,16119,8.5,1551506,9.1,8.5,8.33,8.8,-0.47000000000000064
+tt0457430,Pan's Labyrinth,2006-10-11,2006,es,"Mexico, Spain",Guillermo del Toro,118,R,7.763,11400,8.2,745954,9.5,9.8,7.9815,9.65,-1.6685000000000008
+tt0438097,Ice Age: The Meltdown,2006-03-29,2006,en,"United States, United Kingdom",Carlos Saldanha,91,PG,6.717,10310,6.8,316256,5.6,5.9,6.7585,5.75,1.0084999999999997
+tt0477347,Night at the Museum,2006-12-20,2006,en,"United States, United Kingdom",Shawn Levy,108,PG,6.599,10919,6.5,404946,4.2,4.8,6.5495,4.5,2.0495
+tt0384537,Silent Hill,2006-04-21,2006,en,"Canada, France, Japan, United States",Christophe Gans,125,R,6.622,4839,6.5,262353,3.4,3.1,6.561,3.25,3.311
+tt0430304,Little Man,2006-08-31,2006,en,United States,Keenen Ivory Wayans,98,PG-13,5.936,1885,4.6,64856,1.2,2.6,5.268,1.9,3.368
+tt0434409,V for Vendetta,2006-02-23,2006,en,United States,James McTeigue,132,R,7.9,15502,8.1,1245161,7.3,6.2,8.0,6.75,1.25
+tt0454921,The Pursuit of Happyness,2006-12-14,2006,en,United States,Gabriele Muccino,117,PG-13,7.885,10548,8.0,614482,6.7,6.4,7.9425,6.550000000000001,1.3924999999999992
+tt0327084,Over the Hedge,2006-05-17,2006,en,United States,"Tim Johnson, Karey Kirkpatrick",83,PG,6.591,4813,6.7,200382,7.5,6.7,6.6455,7.1,-0.45449999999999946
+tt0381061,Casino Royale,2006-11-14,2006,en,"United States, United Kingdom, Czech Republic, Germany, Bahamas, Italy",Martin Campbell,144,PG-13,7.569,11636,8.0,739664,9.4,8.0,7.7844999999999995,8.7,-0.9154999999999998
+tt0851578,Paprika,2006-10-01,2006,ja,Japan,Satoshi Kon,90,R,7.811,2839,7.7,112138,8.7,8.1,7.7555,8.399999999999999,-0.644499999999999
+tt0362120,Scary Movie 4,2006-04-12,2006,en,United States,David Zucker,83,PG-13,5.484,3564,5.1,136207,3.4,4.0,5.292,3.7,1.5919999999999996
+tt0389860,Click,2006-06-23,2006,en,United States,Frank Coraci,107,PG-13,6.3,7533,6.4,386574,3.4,4.5,6.35,3.95,2.3999999999999995
+tt0387808,Idiocracy,2006-09-01,2006,en,United States,Mike Judge,84,R,6.368,3519,6.5,213033,7.1,6.6,6.434,6.85,-0.4159999999999995
+tt0382625,The Da Vinci Code,2006-05-17,2006,en,"United States, Malta, France, United Kingdom",Ron Howard,149,PG-13,6.725,10015,6.6,480857,2.5,4.6,6.6625,3.55,3.1125
+tt0206634,Children of Men,2006-09-22,2006,en,"United States, United Kingdom, Japan",Alfonso Cuarón,109,R,7.609,7799,7.9,557669,9.2,8.4,7.7545,8.8,-1.0455000000000005
+tt0366548,Happy Feet,2006-11-16,2006,en,"United States, Australia","George Miller, Warren Coleman, Judy Morris",108,PG,6.222,5437,6.4,212746,7.6,7.7,6.311,7.65,-1.3390000000000004
+tt0457939,The Holiday,2006-12-05,2006,en,United States,Nancy Meyers,136,PG-13,7.098,5614,7.0,365357,5.1,5.2,7.0489999999999995,5.15,1.8989999999999991
+tt0317919,Mission: Impossible III,2006-04-25,2006,en,"Italy, United States, Germany, China",J.J. Abrams,126,PG-13,6.762,7579,6.9,424323,7.3,6.6,6.8309999999999995,6.949999999999999,-0.11899999999999977
+tt0385880,Monster House,2006-06-30,2006,en,United States,Gil Kenan,91,PG,6.71,4309,6.7,153958,7.5,6.8,6.705,7.15,-0.4450000000000003
+tt0414982,Final Destination 3,2006-02-09,2006,en,"United States, Canada",James Wong,93,R,6.152,4540,5.9,182754,4.4,4.3,6.026,4.35,1.6760000000000002
+tt0454841,The Hills Have Eyes,2006-03-10,2006,en,"United States, France, Morocco",Alexandre Aja,107,R,6.5,3318,6.4,191132,5.1,5.2,6.45,5.15,1.2999999999999998
+tt0367027,Shortbus,2006-10-04,2006,en,United States,John Cameron Mitchell,101,Not Rated,6.263,579,6.4,36608,6.9,6.4,6.3315,6.65,-0.3185000000000002
+tt0424095,Flushed Away,2006-10-22,2006,en,"United Kingdom, United States","David Bowers, Sam Fell",85,PG,6.318,4073,6.6,147280,7.2,7.4,6.459,7.300000000000001,-0.8410000000000011
+tt0450259,Blood Diamond,2006-12-08,2006,en,"United States, Germany, United Kingdom, South Africa, India",Edward Zwick,143,R,7.556,8286,8.0,624901,6.4,6.4,7.7780000000000005,6.4,1.3780000000000001
+tt0460791,The Fall,2006-09-09,2006,en,"United States, South Africa, India",Tarsem Singh,117,R,7.625,1525,7.8,127566,6.4,6.4,7.7125,6.4,1.3125
+tt0454945,She's the Man,2006-03-17,2006,en,United States,Andy Fickman,105,PG-13,6.811,3271,6.4,188759,4.4,4.5,6.6055,4.45,2.1555
+tt0453467,Déjà Vu,2006-11-22,2006,en,"United States, United Kingdom",Tony Scott,126,PG-13,6.881,5253,7.1,343761,5.5,5.9,6.9905,5.7,1.2904999999999998
+tt0479884,Crank,2006-08-31,2006,en,United States,"Mark Neveldine, Brian Taylor",88,R,6.653,4186,6.9,276303,6.2,5.7,6.7765,5.95,0.8265000000000002
+tt0396171,Perfume: The Story of a Murderer,2006-09-13,2006,en,"Germany, France, Spain, Belgium, United States",Tom Tykwer,147,R,7.4,4970,7.5,277726,5.9,5.6,7.45,5.75,1.7000000000000002
+tt0382932,Ratatouille,2007-06-28,2007,en,"United States, France","Brad Bird, Jan Pinkava",111,G,7.839,18399,8.1,940588,9.6,9.6,7.9695,9.6,-1.6304999999999996
+tt0413300,Spider-Man 3,2007-05-01,2007,en,United States,Sam Raimi,139,PG-13,6.456,15144,6.3,692051,6.2,5.9,6.378,6.050000000000001,0.3279999999999994
+tt0373889,Harry Potter and the Order of the Phoenix,2007-07-08,2007,en,"United Kingdom, United States",David Yates,138,PG-13,7.671,20721,7.5,693356,7.8,7.1,7.5855,7.449999999999999,0.1355000000000004
+tt0449088,Pirates of the Caribbean: At World's End,2007-05-19,2007,en,United States,Gore Verbinski,169,PG-13,7.266,15385,7.2,743246,4.3,5.0,7.2330000000000005,4.65,2.583
+tt0808357,"Lust, Caution",2007-09-24,2007,zh,"Taiwan, United States, Hong Kong, China",Ang Lee,157,NC-17,7.266,795,7.5,48088,7.3,6.1,7.383,6.699999999999999,0.6830000000000007
+tt0480249,I Am Legend,2007-12-12,2007,en,"United States, United Kingdom",Francis Lawrence,101,PG-13,7.21,16761,7.2,870487,6.8,6.5,7.205,6.65,0.5549999999999997
+tt0477348,No Country for Old Men,2007-11-09,2007,en,United States,"Ethan Coen, Joel Coen",122,R,7.95,13233,8.2,1177271,9.3,9.2,8.075,9.25,-1.1750000000000007
+tt0822854,Shooter,2007-03-22,2007,en,United States,Antoine Fuqua,124,R,7.119,5415,7.2,373788,4.7,5.3,7.1594999999999995,5.0,2.1594999999999995
+tt0398808,Bridge to Terabithia,2007-02-15,2007,en,"United States, New Zealand",Gabor Csupo,96,PG,7.31,5195,7.2,187192,8.5,7.4,7.255,7.95,-0.6950000000000003
+tt0413267,Shrek the Third,2007-05-17,2007,en,United States,"Chris Miller, Raman Hui",93,PG,6.306,9739,6.1,357973,4.1,5.8,6.202999999999999,4.949999999999999,1.2530000000000001
+tt0477051,Norbit,2007-02-08,2007,en,United States,Brian Robbins,102,PG-13,5.664,2581,4.2,82924,0.9,2.7,4.932,1.8,3.1320000000000006
+tt0416449,300,2007-03-07,2007,en,"United States, Canada, Bulgaria",Zack Snyder,117,R,7.2,14666,7.6,904962,6.1,5.2,7.4,5.65,1.75
+tt0829482,Superbad,2007-08-17,2007,en,United States,Greg Mottola,113,R,7.261,8037,7.6,687483,8.8,7.6,7.4305,8.2,-0.769499999999999
+tt0443706,Zodiac,2007-03-02,2007,en,United States,David Fincher,157,R,7.5,11498,7.7,671729,9.0,7.9,7.6,8.45,-0.8499999999999996
+tt0765429,American Gangster,2007-11-02,2007,en,"United Kingdom, United States",Ridley Scott,157,R,7.589,6002,7.8,483108,8.1,7.6,7.6945,7.85,-0.15549999999999997
+tt0389790,Bee Movie,2007-10-28,2007,en,United States,"Simon J. Smith, Steve Hickner",91,PG,6.037,5235,6.1,195239,4.9,5.4,6.0685,5.15,0.9184999999999999
+tt0758758,Into the Wild,2007-09-21,2007,en,United States,Sean Penn,148,R,7.796,10101,8.0,692790,8.3,7.3,7.898,7.800000000000001,0.09799999999999898
+tt0259324,Ghost Rider,2007-01-15,2007,en,"United States, Australia",Mark Steven Johnson,110,PG-13,5.591,6420,5.3,267165,2.8,3.5,5.4455,3.15,2.2955
+tt0805564,Lars and the Real Girl,2007-10-12,2007,en,"Canada, United States",Craig Gillespie,106,PG-13,7.198,2052,7.3,166264,8.1,7.0,7.2490000000000006,7.55,-0.30099999999999927
+tt0469494,There Will Be Blood,2007-12-26,2007,en,United States,Paul Thomas Anderson,158,R,8.1,7394,8.2,700517,9.1,9.3,8.149999999999999,9.2,-1.0500000000000007
+tt0293564,Rush Hour 3,2007-08-08,2007,en,"United States, Germany",Brett Ratner,91,PG-13,6.487,3691,6.3,197947,1.7,4.4,6.3934999999999995,3.0500000000000003,3.3434999999999993
+tt0463854,28 Weeks Later,2007-04-26,2007,en,"United Kingdom, Spain",Juan Carlos Fresnadillo,99,R,6.603,5524,6.8,351377,7.3,7.8,6.701499999999999,7.55,-0.8485000000000005
+tt0486655,Stardust,2007-08-10,2007,en,"Iceland, United Kingdom, United States",Matthew Vaughn,127,PG-13,7.3,4423,7.6,294796,7.7,6.6,7.449999999999999,7.15,0.29999999999999893
+tt0461770,Enchanted,2007-11-20,2007,en,"United States, Algeria, New Zealand",Kevin Lima,107,PG,6.84,5686,7.1,227480,9.3,7.5,6.97,8.4,-1.4300000000000006
+tt0408236,Sweeney Todd: The Demon Barber of Fleet Street,2007-12-21,2007,en,"United Kingdom, United States",Tim Burton,116,R,7.178,6313,7.3,405205,8.6,8.3,7.239,8.45,-1.2109999999999994
+tt0952640,Alvin and the Chipmunks,2007-12-13,2007,en,United States,Tim Hill,92,PG,5.833,4721,5.3,101785,2.8,3.9,5.5665,3.3499999999999996,2.2165
+tt0425112,Hot Fuzz,2007-02-14,2007,en,"United Kingdom, France",Edgar Wright,121,R,7.6,8287,7.8,561398,9.1,8.1,7.699999999999999,8.6,-0.9000000000000004
+tt0462538,The Simpsons Movie,2007-07-25,2007,en,United States,David Silverman,87,PG-13,7.021,8518,7.3,362148,8.7,8.0,7.1605,8.35,-1.1894999999999998
+tt0884328,The Mist,2007-11-21,2007,en,United States,Frank Darabont,126,R,6.944,5799,7.1,371131,7.4,5.8,7.022,6.6,0.4220000000000006
+tt0440963,The Bourne Ultimatum,2007-08-03,2007,en,"United States, Germany, France, Spain",Paul Greengrass,115,PG-13,7.437,8326,8.0,681537,9.2,8.5,7.718500000000001,8.85,-1.131499999999999
+tt0488120,Fracture,2007-04-19,2007,en,"Germany, United States",Gregory Hoblit,113,R,7.26,4289,7.2,233493,7.2,6.8,7.23,7.0,0.23000000000000043
+tt0442933,Beowulf,2007-11-05,2007,en,United States,Robert Zemeckis,115,PG-13,5.914,3041,6.3,179258,7.1,5.9,6.106999999999999,6.5,-0.3930000000000007
+tt0783233,Atonement,2007-02-27,2007,en,"United Kingdom, France, United States",Joe Wright,123,R,7.635,4677,7.8,320845,8.3,8.5,7.717499999999999,8.4,-0.682500000000001
+tt0758730,Aliens vs Predator: Requiem,2007-12-25,2007,en,United States,"Colin Strause, Greg Strause",94,R,5.178,3297,4.6,145900,1.2,2.9,4.888999999999999,2.05,2.8389999999999995
+tt0468569,The Dark Knight,2008-07-16,2008,en,"United States, United Kingdom",Christopher Nolan,152,PG-13,8.529,35638,9.1,3161907,9.4,8.5,8.814499999999999,8.95,-0.1355000000000004
+tt0371746,Iron Man,2008-04-30,2008,en,"United States, Canada",Jon Favreau,126,PG-13,7.657,28035,7.9,1223183,9.4,7.9,7.7785,8.65,-0.8715000000000002
+tt0910970,WALL·E,2008-06-22,2008,en,"United States, Japan",Andrew Stanton,98,G,8.11,20180,8.4,1306354,9.5,9.5,8.254999999999999,9.5,-1.245000000000001
+tt1099212,Twilight,2008-11-20,2008,en,"United States, United Kingdom",Catherine Hardwicke,122,PG-13,6.279,14352,5.4,522520,4.8,5.6,5.8395,5.199999999999999,0.6395000000000008
+tt0441773,Kung Fu Panda,2008-06-04,2008,en,"United States, Japan, China, Russia","Mark Osborne, John Stevenson",92,PG,7.3,12571,7.6,574537,8.7,7.4,7.449999999999999,8.05,-0.6000000000000014
+tt0800080,The Incredible Hulk,2008-06-12,2008,en,"United States, Canada, Japan",Louis Leterrier,112,PG-13,6.235,12635,6.6,563613,6.8,6.1,6.4175,6.449999999999999,-0.03249999999999886
+tt0936501,Taken,2008-02-18,2008,en,"France, United Kingdom, United States",Pierre Morel,90,PG-13,7.403,12044,7.7,668854,6.0,5.1,7.5515,5.55,2.0015
+tt0876563,Ponyo,2008-07-19,2008,ja,Japan,Hayao Miyazaki,101,G,7.755,4785,7.6,183104,9.1,8.6,7.6775,8.85,-1.1724999999999994
+tt0796302,The Babysitters,2008-05-09,2008,en,United States,David Ross,88,R,5.998,538,5.6,13302,3.5,3.5,5.7989999999999995,3.5,2.2989999999999995
+tt0479952,Madagascar: Escape 2 Africa,2008-10-30,2008,en,United States,"Eric Darnell, Tom McGrath",89,PG,6.524,7401,6.7,268534,6.4,6.1,6.612,6.25,0.3620000000000001
+tt0859163,The Mummy: Tomb of the Dragon Emperor,2008-07-01,2008,en,"United States, Germany, China, Canada, United Kingdom, Hong Kong",Rob Cohen,112,PG-13,5.515,4790,5.2,179224,1.3,3.1,5.3575,2.2,3.1574999999999998
+tt0914798,The Boy in the Striped Pyjamas,2008-05-07,2008,en,"United Kingdom, United States",Mark Herman,94,PG-13,7.8,7632,7.7,271521,6.5,5.5,7.75,6.0,1.75
+tt0795421,Mamma Mia!,2008-07-03,2008,en,"United Kingdom, Germany, United States",Phyllida Lloyd,108,PG-13,6.972,6968,6.5,301873,5.5,5.1,6.736000000000001,5.3,1.4360000000000008
+tt0421715,The Curious Case of Benjamin Button,2008-12-25,2008,en,United States,David Fincher,166,PG-13,7.598,13671,7.8,740633,7.2,7.0,7.699,7.1,0.5990000000000002
+tt0462499,Rambo,2008-01-24,2008,en,"Germany, United States",Sylvester Stallone,92,R,6.695,4249,7.0,255282,3.8,4.6,6.8475,4.199999999999999,2.647500000000001
+tt0478087,21,2008-03-27,2008,en,United States,Robert Luketic,123,PG-13,6.7,5019,6.8,279934,3.6,4.8,6.75,4.2,2.55
+tt0830515,Quantum of Solace,2008-10-29,2008,en,"United Kingdom, United States, Italy",Marc Forster,106,PG-13,6.335,8503,6.5,494408,6.3,5.8,6.4175,6.05,0.3675000000000006
+tt0493464,Wanted,2008-06-19,2008,en,"United States, Germany, Russia",Timur Bekmambetov,110,R,6.529,7561,6.7,425023,7.1,6.4,6.6145,6.75,-0.1355000000000004
+tt0367882,Indiana Jones and the Kingdom of the Crystal Skull,2008-05-21,2008,en,United States,Steven Spielberg,122,PG-13,6.0,8986,6.2,511928,7.7,6.5,6.1,7.1,-1.0
+tt1205489,Gran Torino,2008-12-12,2008,en,"Germany, United States",Clint Eastwood,116,R,7.989,11508,8.1,854482,8.1,7.3,8.0445,7.699999999999999,0.34450000000000003
+tt0942385,Tropic Thunder,2008-08-09,2008,en,"United Kingdom, Germany, United States",Ben Stiller,107,R,6.712,6919,7.1,485373,8.2,7.1,6.906,7.6499999999999995,-0.7439999999999998
+tt0489099,Jumper,2008-02-13,2008,en,"Canada, United States",Doug Liman,88,PG-13,6.16,6205,6.1,335588,1.5,3.5,6.13,2.5,3.63
+tt0448157,Hancock,2008-07-01,2008,en,United States,Peter Berg,92,R,6.353,10211,6.4,534419,4.2,4.9,6.3765,4.550000000000001,1.8264999999999993
+tt0397892,Bolt,2008-11-21,2008,en,"United States, Japan","Byron Howard, Chris Williams",96,PG,6.538,6467,6.8,241714,9.0,6.7,6.6690000000000005,7.85,-1.1809999999999992
+tt0865556,The Forbidden Kingdom,2008-04-17,2008,en,"United States, China, Hong Kong",Rob Minkoff,104,PG-13,6.6,1896,6.5,112714,6.3,5.7,6.55,6.0,0.5499999999999998
+tt0452608,Death Race,2008-08-22,2008,en,"United Kingdom, Germany, United States",Paul W.S. Anderson,105,R,6.295,4108,6.4,228299,4.1,4.3,6.3475,4.199999999999999,2.147500000000001
+tt0451079,Horton Hears a Who!,2008-03-03,2008,en,"United States, United Kingdom","Jimmy Hayward, Steve Martino",86,G,6.517,3523,6.8,157837,7.9,7.1,6.6585,7.5,-0.8414999999999999
+tt0373051,Journey to the Center of the Earth,2008-07-10,2008,en,United States,Eric Brevig,93,PG,6.087,5132,5.8,139802,5.9,5.7,5.9435,5.800000000000001,0.14349999999999952
+tt1010048,Slumdog Millionaire,2008-11-12,2008,en,"United Kingdom, France, United States, India","Danny Boyle, Loveleen Tandan",120,R,7.731,11281,8.0,907124,9.2,8.4,7.8655,8.8,-0.9345000000000008
+tt0499448,The Chronicles of Narnia: Prince Caspian,2008-05-15,2008,en,"United States, Poland, Slovenia, Czech Republic, United Kingdom, Australia, Germany, New Zealand",Andrew Adamson,150,PG,6.628,6742,6.5,238224,6.6,6.2,6.564,6.4,0.1639999999999997
+tt0960144,You Don't Mess with the Zohan,2008-06-05,2008,en,United States,Dennis Dugan,113,PG-13,5.714,4053,5.6,227284,3.7,5.4,5.657,4.550000000000001,1.1069999999999993
+tt1000774,Sex and the City,2008-05-12,2008,en,United States,Michael Patrick King,145,R,6.548,2259,5.7,132833,4.9,5.3,6.1240000000000006,5.1,1.024000000000001
+tt1060277,Cloverfield,2008-01-15,2008,en,United States,Matt Reeves,85,PG-13,6.709,7743,7.0,442090,7.8,6.4,6.8545,7.1,-0.24549999999999983
+tt0327597,Coraline,2009-02-05,2009,en,United States,Henry Selick,100,PG,7.9,8901,7.8,297596,9.1,8.0,7.85,8.55,-0.7000000000000011
+tt0499549,Avatar,2009-12-16,2009,en,"United States, United Kingdom",James Cameron,162,PG-13,7.602,33873,7.9,1486308,8.1,8.3,7.751,8.2,-0.44899999999999896
+tt0417741,Harry Potter and the Half-Blood Prince,2009-07-15,2009,en,"United Kingdom, United States",David Yates,153,PG,7.68,20701,7.6,653701,8.3,7.8,7.64,8.05,-0.41000000000000103
+tt1049413,Up,2009-05-28,2009,en,United States,"Pete Docter, Bob Peterson",96,PG,7.959,21591,8.3,1225827,9.8,8.8,8.1295,9.3,-1.1705000000000005
+tt1119646,The Hangover,2009-06-02,2009,en,"Germany, United States",Todd Phillips,100,R,7.33,18033,7.7,922266,7.9,7.3,7.515000000000001,7.6,-0.08499999999999908
+tt1041829,The Proposal,2009-06-02,2009,en,United States,Anne Fletcher,108,PG-13,7.143,7426,6.8,393239,4.5,4.8,6.9715,4.65,2.3214999999999995
+tt1190080,2012,2009-10-10,2009,en,United States,Roland Emmerich,158,PG-13,5.874,12688,5.9,419441,4.0,4.9,5.8870000000000005,4.45,1.4370000000000003
+tt1080016,Ice Age: Dawn of the Dinosaurs,2009-06-26,2009,en,"United States, United Kingdom, Canada","Carlos Saldanha, Michael Thurmeier",94,PG,6.8,8829,6.9,283955,4.6,5.0,6.85,4.8,2.05
+tt0361748,Inglourious Basterds,2009-08-02,2009,en,"United States, Germany",Quentin Tarantino,153,R,8.217,24086,8.4,1778290,8.9,6.9,8.3085,7.9,0.4085000000000001
+tt1131734,Jennifer's Body,2009-09-18,2009,en,"United States, Canada",Karyn Kusama,102,R,5.991,4203,5.6,168860,4.7,4.7,5.7955,4.7,1.0954999999999995
+tt0808151,Angels & Demons,2009-04-20,2009,en,"United States, Italy",Ron Howard,138,PG-13,6.719,7295,6.7,324063,3.6,4.8,6.7095,4.2,2.5095
+tt0780521,The Princess and the Frog,2009-12-08,2009,en,"United States, Brazil, Canada","Ron Clements, John Musker",97,G,7.213,6083,7.2,184917,8.6,7.3,7.2065,7.949999999999999,-0.7434999999999992
+tt0796366,Star Trek,2009-05-06,2009,en,"Germany, United States",J.J. Abrams,127,PG-13,7.4,10451,7.9,636122,9.4,8.2,7.65,8.8,-1.1500000000000004
+tt1156398,Zombieland,2009-10-02,2009,en,United States,Ruben Fleischer,88,R,7.26,13112,7.5,663399,8.9,7.3,7.38,8.1,-0.7199999999999998
+tt0432283,Fantastic Mr. Fox,2009-10-14,2009,en,"United States, United Kingdom",Wes Anderson,87,PG,7.8,6061,7.9,296911,9.3,8.3,7.85,8.8,-0.9500000000000011
+tt1259571,The Twilight Saga: New Moon,2009-11-18,2009,en,United States,Chris Weitz,130,PG-13,5.989,9717,4.8,320139,2.8,4.4,5.3945,3.6,1.7944999999999998
+tt0988045,Sherlock Holmes,2009-12-23,2009,en,"United States, Germany",Guy Ritchie,128,PG-13,7.218,14729,7.5,702387,7.0,5.7,7.359,6.35,1.0090000000000003
+tt0878804,The Blind Side,2009-11-20,2009,en,United States,John Lee Hancock,129,PG-13,7.665,6812,7.6,383190,6.6,5.3,7.6325,5.949999999999999,1.682500000000001
+tt1022603,(500) Days of Summer,2009-07-17,2009,en,United States,Marc Webb,95,PG-13,7.3,10988,7.6,613237,8.6,7.6,7.449999999999999,8.1,-0.6500000000000004
+tt1136608,District 9,2009-08-05,2009,en,"South Africa, United States, New Zealand, Canada",Neill Blomkamp,112,R,7.465,10281,7.9,748028,9.0,8.1,7.6825,8.55,-0.8675000000000006
+tt1186367,Ninja Assassin,2009-09-29,2009,en,"Germany, United States, France",James McTeigue,99,R,6.672,1754,6.3,78970,2.6,3.4,6.486,3.0,3.4859999999999998
+tt0472033,9,2009-08-19,2009,en,"United States, Canada, Luxembourg, United Kingdom, Russia",Shane Acker,79,PG-13,6.948,3855,7.0,156153,5.7,6.0,6.974,5.85,1.1240000000000006
+tt0409459,Watchmen,2009-03-04,2009,en,United States,Zack Snyder,162,R,7.352,9945,7.6,608552,6.4,5.6,7.476,6.0,1.476
+tt1467304,The Human Centipede (First Sequence),2009-10-31,2009,en,Netherlands,Tom Six,92,R,5.184,2374,4.4,94031,4.8,3.3,4.792,4.05,0.742
+tt1197624,Law Abiding Citizen,2009-10-15,2009,en,United States,F. Gary Gray,109,R,7.388,5637,7.4,343332,2.6,3.4,7.394,3.0,4.394
+tt0844471,Cloudy with a Chance of Meatballs,2009-09-17,2009,en,United States,"Phil Lord, Christopher Miller",90,PG,6.656,6427,6.9,282964,8.5,6.6,6.7780000000000005,7.55,-0.7719999999999994
+tt1148204,Orphan,2009-07-24,2009,en,"Canada, United States, Germany, France",Jaume Collet-Serra,123,R,7.0,5622,7.0,275505,6.0,4.2,7.0,5.1,1.9000000000000004
+tt0448011,Knowing,2009-03-19,2009,en,"United States, United Kingdom, Australia",Alex Proyas,121,PG-13,6.242,5762,6.2,257521,3.5,4.1,6.221,3.8,2.4210000000000003
+tt0892782,Monsters vs Aliens,2009-03-19,2009,en,United States,"Rob Letterman, Conrad Vernon",94,PG,6.2,4934,6.4,187595,7.3,5.6,6.300000000000001,6.449999999999999,-0.14999999999999858
+tt0438488,Terminator Salvation,2009-05-20,2009,en,United States,McG,115,PG-13,6.084,7007,6.5,388740,3.3,4.9,6.292,4.1,2.192
+tt1144884,The Final Destination,2009-08-26,2009,en,United States,David R. Ellis,82,R,5.612,3879,5.1,138655,2.8,3.0,5.356,2.9,2.456
+tt1187043,3 Idiots,2009-12-23,2009,hi,India,Rajkumar Hirani,170,PG-13,7.996,2687,8.4,474710,10.0,6.7,8.198,8.35,-0.15199999999999925
+tt0844708,The Last House on the Left,2009-03-13,2009,en,"United States, United Kingdom, South Africa",Dennis Iliadis,113,R,6.5,1941,6.5,105454,4.2,4.2,6.5,4.2,2.3
+tt1375666,Inception,2010-07-15,2010,en,"United Kingdom, United States",Christopher Nolan,148,PG-13,8.372,39134,8.8,2811614,8.7,7.4,8.586,8.05,0.5359999999999996
+tt1228705,Iron Man 2,2010-04-28,2010,en,United States,Jon Favreau,124,PG-13,6.851,22307,6.9,936571,7.2,5.7,6.875500000000001,6.45,0.42550000000000043
+tt1130884,Shutter Island,2010-02-14,2010,en,"Canada, United States",Martin Scorsese,138,R,8.198,25743,8.2,1644111,6.9,6.3,8.199,6.6,1.5990000000000002
+tt0926084,Harry Potter and the Deathly Hallows: Part 1,2010-11-17,2010,en,"United Kingdom, United States",David Yates,146,PG-13,7.734,20294,7.7,659115,7.6,6.5,7.7170000000000005,7.05,0.6670000000000007
+tt1323594,Despicable Me,2010-07-08,2010,en,"United States, France","Pierre Coffin, Chris Renaud",95,PG,7.257,16007,7.6,628264,8.0,7.2,7.4285,7.6,-0.17149999999999999
+tt0398286,Tangled,2010-11-24,2010,en,"United States, Japan","Nathan Greno, Byron Howard",100,PG,7.609,12337,7.7,540207,8.9,7.1,7.6545000000000005,8.0,-0.3454999999999995
+tt1375670,Grown Ups,2010-06-24,2010,en,United States,Dennis Dugan,102,PG-13,6.4,6635,6.0,309387,1.0,3.0,6.2,2.0,4.2
+tt0435761,Toy Story 3,2010-06-16,2010,en,United States,Lee Unkrich,103,G,7.8,15659,8.3,961588,9.8,9.2,8.05,9.5,-1.4499999999999993
+tt0892769,How to Train Your Dragon,2010-03-18,2010,en,"United Kingdom, France, United States","Dean DeBlois, Chris Sanders",98,PG,7.858,14306,8.1,882954,9.9,7.5,7.978999999999999,8.7,-0.7210000000000001
+tt1014759,Alice in Wonderland,2010-03-03,2010,en,"United States, Italy, Canada, Japan, United Kingdom",Tim Burton,108,PG,6.639,14748,6.4,464214,5.1,5.3,6.519500000000001,5.199999999999999,1.3195000000000014
+tt1155076,The Karate Kid,2010-06-10,2010,en,"United States, China, Hong Kong",Harald Zwart,140,PG,6.565,6530,6.3,225248,6.7,6.1,6.4325,6.4,0.03249999999999975
+tt1325004,The Twilight Saga: Eclipse,2010-06-23,2010,en,United States,David Slade,124,PG-13,6.194,9224,5.1,279535,4.6,5.8,5.647,5.199999999999999,0.44700000000000095
+tt0892791,Shrek Forever After,2010-05-20,2010,en,"United States, France",Mike Mitchell,93,PG,6.4,7911,6.3,243636,5.8,5.8,6.35,5.8,0.5499999999999998
+tt0947798,Black Swan,2010-12-03,2010,en,United States,Darren Aronofsky,108,R,7.7,15503,8.0,882921,8.5,7.9,7.85,8.2,-0.34999999999999964
+tt1001526,Megamind,2010-10-28,2010,en,United States,Tom McGrath,95,PG,7.023,7435,7.3,322951,7.3,6.3,7.1615,6.8,0.3615000000000004
+tt0758752,Love & Other Drugs,2010-11-22,2010,en,United States,Edward Zwick,112,R,7.038,5570,6.7,241330,4.9,5.5,6.869,5.2,1.6689999999999996
+tt1320253,The Expendables,2010-08-07,2010,en,"United States, Bulgaria, Spain, Germany",Sylvester Stallone,103,R,6.251,8257,6.4,380153,4.1,4.5,6.3255,4.3,2.0255
+tt0814255,Percy Jackson & the Olympians: The Lightning Thief,2010-02-01,2010,en,"United Kingdom, Canada, United States",Chris Columbus,118,PG,6.211,7797,5.9,210964,4.8,4.7,6.0555,4.75,1.3055000000000003
+tt1245526,RED,2010-10-13,2010,en,United States,Robert Schwentke,111,PG-13,6.706,7121,7.0,337443,7.2,6.0,6.853,6.6,0.2530000000000001
+tt1242432,I Spit on Your Grave,2010-06-17,2010,en,United States,Steven R. Monroe,108,R,6.506,2547,6.2,99752,3.2,2.7,6.353,2.95,3.4029999999999996
+tt1285016,The Social Network,2010-10-01,2010,en,United States,David Fincher,120,PG-13,7.373,13106,7.8,812001,9.6,9.5,7.5865,9.55,-1.9635000000000007
+tt1250777,Kick-Ass,2010-03-26,2010,en,"United Kingdom, United States",Matthew Vaughn,117,R,7.124,12341,7.6,620211,7.8,6.6,7.362,7.199999999999999,0.1620000000000008
+tt1104001,TRON: Legacy,2010-12-14,2010,en,"United States, India, United Kingdom, Mexico, Japan, Canada",Joseph Kosinski,125,PG,6.5,7887,6.8,386829,5.1,4.9,6.65,5.0,1.6500000000000004
+tt0446029,Scott Pilgrim vs. the World,2010-08-12,2010,en,"United States, United Kingdom, Canada, Japan",Edgar Wright,112,PG-13,7.484,8541,7.5,495847,8.3,6.9,7.492,7.6000000000000005,-0.10800000000000054
+tt0817177,Flipped,2010-08-06,2010,en,United States,Rob Reiner,90,PG,8.006,3307,7.7,106584,5.4,4.5,7.853,4.95,2.9029999999999996
+tt1424381,Predators,2010-07-07,2010,en,United States,Nimród Antal,107,R,6.299,4596,6.4,260920,6.5,5.1,6.349500000000001,5.8,0.549500000000001
+tt1568921,The Secret World of Arrietty,2010-07-16,2010,ja,Japan,Hiromasa Yonebayashi,94,G,7.667,3143,7.6,115858,9.4,8.0,7.6335,8.7,-1.0664999999999996
+tt0840361,The Town,2010-09-15,2010,en,"United States, United Kingdom",Ben Affleck,125,R,7.2,5606,7.5,444731,9.2,7.4,7.35,8.3,-0.9500000000000011
+tt1588170,I Saw the Devil,2010-08-12,2010,ko,South Korea,Kim Jee-woon,144,Not Rated,7.797,2987,7.8,163662,8.3,6.7,7.7985,7.5,0.29849999999999977
+tt1179034,From Paris with Love,2010-02-04,2010,en,"France, United Kingdom, United States",Pierre Morel,92,R,6.382,2302,6.4,126126,3.7,4.2,6.391,3.95,2.441
+tt1255953,Incendies,2010-09-17,2010,fr,"Canada, France",Denis Villeneuve,131,R,8.101,3251,8.3,243446,9.1,8.0,8.200500000000002,8.55,-0.34949999999999903
+tt0429493,The A-Team,2010-06-09,2010,en,"United States, United Kingdom",Joe Carnahan,117,PG-13,6.412,4982,6.7,274752,4.8,4.7,6.556,4.75,1.806
+tt1415283,Nanny McPhee and the Big Bang,2010-03-26,2010,en,"United Kingdom, France, Japan, United States",Susanna White,109,PG,6.313,1941,6.1,39036,7.6,5.2,6.2065,6.4,-0.19350000000000023
+tt1386588,The Other Guys,2010-08-06,2010,en,United States,Adam McKay,107,PG-13,6.33,4559,6.7,307921,7.8,6.4,6.515000000000001,7.1,-0.5849999999999991
+tt1038686,Legion,2010-01-21,2010,en,United States,Scott Stewart,100,R,5.895,2845,5.3,115475,2.0,3.2,5.5975,2.6,2.9975
+tt1324999,The Twilight Saga: Breaking Dawn - Part 1,2011-11-16,2011,en,United States,Bill Condon,117,PG-13,6.188,9244,4.9,271400,2.6,4.5,5.5440000000000005,3.55,1.9940000000000007
+tt0433035,Real Steel,2011-09-28,2011,en,"United States, India",Shawn Levy,127,PG-13,7.07,9051,7.1,378495,6.0,5.6,7.085,5.8,1.2850000000000001
+tt1675434,The Intouchables,2011-11-02,2011,fr,France,"Olivier Nakache, Éric Toledano",112,R,8.269,18360,8.5,1024790,7.5,5.7,8.3845,6.6,1.7844999999999995
+tt1201607,Harry Potter and the Deathly Hallows: Part 2,2011-07-12,2011,en,"United Kingdom, United States",David Yates,130,PG-13,8.079,21904,8.1,1035967,9.6,8.5,8.089500000000001,9.05,-0.9604999999999997
+tt1216475,Cars 2,2011-06-11,2011,en,"United States, Japan, India, United Kingdom, Australia","John Lasseter, Bradford Lewis",106,G,6.176,8438,6.2,251842,4.0,5.7,6.188000000000001,4.85,1.338000000000001
+tt0800369,Thor,2011-04-21,2011,en,"United States, France",Kenneth Branagh,115,PG-13,6.768,22277,7.0,963947,7.7,5.7,6.884,6.7,0.18400000000000016
+tt1298650,Pirates of the Caribbean: On Stranger Tides,2011-05-15,2011,en,"United States, United Kingdom",Rob Marshall,136,PG-13,6.566,14893,6.6,606603,3.2,4.5,6.583,3.85,2.733
+tt0822847,Priest,2011-05-05,2011,en,United States,Scott Stewart,87,PG-13,5.865,2506,5.7,129269,1.6,4.1,5.782500000000001,2.8499999999999996,2.932500000000001
+tt1436562,Rio,2011-04-03,2011,en,United States,Carlos Saldanha,96,G,6.8,7146,6.9,270787,7.2,6.3,6.85,6.75,0.09999999999999964
+tt1219289,Limitless,2011-03-17,2011,en,United States,Neil Burger,105,PG-13,7.198,11415,7.4,643327,6.8,5.9,7.299,6.35,0.9490000000000007
+tt1192628,Rango,2011-03-02,2011,en,"United States, United Kingdom",Gore Verbinski,107,PG,6.893,7054,7.3,314167,8.8,7.5,7.0965,8.15,-1.0535000000000005
+tt1302011,Kung Fu Panda 2,2011-05-25,2011,en,United States,Jennifer Yuh Nelson,90,PG,7.059,7838,7.3,349971,8.2,6.7,7.1795,7.449999999999999,-0.2704999999999993
+tt1454029,The Help,2011-08-09,2011,en,"United States, India",Tate Taylor,146,PG-13,8.199,8985,8.1,524627,7.5,6.2,8.1495,6.85,1.2995
+tt1229238,Mission: Impossible - Ghost Protocol,2011-12-07,2011,en,"United States, United Arab Emirates, Russia, Canada, Czech Republic, India",Brad Bird,132,PG-13,7.111,10728,7.4,564485,9.3,7.3,7.2555,8.3,-1.044500000000001
+tt1411697,The Hangover Part II,2011-05-25,2011,en,United States,Todd Phillips,102,R,6.503,11238,6.5,572504,3.5,4.4,6.5015,3.95,2.5515
+tt1570728,"Crazy, Stupid, Love.",2011-07-29,2011,en,United States,"Glenn Ficarra, John Requa",118,PG-13,7.272,9238,7.4,601291,7.9,6.8,7.336,7.35,-0.013999999999999346
+tt0780504,Drive,2011-09-15,2011,en,United States,Nicolas Winding Refn,100,R,7.6,13559,7.8,761197,9.3,7.9,7.699999999999999,8.600000000000001,-0.9000000000000021
+tt1637688,In Time,2011-10-27,2011,en,United States,Andrew Niccol,109,PG-13,6.969,12104,6.7,480879,3.6,5.3,6.8345,4.45,2.3845
+tt1318514,Rise of the Planet of the Apes,2011-08-03,2011,en,"United States, United Kingdom, Canada",Rupert Wyatt,105,PG-13,7.3,12705,7.6,600908,8.2,6.8,7.449999999999999,7.5,-0.05000000000000071
+tt1591095,Insidious,2011-03-31,2011,en,"United States, Canada",James Wan,103,PG-13,6.94,7282,6.8,365703,6.6,5.2,6.87,5.9,0.9699999999999998
+tt6019206,Kill Bill: The Whole Bloody Affair,2011-03-27,2011,en,United States,Quentin Tarantino,253,Not Rated,8.059,1229,8.8,36729,10.0,9.5,8.4295,9.75,-1.3204999999999991
+tt1092026,Paul,2011-02-14,2011,en,"United Kingdom, United States",Greg Mottola,104,R,6.737,6236,6.9,278809,7.0,5.7,6.8185,6.35,0.4685000000000006
+tt0458339,Captain America: The First Avenger,2011-07-22,2011,en,United States,Joe Johnston,124,PG-13,7.005,22663,6.9,966241,8.0,6.6,6.952500000000001,7.3,-0.34749999999999925
+tt0472399,The Mechanic,2011-01-13,2011,en,"United States, Germany",Simon West,93,R,6.527,3574,6.5,182133,5.4,4.9,6.5135000000000005,5.15,1.3635000000000002
+tt1530509,The Human Centipede 2 (Full Sequence),2011-10-06,2011,en,Netherlands,Tom Six,91,Not Rated,4.759,1442,3.8,47077,2.8,1.7,4.2795000000000005,2.25,2.0295000000000005
+tt1564367,Just Go with It,2011-02-10,2011,en,United States,Dennis Dugan,117,PG-13,6.704,6094,6.4,289427,2.0,3.3,6.552,2.65,3.9019999999999997
+tt1071875,Ghost Rider: Spirit of Vengeance,2011-12-10,2011,en,"United Arab Emirates, United States","Mark Neveldine, Brian Taylor",96,PG-13,5.0,4043,4.4,133429,1.8,3.4,4.7,2.6,2.1
+tt1262416,Scream 4,2011-04-13,2011,en,United States,Wes Craven,111,R,6.482,4151,6.2,187316,6.1,5.2,6.341,5.65,0.6909999999999998
+tt1291584,Warrior,2011-09-09,2011,en,United States,Gavin O'Connor,140,PG-13,7.844,4991,8.1,525944,8.4,7.1,7.9719999999999995,7.75,0.22199999999999953
+tt1253864,Immortals,2011-11-10,2011,en,"Canada, United States",Tarsem Singh,110,R,6.044,2794,6.0,182638,5.0,4.6,6.022,4.8,1.2220000000000004
+tt1210166,Moneyball,2011-09-23,2011,en,United States,Bennett Miller,133,PG-13,7.289,5731,7.6,504163,9.4,8.7,7.4445,9.05,-1.605500000000001
+tt1478338,Bridesmaids,2011-05-13,2011,en,United States,Paul Feig,125,R,6.5,4659,6.8,323706,8.9,7.5,6.65,8.2,-1.549999999999999
+tt1598778,Contagion,2011-09-08,2011,en,"United Arab Emirates, United States",Steven Soderbergh,106,PG-13,6.648,6511,6.8,329542,8.5,7.0,6.724,7.75,-1.0259999999999998
+tt0848228,The Avengers,2012-04-25,2012,en,United States,Joss Whedon,143,PG-13,8.017,37658,8.0,1555308,9.1,6.9,8.0085,8.0,0.00849999999999973
+tt1217209,Brave,2012-06-21,2012,en,"United States, Japan, United Kingdom","Mark Andrews, Brenda Chapman, Steve Purcell",93,PG,7.0,14113,7.1,475578,7.8,6.9,7.05,7.35,-0.2999999999999998
+tt0903624,The Hobbit: An Unexpected Journey,2012-12-12,2012,en,"New Zealand, United States",Peter Jackson,169,PG-13,7.371,19562,7.8,926871,6.4,5.8,7.5855,6.1,1.4855
+tt0948470,The Amazing Spider-Man,2012-06-23,2012,en,United States,Marc Webb,136,PG-13,6.733,18445,6.9,763493,7.1,6.6,6.8165,6.85,-0.033500000000000085
+tt1345836,The Dark Knight Rises,2012-07-17,2012,en,"United Kingdom, United States",Christopher Nolan,164,PG-13,7.794,24268,8.4,1990749,8.7,7.8,8.097,8.25,-0.15300000000000047
+tt1637725,Ted,2012-06-29,2012,en,United States,Seth MacFarlane,106,R,6.449,13117,6.9,704925,6.8,6.2,6.6745,6.5,0.1745000000000001
+tt1853728,Django Unchained,2012-12-25,2012,en,United States,Quentin Tarantino,165,R,8.19,27934,8.5,1878015,8.7,8.1,8.344999999999999,8.399999999999999,-0.054999999999999716
+tt1673434,The Twilight Saga: Breaking Dawn - Part 2,2012-11-13,2012,en,United States,Bill Condon,115,PG-13,6.456,9348,5.6,279805,4.9,5.2,6.0280000000000005,5.050000000000001,0.9779999999999998
+tt1772341,Wreck-It Ralph,2012-11-01,2012,en,United States,Rich Moore,101,PG,7.356,13029,7.7,494419,8.7,7.2,7.5280000000000005,7.949999999999999,-0.4219999999999988
+tt1667889,Ice Age: Continental Drift,2012-06-27,2012,en,"United States, United Kingdom, Canada","Steve Martino, Michael Thurmeier",88,PG,6.383,8075,6.5,240893,3.7,4.9,6.4415,4.300000000000001,2.141499999999999
+tt1446714,Prometheus,2012-05-30,2012,en,"United Kingdom, United States",Ridley Scott,124,R,6.594,13205,7.0,691831,7.3,6.4,6.797000000000001,6.85,-0.05299999999999905
+tt0454876,Life of Pi,2012-11-20,2012,en,"United States, Taiwan, United Kingdom, Canada, India, France",Ang Lee,127,PG,7.408,13731,7.9,697056,8.6,7.9,7.654,8.25,-0.5960000000000001
+tt1276104,Looper,2012-09-26,2012,en,"United States, China",Rian Johnson,119,R,6.907,10853,7.4,624435,9.3,8.4,7.1535,8.850000000000001,-1.6965000000000012
+tt1045658,Silver Linings Playbook,2012-11-16,2012,en,United States,David O. Russell,122,R,7.151,12616,7.7,770744,9.2,8.1,7.4254999999999995,8.649999999999999,-1.224499999999999
+tt1074638,Skyfall,2012-10-24,2012,en,"United Kingdom, United States, Turkey, China",Sam Mendes,143,PG-13,7.26,16083,7.8,768360,9.2,8.1,7.529999999999999,8.649999999999999,-1.1199999999999992
+tt1636826,Project X,2012-03-01,2012,en,United States,Nima Nourizadeh,88,R,6.884,6770,6.7,255328,2.9,4.6,6.792,3.75,3.042
+tt1645170,The Dictator,2012-05-15,2012,en,United States,Larry Charles,83,R,6.224,6412,6.5,362816,5.6,5.8,6.362,5.699999999999999,0.6620000000000008
+tt0837562,Hotel Transylvania,2012-09-20,2012,en,"United States, Canada",Genndy Tartakovsky,91,PG,6.962,9151,7.0,309621,4.5,4.7,6.981,4.6,2.3810000000000002
+tt1440129,Battleship,2012-04-11,2012,en,"Japan, United States",Peter Berg,131,PG-13,5.886,5919,5.8,268384,3.4,4.1,5.843,3.75,2.093
+tt0401729,John Carter,2012-03-07,2012,en,United States,Andrew Stanton,132,PG-13,6.359,6067,6.6,294974,5.2,5.1,6.4795,5.15,1.3294999999999995
+tt1277953,Madagascar 3: Europe's Most Wanted,2012-06-06,2012,en,United States,"Eric Darnell, Tom McGrath, Conrad Vernon",93,PG,6.63,6534,6.8,215044,7.8,6.0,6.715,6.9,-0.1850000000000005
+tt1922777,Sinister,2012-03-29,2012,en,"United States, United Kingdom, Canada",Scott Derrickson,110,R,6.874,6004,6.8,313734,6.4,5.3,6.837,5.85,0.9870000000000001
+tt1259521,The Cabin in the Woods,2012-04-12,2012,en,"Canada, United States",Drew Goddard,95,R,6.647,8497,7.0,489310,9.2,7.2,6.8235,8.2,-1.3764999999999992
+tt1232829,21 Jump Street,2012-03-14,2012,en,United States,"Phil Lord, Christopher Miller",109,R,6.886,10979,7.2,641161,8.5,6.9,7.043,7.7,-0.657
+tt1392170,The Hunger Games,2012-03-12,2012,en,United States,Gary Ross,142,PG-13,7.222,23230,7.2,1074757,8.4,6.8,7.211,7.6,-0.38899999999999935
+tt1386703,Total Recall,2012-08-02,2012,en,"United Kingdom, Canada, United States",Len Wiseman,118,PG-13,6.03,5852,6.2,275611,3.0,4.3,6.115,3.65,2.4650000000000003
+tt0790724,Jack Reacher,2012-12-20,2012,en,United States,Christopher McQuarrie,130,PG-13,6.66,7596,7.0,389208,6.4,5.0,6.83,5.7,1.13
+tt1446192,Rise of the Guardians,2012-11-21,2012,en,"United States, India",Peter Ramsey,97,PG,7.4,7119,7.2,207985,7.4,5.8,7.300000000000001,6.6,0.7000000000000011
+tt1397280,Taken 2,2012-09-27,2012,en,"France, United States, Turkey, United Kingdom",Olivier Megaton,92,PG-13,6.363,7080,6.2,335764,2.2,4.5,6.2815,3.35,2.9315
+tt1764651,The Expendables 2,2012-08-08,2012,en,"United States, Germany, China",Simon West,103,R,6.352,7150,6.6,334324,6.8,5.1,6.476,5.949999999999999,0.5260000000000007
+tt1194173,The Bourne Legacy,2012-08-08,2012,en,"United States, Japan, South Korea, Canada, United Arab Emirates, Philippines",Tony Gilroy,135,PG-13,6.244,6100,6.6,325874,5.6,6.1,6.422,5.85,0.5720000000000001
+tt1981677,Pitch Perfect,2012-09-28,2012,en,United States,Jason Moore,112,PG-13,7.273,6851,7.1,346142,8.1,6.6,7.1865,7.35,-0.16349999999999998
+tt1707386,Les Misérables,2012-12-18,2012,en,"United Kingdom, United States",Tom Hooper,158,PG-13,7.307,5560,7.5,360640,7.0,6.3,7.4035,6.65,0.7534999999999998
+tt1409024,Men in Black 3,2012-05-23,2012,en,"United States, United Arab Emirates",Barry Sonnenfeld,106,PG-13,6.5,10943,6.8,409954,6.7,5.8,6.65,6.25,0.40000000000000036
+tt1605630,American Reunion,2012-04-04,2012,en,United States,"Jon Hurwitz, Hayden Schlossberg",113,R,6.304,4690,6.7,233104,4.5,4.9,6.502000000000001,4.7,1.8020000000000005
+tt2382009,Nymphomaniac: Vol. II,2013-12-25,2013,en,"Denmark, Germany, Belgium, United Kingdom, France, Sweden",Lars von Trier,124,Not Rated,6.707,3124,6.6,103131,5.9,6.1,6.653499999999999,6.0,0.6534999999999993
+tt2752200,Young & Beautiful,2013-08-21,2013,fr,France,François Ozon,95,Not Rated,6.505,1315,6.7,40591,7.3,6.3,6.6025,6.8,-0.1974999999999998
+tt0993846,The Wolf of Wall Street,2013-12-25,2013,en,United States,Martin Scorsese,180,R,8.0,25828,8.2,1784314,7.9,7.5,8.1,7.7,0.39999999999999947
+tt1937390,Nymphomaniac: Vol. I,2013-12-25,2013,en,"Denmark, Germany, Belgium, United Kingdom, France, Sweden, United States",Lars von Trier,117,Not Rated,6.845,3629,6.9,138016,7.7,6.4,6.8725000000000005,7.050000000000001,-0.1775000000000002
+tt2294629,Frozen,2013-11-20,2013,en,United States,"Chris Buck, Jennifer Lee",102,PG,7.2,17521,7.4,708011,8.9,7.5,7.300000000000001,8.2,-0.8999999999999986
+tt1300854,Iron Man 3,2013-04-18,2013,en,United States,Shane Black,130,PG-13,6.931,23364,7.1,964747,7.9,6.2,7.015499999999999,7.050000000000001,-0.03450000000000131
+tt1457767,The Conjuring,2013-07-18,2013,en,United States,James Wan,112,R,7.536,12652,7.5,620597,8.6,6.8,7.518,7.699999999999999,-0.1819999999999995
+tt0816711,World War Z,2013-06-19,2013,en,"United States, United Kingdom",Marc Forster,116,PG-13,6.826,16462,7.0,778104,6.7,6.3,6.913,6.5,0.41300000000000026
+tt1663662,Pacific Rim,2013-07-11,2013,en,"United States, Mexico",Guillermo del Toro,131,PG-13,6.92,13294,6.9,555685,7.2,6.5,6.91,6.85,0.0600000000000005
+tt1670345,Now You See Me,2013-05-29,2013,en,"United States, France",Louis Leterrier,115,PG-13,7.331,16716,7.2,765172,5.1,5.0,7.2655,5.05,2.2155000000000005
+tt0770828,Man of Steel,2013-06-12,2013,en,"United Kingdom, United States",Zack Snyder,143,PG-13,6.643,16124,7.1,865769,5.6,5.5,6.871499999999999,5.55,1.3214999999999995
+tt1798709,Her,2013-12-18,2013,en,United States,Spike Jonze,126,R,7.839,15249,8.0,725639,9.5,9.1,7.9195,9.3,-1.3805000000000005
+tt1170358,The Hobbit: The Desolation of Smaug,2013-12-11,2013,en,"New Zealand, United States",Peter Jackson,161,PG-13,7.6,14141,7.8,752978,7.4,6.6,7.699999999999999,7.0,0.6999999999999993
+tt1981115,Thor: The Dark World,2013-10-30,2013,en,"United States, Iceland",Alan Taylor,112,PG-13,6.509,18276,6.7,776160,6.7,5.4,6.6045,6.050000000000001,0.5544999999999991
+tt1392214,Prisoners,2013-09-19,2013,en,United States,Denis Villeneuve,153,R,8.103,12992,8.2,922474,8.1,7.0,8.151499999999999,7.55,0.6014999999999988
+tt1690953,Despicable Me 2,2013-06-26,2013,en,"United States, France, Japan","Pierre Coffin, Chris Renaud",98,PG,6.944,11965,7.3,456712,7.5,6.2,7.122,6.85,0.27200000000000024
+tt0481499,The Croods,2013-03-15,2013,en,United States,"Kirk DeMicco, Chris Sanders",98,PG,6.9,7509,7.1,249657,7.1,5.5,7.0,6.3,0.7000000000000002
+tt1723121,We're the Millers,2013-08-07,2013,en,"United States, United Kingdom",Rawson Marshall Thurber,110,R,6.84,9424,7.0,520762,4.8,4.4,6.92,4.6,2.3200000000000003
+tt2312718,Homefront,2013-11-12,2013,en,United States,Gary Fleder,100,R,6.936,3808,6.5,140009,4.2,4.0,6.718,4.1,2.6180000000000003
+tt1288558,Evil Dead,2013-04-05,2013,en,"United States, New Zealand, Australia",Fede Alvarez,91,R,6.588,4987,6.5,210338,6.4,5.7,6.5440000000000005,6.050000000000001,0.4939999999999998
+tt1483013,Oblivion,2013-04-10,2013,en,"United States, United Kingdom, Japan, Iceland",Joseph Kosinski,124,PG-13,6.675,11453,7.0,583313,5.3,5.4,6.8375,5.35,1.4875000000000007
+tt2191701,Grown Ups 2,2013-07-11,2013,en,United States,Dennis Dugan,101,PG-13,6.142,4643,5.4,190524,0.8,1.9,5.771000000000001,1.35,4.421000000000001
+tt2194499,About Time,2013-09-04,2013,en,"United Kingdom, United States",Richard Curtis,123,R,7.906,9219,7.8,429483,7.0,5.5,7.853,6.25,1.6029999999999998
+tt1706620,Snowpiercer,2013-08-01,2013,ko,"South Korea, Czech Republic",Bong Joon Ho,126,R,6.909,10378,7.1,417858,9.4,8.4,7.0045,8.9,-1.8955000000000002
+tt1951264,The Hunger Games: Catching Fire,2013-11-15,2013,en,United States,Francis Lawrence,146,PG-13,7.427,18384,7.5,768630,9.0,7.6,7.4635,8.3,-0.8365000000000009
+tt1454468,Gravity,2013-10-03,2013,en,"United Kingdom, United States",Alfonso Cuarón,91,PG-13,7.168,16283,7.7,895643,9.6,9.6,7.434,9.6,-2.1659999999999995
+tt1951261,The Hangover Part III,2013-05-23,2013,en,United States,Todd Phillips,100,R,6.208,9202,5.9,360292,2.1,3.0,6.054,2.55,3.5040000000000004
+tt0795461,Scary Movie 5,2013-04-11,2013,en,United States,"Malcolm D. Lee, David Zucker",86,PG-13,4.788,3012,3.6,81742,0.4,1.1,4.194,0.75,3.444
+tt1979320,Rush,2013-09-02,2013,en,"United Kingdom, United States",Ron Howard,123,R,7.735,7788,8.1,554701,8.9,7.4,7.9175,8.15,-0.23249999999999993
+tt1351685,Jack the Giant Slayer,2013-02-27,2013,en,United States,Bryan Singer,114,PG-13,5.875,5200,6.3,153746,5.2,5.1,6.0875,5.15,0.9375
+tt1453405,Monsters University,2013-06-19,2013,en,United States,Dan Scanlon,104,G,7.0,11269,7.2,421121,8.0,6.5,7.1,7.25,-0.15000000000000036
+tt0359950,The Secret Life of Walter Mitty,2013-12-18,2013,en,"United States, United Kingdom",Ben Stiller,114,PG,7.218,8213,7.3,365611,5.2,5.4,7.259,5.300000000000001,1.9589999999999996
+tt1343092,The Great Gatsby,2013-05-09,2013,en,"Australia, United States",Baz Luhrmann,143,PG-13,7.351,12922,7.2,641730,4.9,5.5,7.2755,5.2,2.0755
+tt1091191,Lone Survivor,2013-12-24,2013,en,"United Kingdom, United States",Peter Berg,121,R,7.428,4720,7.5,323696,7.5,6.0,7.464,6.75,0.7140000000000004
+tt0816692,Interstellar,2014-11-05,2014,en,"United States, United Kingdom, Canada",Christopher Nolan,169,PG-13,8.471,39585,8.7,2516752,7.3,7.4,8.5855,7.35,1.2355
+tt1790864,The Maze Runner,2014-09-10,2014,en,"United States, United Kingdom",Wes Ball,113,PG-13,7.2,18046,6.8,557043,6.6,5.7,7.0,6.15,0.8499999999999996
+tt2582802,Whiplash,2014-10-10,2014,en,United States,Damien Chazelle,106,R,8.374,16555,8.5,1134459,9.4,8.9,8.437000000000001,9.15,-0.7129999999999992
+tt2310332,The Hobbit: The Battle of the Five Armies,2014-12-10,2014,en,"New Zealand, United States",Peter Jackson,144,R,7.3,15293,7.4,617163,5.9,5.9,7.35,5.9,1.4499999999999993
+tt2245084,Big Hero 6,2014-10-24,2014,en,United States,"Don Hall, Chris Williams",102,PG,7.723,16513,7.8,548572,9.0,7.4,7.7615,8.2,-0.43849999999999945
+tt2267998,Gone Girl,2014-10-01,2014,en,United States,David Fincher,149,R,7.9,19885,8.1,1166585,8.8,7.9,8.0,8.350000000000001,-0.3500000000000014
+tt1872181,The Amazing Spider-Man 2,2014-04-16,2014,en,United States,Marc Webb,142,PG-13,6.533,14168,6.6,588917,5.1,5.3,6.5665,5.199999999999999,1.3665000000000003
+tt0455944,The Equalizer,2014-09-24,2014,en,United States,Antoine Fuqua,132,R,7.286,9904,7.3,464792,6.1,5.7,7.292999999999999,5.9,1.392999999999999
+tt2084970,The Imitation Game,2014-11-14,2014,en,United States,Morten Tyldum,114,PG-13,7.985,18022,8.0,872710,9.0,7.1,7.9925,8.05,-0.057500000000000995
+tt2713180,Fury,2014-10-15,2014,en,"United States, China, United Kingdom",David Ayer,134,R,7.543,12876,7.6,607560,7.5,6.4,7.5715,6.95,0.6215000000000002
+tt1631867,Edge of Tomorrow,2014-05-27,2014,en,"United States, Canada, India, Australia",Doug Liman,113,PG-13,7.637,14984,7.9,802767,9.1,7.1,7.7684999999999995,8.1,-0.33150000000000013
+tt1646971,How to Train Your Dragon 2,2014-06-05,2014,en,"United States, India",Dean DeBlois,102,PG,7.679,10385,7.8,398152,9.2,7.7,7.7395,8.45,-0.7104999999999997
+tt2278388,The Grand Budapest Hotel,2014-02-26,2014,en,"United States, Germany",Wes Anderson,99,R,8.029,16020,8.1,968286,9.2,8.8,8.064499999999999,9.0,-0.9355000000000011
+tt2872718,Nightcrawler,2014-10-23,2014,en,United States,Dan Gilroy,117,R,7.709,11665,7.8,662221,9.5,7.6,7.7545,8.55,-0.7955000000000005
+tt2872732,Lucy,2014-07-25,2014,en,"France, Germany, Taiwan, Canada, United Kingdom",Luc Besson,89,R,6.474,17006,6.4,569730,6.7,6.2,6.437,6.45,-0.0129999999999999
+tt1267297,Hercules,2014-07-23,2014,en,"United States, Hungary, Croatia",Brett Ratner,98,PG-13,5.8,4330,6.0,171224,5.8,4.7,5.9,5.25,0.6500000000000004
+tt1911658,Penguins of Madagascar,2014-11-22,2014,en,"United States, Australia, India, Japan, Finland","Eric Darnell, Simon J. Smith",92,PG,6.531,4450,6.6,113406,7.4,5.3,6.5655,6.35,0.21550000000000047
+tt2911666,John Wick,2014-10-22,2014,en,United States,Chad Stahelski,101,R,7.453,20739,7.5,819124,8.6,6.8,7.4765,7.699999999999999,-0.2234999999999996
+tt1587310,Maleficent,2014-05-28,2014,en,"United States, Canada, United Kingdom",Robert Stromberg,97,PG,7.086,13684,6.9,420347,5.4,5.6,6.993,5.5,1.4930000000000003
+tt1951265,The Hunger Games: Mockingjay - Part 1,2014-11-19,2014,en,"United States, Canada, France",Francis Lawrence,123,PG-13,6.817,16683,6.6,541925,7.0,6.4,6.7085,6.7,0.00849999999999973
+tt2103281,Dawn of the Planet of the Apes,2014-07-08,2014,en,"United States, United Kingdom, Canada",Matt Reeves,130,PG-13,7.337,12188,7.6,508717,9.1,7.9,7.4685,8.5,-1.0315000000000003
+tt2015381,Guardians of the Galaxy,2014-07-30,2014,en,"United States, United Kingdom",James Gunn,121,PG-13,7.905,29617,8.0,1362435,9.1,7.6,7.952500000000001,8.35,-0.3974999999999991
+tt1877832,X-Men: Days of Future Past,2014-05-15,2014,en,"United Kingdom, United States, Canada",Bryan Singer,132,PG-13,7.53,16197,7.9,786991,9.0,7.5,7.715,8.25,-0.5350000000000001
+tt2109248,Transformers: Age of Extinction,2014-06-25,2014,en,"United States, China, Hong Kong",Michael Bay,165,PG-13,6.0,8709,5.6,347982,1.8,3.2,5.8,2.5,3.3
+tt1086772,Blended,2014-05-21,2014,en,United States,Frank Coraci,117,PG-13,6.89,3785,6.5,154097,1.6,3.1,6.695,2.35,4.345000000000001
+tt1490017,The Lego Movie,2014-02-06,2014,en,"United States, Denmark, Australia, Norway","Phil Lord, Christopher Miller",100,PG,7.422,8424,7.7,411857,9.6,8.3,7.561,8.95,-1.3889999999999993
+tt1291150,Teenage Mutant Ninja Turtles,2014-08-07,2014,en,United States,Jonathan Liebesman,101,PG-13,5.927,7164,5.8,229104,2.0,3.1,5.8635,2.55,3.3135000000000003
+tt0831387,Godzilla,2014-05-14,2014,en,"United States, Japan",Gareth Edwards,123,PG-13,6.353,9734,6.4,462092,7.6,6.2,6.3765,6.9,-0.5235000000000003
+tt2446042,Taken 3,2014-12-16,2014,en,"France, Spain, United States",Olivier Megaton,108,PG-13,6.26,6112,6.0,213322,1.3,2.6,6.13,1.9500000000000002,4.18
+tt2179136,American Sniper,2014-12-25,2014,en,United States,Clint Eastwood,133,R,7.412,13599,7.3,568760,7.1,7.3,7.356,7.199999999999999,0.15600000000000058
+tt1528100,Exodus: Gods and Kings,2014-12-03,2014,en,"United Kingdom, Spain, United States",Ridley Scott,150,PG-13,5.884,4836,6.0,186124,2.9,5.2,5.942,4.05,1.8920000000000003
+tt2828996,A Haunted House 2,2014-04-17,2014,en,United States,Michael Tiddes,86,R,6.174,1581,4.7,25195,0.8,1.7,5.437,1.25,4.187
+tt2333784,The Expendables 3,2014-08-07,2014,en,"United States, France, Germany, Bulgaria",Patrick Hughes,126,PG-13,6.204,5317,6.1,205920,3.2,3.5,6.151999999999999,3.35,2.801999999999999
+tt1253863,300: Rise of an Empire,2014-03-05,2014,en,"United States, Bulgaria",Noam Murro,102,R,6.115,6924,6.2,327913,4.5,4.8,6.157500000000001,4.65,1.5075000000000003
+tt1840309,Divergent,2014-03-14,2014,en,United States,Neil Burger,139,PG-13,6.904,13428,6.6,515954,4.1,4.8,6.752,4.449999999999999,2.3020000000000005
+tt2637276,Ted 2,2015-06-25,2015,en,United States,Seth MacFarlane,115,R,6.316,7954,6.3,258061,4.5,4.8,6.308,4.65,1.6579999999999995
+tt2096673,Inside Out,2015-06-17,2015,en,United States,"Pete Docter, Ronnie Del Carmen",95,PG,7.9,23386,8.1,905131,9.8,9.4,8.0,9.600000000000001,-1.6000000000000014
+tt2395427,Avengers: Age of Ultron,2015-04-22,2015,en,"United States, South Korea, Cambodia",Joss Whedon,141,PG-13,7.27,24346,7.3,998463,7.5,6.6,7.285,7.05,0.23500000000000032
+tt1392190,Mad Max: Fury Road,2015-05-13,2015,en,"Australia, United States",George Miller,120,R,7.632,23997,8.1,1198396,9.7,9.0,7.866,9.35,-1.484
+tt2322441,Fifty Shades of Grey,2015-02-11,2015,en,United States,Sam Taylor-Johnson,125,R,5.869,12353,4.2,354203,2.5,4.6,5.0344999999999995,3.55,1.4844999999999997
+tt3774694,Love,2015-07-15,2015,fr,"France, Belgium, Brazil",Gaspar Noé,135,TV-MA,6.45,2652,6.1,73447,4.2,5.1,6.275,4.65,1.625
+tt3659388,The Martian,2015-09-30,2015,en,"United States, United Kingdom, Hungary, Jordan",Ridley Scott,144,PG-13,7.695,21117,8.0,999128,9.1,8.0,7.8475,8.55,-0.7025000000000006
+tt2488496,Star Wars: The Force Awakens,2015-12-15,2015,en,"United States, United Kingdom",J.J. Abrams,138,PG-13,7.25,20480,7.7,1018738,9.3,8.0,7.475,8.65,-1.1750000000000007
+tt1661199,Cinderella,2015-03-06,2015,en,"United Kingdom, United States, Denmark, Canada, Italy",Kenneth Branagh,105,PG,6.823,7377,6.9,204139,8.4,6.7,6.8615,7.550000000000001,-0.6885000000000003
+tt2820852,Furious 7,2015-04-01,2015,en,"United States, China, Japan, Canada, United Arab Emirates",James Wan,137,PG-13,7.217,11246,7.1,437204,8.1,6.7,7.1585,7.4,-0.24150000000000027
+tt1727776,Scouts Guide to the Zombie Apocalypse,2015-10-23,2015,en,United States,Christopher Landon,93,R,6.572,2117,6.3,59087,4.4,3.2,6.436,3.8000000000000003,2.6359999999999997
+tt2802144,Kingsman: The Secret Service,2015-01-24,2015,en,"United Kingdom, United States",Matthew Vaughn,129,R,7.619,17759,7.7,775402,7.5,6.0,7.6594999999999995,6.75,0.9094999999999995
+tt3397884,Sicario,2015-09-17,2015,en,"United States, Mexico, Hong Kong",Denis Villeneuve,121,R,7.4,9501,7.7,527661,9.1,8.2,7.550000000000001,8.649999999999999,-1.0999999999999979
+tt2361509,The Intern,2015-09-23,2015,en,United States,Nancy Meyers,121,PG-13,7.229,7293,7.1,304419,5.9,5.1,7.1645,5.5,1.6645000000000003
+tt1979388,The Good Dinosaur,2015-11-14,2015,en,"United States, Japan",Peter Sohn,93,PG,6.737,5955,6.7,138579,7.6,6.6,6.718500000000001,7.1,-0.38149999999999906
+tt1823672,Chappie,2015-03-04,2015,en,"United States, South Africa, Mexico",Neill Blomkamp,120,R,6.788,8440,6.8,282686,3.2,4.1,6.7940000000000005,3.65,3.1440000000000006
+tt0369610,Jurassic World,2015-06-06,2015,en,"United States, Japan",Colin Trevorrow,124,PG-13,6.699,21512,6.9,723175,7.2,5.9,6.7995,6.550000000000001,0.2494999999999994
+tt2120120,Pixels,2015-07-16,2015,en,"United States, China, India, South Korea, United Kingdom, Canada, France, Germany, Poland, Australia, Brazil, Spain, Slovakia, Russia, Israel, Turkey",Chris Columbus,105,PG-13,5.773,8012,5.6,177787,1.7,2.7,5.6865,2.2,3.4864999999999995
+tt0478970,Ant-Man,2015-07-14,2015,en,United States,Peyton Reed,117,PG-13,7.065,20809,7.2,778683,8.3,6.4,7.1325,7.3500000000000005,-0.21750000000000025
+tt1663202,The Revenant,2015-12-25,2015,en,"United States, Hong Kong, Taiwan, Argentina",Alejandro G. Iñárritu,156,R,7.54,19243,8.0,947792,7.8,7.6,7.77,7.699999999999999,0.07000000000000028
+tt1340138,Terminator Genisys,2015-06-23,2015,en,"United States, Canada",Alan Taylor,126,PG-13,5.952,8937,6.3,305926,2.6,3.8,6.1259999999999994,3.2,2.9259999999999993
+tt3460252,The Hateful Eight,2015-12-25,2015,en,United States,Quentin Tarantino,168,R,7.756,15219,7.8,718072,7.4,6.8,7.7780000000000005,7.1,0.6780000000000008
+tt2381249,Mission: Impossible - Rogue Nation,2015-07-28,2015,en,"United States, China, United Kingdom, Austria, Morocco, Hong Kong",Christopher McQuarrie,131,PG-13,7.222,9676,7.4,445302,9.4,7.5,7.311,8.45,-1.1389999999999993
+tt4046784,Maze Runner: The Scorch Trials,2015-09-09,2015,en,United States,Wes Ball,131,PG-13,6.728,10983,6.3,301523,4.7,4.3,6.513999999999999,4.5,2.0139999999999993
+tt2379713,Spectre,2015-10-26,2015,en,"United Kingdom, United States, Morocco, Italy, Austria, Canada, Mexico",Sam Mendes,148,PG-13,6.569,11205,6.8,493010,6.3,6.0,6.6845,6.15,0.5344999999999995
+tt1798684,Southpaw,2015-07-22,2015,en,"United States, China, Hong Kong",Antoine Fuqua,124,R,7.363,5791,7.3,276562,5.9,5.7,7.3315,5.800000000000001,1.5314999999999994
+tt1964418,Tomorrowland,2015-05-19,2015,en,United States,Brad Bird,130,PG,6.292,7337,6.4,198340,4.9,6.0,6.346,5.45,0.8959999999999999
+tt1596363,The Big Short,2015-12-11,2015,en,United States,Adam McKay,130,R,7.366,9803,7.8,532875,8.9,8.1,7.583,8.5,-0.9169999999999998
+tt3235888,It Follows,2015-02-04,2015,en,United States,David Robert Mitchell,100,R,6.583,6881,6.8,296741,9.5,8.3,6.6915,8.9,-2.208500000000001
+tt0470752,Ex Machina,2015-01-21,2015,en,"United Kingdom, United States",Alex Garland,108,R,7.574,14204,7.7,633967,9.2,7.8,7.6370000000000005,8.5,-0.8629999999999995
+tt2908446,Insurgent,2015-03-18,2015,en,United States,Robert Schwentke,119,PG-13,6.359,10411,6.2,269895,2.9,4.2,6.2795000000000005,3.55,2.7295000000000007
+tt2224026,Home,2015-03-18,2015,en,"United States, India",Tim Johnson,94,PG,6.8,4206,6.5,120478,5.3,5.5,6.65,5.4,1.25
+tt3076658,Creed,2015-11-25,2015,en,United States,Ryan Coogler,133,PG-13,7.404,7921,7.6,330457,9.5,8.2,7.502,8.85,-1.3479999999999999
+tt2510894,Hotel Transylvania 2,2015-09-21,2015,en,"United States, Canada",Genndy Tartakovsky,89,PG,6.764,6106,6.6,160207,5.7,4.4,6.682,5.050000000000001,1.6319999999999997
+tt1617661,Jupiter Ascending,2015-02-04,2015,en,"United States, Australia","Lana Wachowski, Lilly Wachowski",127,PG-13,5.462,7082,5.3,200972,2.7,4.0,5.381,3.35,2.031
+tt5311514,Your Name.,2016-08-26,2016,ja,Japan,Makoto Shinkai,106,TV-PG,8.475,12472,8.4,385171,9.8,8.1,8.4375,8.95,-0.5124999999999993
+tt2948356,Zootopia,2016-02-11,2016,en,United States,"Byron Howard, Rich Moore, Jared Bush",108,PG,7.76,18003,8.0,625023,9.8,7.8,7.88,8.8,-0.9200000000000008
+tt5700672,Train to Busan,2016-07-20,2016,ko,South Korea,Yeon Sang-ho,118,Not Rated,7.7,8319,7.6,300921,9.5,7.3,7.65,8.4,-0.75
+tt4016934,The Handmaiden,2016-06-01,2016,ko,South Korea,Park Chan-wook,145,Not Rated,8.186,4283,8.1,199145,9.6,8.5,8.143,9.05,-0.907
+tt1431045,Deadpool,2016-02-09,2016,en,United States,Tim Miller,108,R,7.623,32650,8.0,1250978,8.5,6.5,7.8115000000000006,7.5,0.31150000000000055
+tt3498820,Captain America: Civil War,2016-04-27,2016,en,"United States, Germany, Iceland, United Kingdom","Anthony Russo, Joe Russo",147,PG-13,7.448,23956,7.8,925892,9.0,7.5,7.6240000000000006,8.25,-0.6259999999999994
+tt2119532,Hacksaw Ridge,2016-10-07,2016,en,United States,Mel Gibson,139,R,8.19,14788,8.1,679234,8.4,7.1,8.145,7.75,0.3949999999999996
+tt2674426,Me Before You,2016-06-01,2016,en,United States,Thea Sharrock,110,PG-13,7.917,13190,7.4,330388,5.5,5.1,7.6585,5.3,2.3585000000000003
+tt3065204,The Conjuring 2,2016-06-08,2016,en,United States,James Wan,134,R,7.292,9132,7.3,341821,8.0,6.5,7.295999999999999,7.25,0.045999999999999375
+tt2543164,Arrival,2016-11-10,2016,en,"Canada, United States",Denis Villeneuve,116,PG-13,7.625,19257,7.9,852057,9.4,8.1,7.7625,8.75,-0.9874999999999998
+tt2975590,Batman v Superman: Dawn of Justice,2016-03-23,2016,en,United States,Zack Snyder,151,R,5.994,18923,6.4,790738,2.8,4.4,6.197,3.6,2.597
+tt3783958,La La Land,2016-12-01,2016,en,"United States, Hong Kong",Damien Chazelle,128,PG-13,7.897,18041,8.0,759966,9.1,9.4,7.9485,9.25,-1.3014999999999999
+tt1211837,Doctor Strange,2016-10-25,2016,en,"United States, Hong Kong, Nepal",Scott Derrickson,115,PG-13,7.419,23363,7.5,877590,8.9,7.2,7.4595,8.05,-0.5905000000000005
+tt3183660,Fantastic Beasts and Where to Find Them,2016-11-16,2016,en,"United Kingdom, United States",David Yates,132,PG-13,7.307,19646,7.2,537711,7.4,6.6,7.253500000000001,7.0,0.2535000000000007
+tt3748528,Rogue One: A Star Wars Story,2016-12-14,2016,en,United States,Gareth Edwards,133,PG-13,7.5,16342,7.8,748381,8.4,6.5,7.65,7.45,0.20000000000000018
+tt4846340,Hidden Figures,2016-12-10,2016,en,United States,Theodore Melfi,127,PG,8.039,10380,7.8,285729,9.3,7.4,7.919499999999999,8.350000000000001,-0.4305000000000021
+tt2267968,Kung Fu Panda 3,2016-01-23,2016,en,"United States, China","Alessandro Carloni, Jennifer Yuh Nelson",95,PG,6.921,6546,7.1,215526,8.7,6.6,7.0105,7.6499999999999995,-0.6394999999999991
+tt3385516,X-Men: Apocalypse,2016-05-18,2016,en,United States,Bryan Singer,144,PG-13,6.522,13731,6.8,491572,4.7,5.2,6.661,4.95,1.7109999999999994
+tt3470600,Sing,2016-11-23,2016,en,"Japan, United States","Garth Jennings, Christophe Lourdelet",108,PG,7.123,8405,7.1,210521,7.1,5.9,7.1114999999999995,6.5,0.6114999999999995
+tt3393786,Jack Reacher: Never Go Back,2016-10-19,2016,en,"China, United States",Edward Zwick,118,PG-13,6.01,5308,6.2,191729,3.7,4.7,6.105,4.2,1.9050000000000002
+tt3110958,Now You See Me 2,2016-06-02,2016,en,"United States, Hong Kong",Jon M. Chu,129,PG-13,6.827,11533,6.4,357612,3.4,4.6,6.6135,4.0,2.6135
+tt2140479,The Accountant,2016-10-13,2016,en,United States,Gavin O'Connor,128,R,7.133,7309,7.3,392294,5.3,5.1,7.2165,5.199999999999999,2.0165000000000006
+tt1292566,How to Be Single,2016-02-08,2016,en,United States,Christian Ditter,110,R,6.253,3352,6.1,97725,4.5,5.1,6.1765,4.8,1.3765
+tt3040964,The Jungle Book,2016-04-07,2016,en,"United Kingdom, United States, New Zealand, France, Canada, India",Jon Favreau,106,PG,6.87,8474,7.3,304379,9.4,7.7,7.085,8.55,-1.4650000000000007
+tt3799694,The Nice Guys,2016-05-15,2016,en,"United Kingdom, United States",Shane Black,116,R,7.128,8606,7.4,410135,9.1,7.0,7.264,8.05,-0.7860000000000005
+tt2404435,The Magnificent Seven,2016-09-14,2016,en,"United States, Australia",Antoine Fuqua,132,PG-13,6.485,6375,6.9,240944,6.4,5.4,6.692500000000001,5.9,0.7925000000000004
+tt2005151,War Dogs,2016-08-18,2016,en,United States,Todd Phillips,114,R,6.941,5454,7.1,294013,6.2,5.7,7.0205,5.95,1.0705
+tt1985949,The Angry Birds Movie,2016-05-11,2016,en,"United States, Finland, Canada","Clay Kaytis, Fergal Reilly",97,PG,6.258,3966,6.3,117177,4.4,4.3,6.279,4.35,1.9290000000000003
+tt3289956,The Autopsy of Jane Doe,2016-12-21,2016,en,United Kingdom,André Øvredal,86,R,6.836,4690,6.8,160099,8.6,6.5,6.818,7.55,-0.7320000000000002
+tt4263482,The Witch,2016-02-19,2016,en,"United Kingdom, Canada, United States",Robert Eggers,92,R,7.002,7606,7.0,350836,9.1,8.4,7.0009999999999994,8.75,-1.7490000000000006
+tt4262980,Shin Godzilla,2016-07-29,2016,ja,Japan,"Shinji Higuchi, Hideaki Anno",120,PG-13,7.219,1547,6.9,45126,8.7,6.6,7.0595,7.6499999999999995,-0.5904999999999996
+tt4975722,Moonlight,2016-10-21,2016,en,United States,Barry Jenkins,111,R,7.358,7512,7.4,349429,9.8,9.9,7.379,9.850000000000001,-2.471000000000002
+tt2527336,Star Wars: The Last Jedi,2017-12-13,2017,en,United States,Rian Johnson,152,PG-13,6.753,16279,6.8,714411,9.1,8.4,6.7765,8.75,-1.9734999999999996
+tt1856101,Blade Runner 2049,2017-10-04,2017,en,"Spain, Canada, United States",Denis Villeneuve,164,R,7.6,15053,8.0,751317,8.8,8.1,7.8,8.45,-0.6499999999999995
+tt2250912,Spider-Man: Homecoming,2017-07-05,2017,en,United States,Jon Watts,133,PG-13,7.3,23093,7.4,795043,9.2,7.3,7.35,8.25,-0.9000000000000004
+tt2380307,Coco,2017-10-27,2017,en,"United States, Mexico","Adrian Molina, Lee Unkrich",105,PG,8.196,20887,8.4,704092,9.7,8.1,8.298,8.899999999999999,-0.6019999999999985
+tt3315342,Logan,2017-02-28,2017,en,United States,James Mangold,137,R,7.819,20332,8.1,917281,9.3,7.7,7.9595,8.5,-0.5404999999999998
+tt3896198,Guardians of the Galaxy Vol. 2,2017-04-19,2017,en,United States,James Gunn,136,PG-13,7.609,22859,7.6,828114,8.5,6.7,7.6045,7.6,0.0045000000000001705
+tt1396484,It,2017-09-06,2017,en,United States,Andy Muschietti,135,R,7.24,20264,7.3,694027,8.5,6.9,7.27,7.7,-0.4300000000000006
+tt3501632,Thor: Ragnarok,2017-10-02,2017,en,United States,Taika Waititi,130,PG-13,7.581,21939,7.9,892533,9.3,7.4,7.740500000000001,8.350000000000001,-0.6095000000000006
+tt3606752,Cars 3,2017-06-15,2017,en,"United States, Japan, Australia, United Kingdom, Canada",Brian Fee,102,G,6.854,6354,6.7,148184,7.0,5.9,6.777,6.45,0.32699999999999996
+tt4877122,The Emoji Movie,2017-07-23,2017,en,United States,Tony Leondis,86,PG,5.391,3306,3.5,76999,0.6,1.2,4.4455,0.8999999999999999,3.5455
+tt2543472,Wonder,2017-11-13,2017,en,"United States, Hong Kong, Canada",Stephen Chbosky,113,PG,8.1,8234,7.9,195058,8.6,6.6,8.0,7.6,0.40000000000000036
+tt5052448,Get Out,2017-02-24,2017,en,"United States, Japan",Jordan Peele,104,R,7.622,18804,7.8,814293,9.8,8.5,7.711,9.15,-1.439
+tt4425200,John Wick: Chapter 2,2017-02-08,2017,en,"United States, Italy, Hong Kong, Canada",Chad Stahelski,122,R,7.337,14185,7.4,564980,8.9,7.5,7.3685,8.2,-0.8314999999999992
+tt1293847,xXx: Return of Xander Cage,2017-01-13,2017,en,"China, Canada, United States",D.J. Caruso,107,PG-13,6.133,9211,5.2,101386,4.6,4.2,5.6665,4.4,1.2664999999999997
+tt5013056,Dunkirk,2017-07-19,2017,en,"United Kingdom, Netherlands, France, United States",Christopher Nolan,106,PG-13,7.451,17512,7.8,800591,9.2,9.4,7.6255,9.3,-1.674500000000001
+tt2771200,Beauty and the Beast,2017-03-16,2017,en,United States,Bill Condon,129,PG,6.968,15978,7.1,356758,7.1,6.5,7.034,6.8,0.23399999999999999
+tt0451279,Wonder Woman,2017-05-30,2017,en,"United States, China, Hong Kong",Patty Jenkins,141,PG-13,7.209,20860,7.3,732467,9.3,7.6,7.2545,8.45,-1.1954999999999991
+tt3890160,Baby Driver,2017-06-28,2017,en,"United Kingdom, United States",Edgar Wright,113,R,7.443,16778,7.5,682380,9.2,8.6,7.4715,8.899999999999999,-1.4284999999999988
+tt3731562,Kong: Skull Island,2017-03-08,2017,en,"United States, China, Vietnam, India, Australia, Canada, United Kingdom, Singapore",Jordan Vogt-Roberts,118,PG-13,6.552,11098,6.7,371895,7.5,6.2,6.6259999999999994,6.85,-0.2240000000000002
+tt4972582,Split,2017-01-19,2017,en,"United States, Japan",M. Night Shyamalan,117,PG-13,7.341,18278,7.3,616174,7.9,6.3,7.3205,7.1,0.22050000000000036
+tt2316204,Alien: Covenant,2017-05-09,2017,en,"United Kingdom, United States",Ridley Scott,122,R,6.174,9373,6.4,344333,6.5,6.5,6.287000000000001,6.5,-0.2129999999999992
+tt1790809,Pirates of the Caribbean: Dead Men Tell No Tales,2017-05-23,2017,en,"United States, Australia, United Kingdom, Canada","Joachim Rønning, Espen Sandberg",129,PG-13,6.653,12754,6.5,381325,3.0,3.9,6.576499999999999,3.45,3.126499999999999
+tt5726616,Call Me by Your Name,2017-10-01,2017,en,"Brazil, France, Italy, United States",Luca Guadagnino,132,R,8.092,12718,7.8,351228,9.5,9.4,7.946,9.45,-1.5039999999999996
+tt1485796,The Greatest Showman,2017-12-20,2017,en,"United States, China",Michael Gracey,105,PG,7.859,10022,7.5,342749,5.6,4.8,7.6795,5.199999999999999,2.4795000000000007
+tt0974015,Justice League,2017-11-15,2017,en,"United States, Canada, United Kingdom",Zack Snyder,120,PG-13,6.072,13630,6.0,502540,3.9,4.5,6.036,4.2,1.8359999999999994
+tt3450958,War for the Planet of the Apes,2017-07-11,2017,en,"United States, Canada",Matt Reeves,140,PG-13,7.217,9686,7.4,324617,9.4,8.2,7.3085,8.8,-1.4915000000000003
+tt3371366,Transformers: The Last Knight,2017-06-16,2017,en,"United States, China, Canada",Michael Bay,154,PG-13,6.0,6672,5.2,184025,1.6,2.7,5.6,2.1500000000000004,3.4499999999999993
+tt5073620,Below Her Mouth,2017-02-10,2017,en,Canada,April Mullen,92,Not Rated,6.792,1277,5.5,15882,2.1,4.2,6.146,3.1500000000000004,2.9959999999999996
+tt1469304,Baywatch,2017-05-25,2017,en,"United Kingdom, China, United States",Seth Gordon,116,R,6.084,8480,5.5,217240,1.8,3.7,5.792,2.75,3.042
+tt4649466,Kingsman: The Golden Circle,2017-09-20,2017,en,"United Kingdom, United States, Italy",Matthew Vaughn,141,R,6.945,11099,6.7,400623,5.1,4.4,6.8225,4.75,2.0725
+tt4630562,The Fate of the Furious,2017-04-12,2017,en,"United States, China, Japan, Mexico",F. Gary Gray,136,PG-13,6.855,10784,6.6,273831,6.7,5.6,6.7275,6.15,0.5774999999999997
+tt1972591,King Arthur: Legend of the Sword,2017-05-10,2017,en,"United Kingdom, United States, India, Canada",Guy Ritchie,126,PG-13,6.555,6032,6.7,243115,3.1,4.1,6.6274999999999995,3.5999999999999996,3.0275
+tt4481414,Gifted,2017-04-07,2017,en,United States,Marc Webb,101,PG-13,7.996,5916,7.6,157423,7.3,6.0,7.798,6.65,1.1479999999999997
+tt4116284,The Lego Batman Movie,2017-02-08,2017,en,"United States, Denmark, Australia",Chris McKay,104,PG,7.24,5380,7.3,190619,8.9,7.5,7.27,8.2,-0.9299999999999997
+tt3532216,American Made,2017-08-18,2017,en,United States,Doug Liman,115,R,6.903,4958,7.1,231091,8.5,6.5,7.0015,7.5,-0.49849999999999994
+tt2345759,The Mummy,2017-06-06,2017,en,"United States, China, Japan",Alex Kurtzman,110,PG-13,5.516,7612,5.4,220647,1.5,3.4,5.458,2.45,3.008
+tt2283362,Jumanji: Welcome to the Jungle,2017-12-09,2017,en,"United States, Canada",Jake Kasdan,119,PG-13,6.8,14429,6.9,501548,7.7,5.8,6.85,6.75,0.09999999999999964
+tt4154756,Avengers: Infinity War,2018-04-25,2018,en,"United States, Norway","Anthony Russo, Joe Russo",149,PG-13,8.234,31849,8.4,1368739,8.5,6.8,8.317,7.65,0.6669999999999998
+tt4633694,Spider-Man: Into the Spider-Verse,2018-12-06,2018,en,"Canada, United States","Bob Persichetti, Peter Ramsey, Rodney Rothman",117,PG,8.393,17144,8.4,777014,9.7,8.7,8.3965,9.2,-0.8034999999999997
+tt1677720,Ready Player One,2018-03-28,2018,en,"United States, India, Singapore, Canada, United Kingdom, Japan, Australia",Steven Spielberg,140,PG-13,7.583,16819,7.4,540503,7.1,6.4,7.4915,6.75,0.7415000000000003
+tt4477536,Fifty Shades Freed,2018-01-17,2018,en,"China, United States",James Foley,105,R,6.673,8330,4.6,80950,1.1,3.1,5.6365,2.1,3.5364999999999998
+tt1825683,Black Panther,2018-02-13,2018,en,United States,Ryan Coogler,134,PG-13,7.362,23416,7.3,907405,9.6,8.8,7.3309999999999995,9.2,-1.8689999999999998
+tt5463162,Deadpool 2,2018-05-15,2018,en,"United States, Canada",David Leitch,119,R,7.49,19147,7.6,742720,8.3,6.6,7.545,7.45,0.09499999999999975
+tt6966692,Green Book,2018-11-16,2018,en,"United States, China, Japan",Peter Farrelly,130,PG-13,8.223,12806,8.2,682124,7.7,6.9,8.211500000000001,7.300000000000001,0.9115000000000002
+tt3606756,Incredibles 2,2018-06-14,2018,en,"United States, Japan",Brad Bird,118,PG,7.451,13631,7.5,366471,9.3,8.0,7.4755,8.65,-1.1745
+tt1727824,Bohemian Rhapsody,2018-10-24,2018,en,"United Kingdom, United States",Bryan Singer,134,PG-13,7.957,17727,7.9,638785,6.0,4.9,7.9285,5.45,2.4784999999999995
+tt7784604,Hereditary,2018-06-07,2018,en,United States,Ari Aster,127,R,7.293,8520,7.3,453527,9.0,8.7,7.2965,8.85,-1.5534999999999997
+tt4881806,Jurassic World: Fallen Kingdom,2018-06-06,2018,en,"United States, China",J.A. Bayona,128,PG-13,6.53,12710,6.1,377561,4.7,5.1,6.3149999999999995,4.9,1.4149999999999991
+tt1477834,Aquaman,2018-12-07,2018,en,United States,James Wan,143,PG-13,6.9,14869,6.8,552623,6.6,5.5,6.85,6.05,0.7999999999999998
+tt1270797,Venom,2018-09-28,2018,en,"United States, China",Ruben Fleischer,112,PG-13,6.825,17180,6.6,601600,3.1,3.5,6.7125,3.3,3.4125000000000005
+tt4912910,Mission: Impossible - Fallout,2018-07-25,2018,en,"United States, China, France, Norway",Christopher McQuarrie,147,PG-13,7.448,9094,7.7,419025,9.8,8.7,7.574,9.25,-1.6760000000000002
+tt6644200,A Quiet Place,2018-04-03,2018,en,United States,John Krasinski,90,PG-13,7.391,15282,7.5,652123,9.6,8.2,7.4455,8.899999999999999,-1.4544999999999986
+tt5814060,The Nun,2018-09-05,2018,en,United States,Corin Hardy,96,R,5.902,7145,5.4,194981,2.4,4.6,5.651,3.5,2.151
+tt5052474,Sicario: Day of the Soldado,2018-06-27,2018,en,United States,Stefano Sollima,122,R,6.938,4011,7.1,189324,6.2,6.1,7.019,6.15,0.8689999999999998
+tt3778644,Solo: A Star Wars Story,2018-05-15,2018,en,United States,Ron Howard,135,PG-13,6.6,9226,6.9,406107,6.9,6.2,6.75,6.550000000000001,0.1999999999999993
+tt3766354,The Equalizer 2,2018-07-19,2018,en,United States,Antoine Fuqua,121,R,6.786,5940,6.7,228463,5.2,5.0,6.743,5.1,1.6430000000000007
+tt2709692,The Grinch,2018-11-08,2018,en,United States,"Yarrow Cheney, Scott Mosier",85,PG,6.867,4423,6.4,111173,6.0,5.1,6.6335,5.55,1.0835
+tt5095030,Ant-Man and the Wasp,2018-07-04,2018,en,"United States, Canada",Peyton Reed,118,PG-13,6.903,14134,7.0,493940,8.7,7.0,6.951499999999999,7.85,-0.8985000000000003
+tt5848272,Ralph Breaks the Internet,2018-11-20,2018,en,"United States, Singapore","Phil Johnston, Rich Moore",112,PG,7.159,8068,7.0,202975,8.8,7.1,7.0794999999999995,7.95,-0.8705000000000007
+tt4779682,The Meg,2018-08-09,2018,en,"United States, China",Jon Turteltaub,113,PG-13,6.247,8161,5.7,226090,4.7,4.6,5.9735,4.65,1.3234999999999992
+tt5164214,Ocean's Eight,2018-06-07,2018,en,United States,Gary Ross,110,PG-13,6.959,8762,6.3,257432,6.9,6.1,6.6295,6.5,0.12950000000000017
+tt6343314,Creed II,2018-11-21,2018,en,United States,Steven Caple Jr.,130,PG-13,7.027,5766,7.1,167419,8.3,6.6,7.0634999999999994,7.45,-0.38650000000000073
+tt2231461,Rampage,2018-04-11,2018,en,United States,Brad Peyton,107,PG-13,6.446,7478,6.1,201100,5.1,4.5,6.273,4.8,1.4729999999999999
+tt4500922,Maze Runner: The Death Cure,2018-01-10,2018,en,United States,Wes Ball,143,PG-13,7.082,8365,6.3,188591,4.2,5.0,6.691,4.6,2.091
+tt5220122,Hotel Transylvania 3: Summer Vacation,2018-06-28,2018,en,"United States, South Korea",Genndy Tartakovsky,97,PG,6.85,4687,6.3,97963,6.2,5.4,6.574999999999999,5.800000000000001,0.7749999999999986
+tt2798920,Annihilation,2018-02-22,2018,en,"United Kingdom, United States",Alex Garland,115,R,6.4,9320,6.8,391083,8.8,7.9,6.6,8.350000000000001,-1.7500000000000018
+tt2873282,Red Sparrow,2018-02-15,2018,en,"United States, Hungary, Austria",Francis Lawrence,140,R,6.5,6340,6.6,216295,4.5,5.3,6.55,4.9,1.6499999999999995
+tt1365519,Tomb Raider,2018-03-05,2018,en,"United Kingdom, United States",Roar Uthaug,119,PG-13,6.365,8325,6.3,241327,5.2,4.8,6.3325,5.0,1.3324999999999996
+tt3829266,The Predator,2018-09-05,2018,en,"Canada, United States, United Kingdom, India, Australia, Brazil, China",Shane Black,107,R,5.624,5122,5.3,161300,3.4,4.8,5.462,4.1,1.362
+tt2737304,Bird Box,2018-12-13,2018,en,United States,Susanne Bier,124,R,6.825,10539,6.6,416211,6.4,5.1,6.7125,5.75,0.9625000000000004
+tt1259528,Den of Thieves,2018-01-18,2018,en,United States,Christian Gudegast,140,R,6.866,3380,7.0,151710,4.2,4.9,6.933,4.550000000000001,2.382999999999999
+tt4701182,Bumblebee,2018-11-22,2018,en,"United States, China",Travis Knight,114,PG-13,6.7,6596,6.7,205892,9.1,6.6,6.7,7.85,-1.1499999999999995
+tt6751668,Parasite,2019-05-30,2019,ko,South Korea,Bong Joon Ho,132,R,8.494,20544,8.5,1148210,9.9,9.7,8.497,9.8,-1.3030000000000008
+tt7798634,Ready or Not,2019-08-21,2019,en,"United States, Canada","Matt Bettinelli-Olpin, Tyler Gillett",95,R,7.1,5351,6.9,243060,8.9,6.4,7.0,7.65,-0.6500000000000004
+tt4154796,Avengers: Endgame,2019-04-24,2019,en,United States,"Anthony Russo, Joe Russo",181,PG-13,8.234,27619,8.4,1442446,9.4,7.8,8.317,8.6,-0.2829999999999995
+tt7286456,Joker,2019-10-01,2019,en,"United States, Canada, Australia",Todd Phillips,122,R,8.125,27627,8.3,1690149,6.8,5.9,8.2125,6.35,1.8625000000000007
+tt6320628,Spider-Man: Far From Home,2019-06-28,2019,en,"United States, Czech Republic, Australia, Canada, Italy",Jon Watts,129,PG-13,7.396,16890,7.3,637793,9.1,6.9,7.348,8.0,-0.6520000000000001
+tt5113040,The Secret Life of Pets 2,2019-05-24,2019,en,"Japan, United States","Chris Renaud, Jonathan del Val",86,PG,6.945,3312,6.4,77477,6.0,5.5,6.6725,5.75,0.9225000000000003
+tt2527338,Star Wars: The Rise of Skywalker,2019-12-18,2019,en,"United States, United Kingdom",J.J. Abrams,141,PG-13,6.271,10789,6.3,536918,5.1,5.3,6.2855,5.199999999999999,1.0855000000000006
+tt8946378,Knives Out,2019-11-27,2019,en,United States,Rian Johnson,130,PG-13,7.84,13944,7.9,875016,9.7,8.2,7.87,8.95,-1.0799999999999992
+tt7131622,Once Upon a Time... in Hollywood,2019-07-24,2019,en,"United States, United Kingdom, China",Quentin Tarantino,161,R,7.421,14775,7.6,959546,8.6,8.4,7.5105,8.5,-0.9894999999999996
+tt3741700,Godzilla: King of the Monsters,2019-05-29,2019,en,"United States, Japan, China",Michael Dougherty,132,PG-13,6.7,6672,6.0,226912,4.2,4.8,6.35,4.5,1.8499999999999996
+tt4126476,After,2019-04-11,2019,en,United States,Jenny Gage,105,PG-13,7.108,8507,5.3,75034,1.8,3.0,6.204,2.4,3.804
+tt4520988,Frozen II,2019-11-20,2019,en,"United States, Japan","Chris Buck, Jennifer Lee",103,PG,7.2,10253,6.8,216694,7.7,6.4,7.0,7.050000000000001,-0.05000000000000071
+tt1979376,Toy Story 4,2019-06-19,2019,en,United States,Josh Cooley,100,G,7.5,10471,7.6,310352,9.6,8.4,7.55,9.0,-1.4500000000000002
+tt8579674,1917,2019-12-25,2019,en,"United Kingdom, United States, India, Spain",Sam Mendes,119,R,7.987,13477,8.2,769457,8.8,7.8,8.093499999999999,8.3,-0.2065000000000019
+tt6105098,The Lion King,2019-07-12,2019,en,"United States, United Kingdom, Kenya",Jon Favreau,118,PG,7.098,10720,6.8,290328,5.2,5.5,6.949,5.35,1.5990000000000002
+tt4154664,Captain Marvel,2019-03-06,2019,en,"United States, Australia","Anna Boden, Ryan Fleck",123,PG-13,6.783,16698,6.7,658051,7.9,6.4,6.7415,7.15,-0.4085000000000001
+tt2386490,How to Train Your Dragon: The Hidden World,2019-01-03,2019,en,"United States, Japan",Dean DeBlois,104,PG,7.751,7068,7.4,175859,9.0,7.1,7.5755,8.05,-0.4745000000000008
+tt6146586,John Wick: Chapter 3 - Parabellum,2019-05-15,2019,en,"United States, Morocco, Ukraine, Italy",Chad Stahelski,130,R,7.438,11666,7.4,476412,8.9,7.3,7.4190000000000005,8.1,-0.6809999999999992
+tt9426210,Weathering with You,2019-07-19,2019,ja,"Japan, China",Makoto Shinkai,112,PG-13,7.978,2615,7.5,68685,9.2,7.2,7.739,8.2,-0.4609999999999994
+tt6806448,Fast & Furious Presents: Hobbs & Shaw,2019-07-31,2019,en,"United States, Japan",David Leitch,137,PG-13,6.831,7724,6.4,255155,6.7,6.0,6.615500000000001,6.35,0.2655000000000012
+tt1950186,Ford v Ferrari,2019-11-13,2019,en,United States,James Mangold,152,PG-13,8.006,8926,8.1,553839,9.2,8.1,8.053,8.649999999999999,-0.5969999999999978
+tt6139732,Aladdin,2019-05-22,2019,en,"United States, United Kingdom, Singapore, Canada, Czech Republic, Serbia, China",Guy Ritchie,128,PG,7.085,10587,6.9,312476,5.7,5.3,6.9925,5.5,1.4924999999999997
+tt7975244,Jumanji: The Next Level,2019-12-04,2019,en,United States,Jake Kasdan,123,PG-13,6.874,9318,6.6,316072,7.2,5.8,6.737,6.5,0.2370000000000001
+tt10627720,Ne Zha,2019-07-26,2019,zh,China,Yu Yang,110,Not Rated,7.888,848,7.3,21890,8.8,5.6,7.593999999999999,7.2,0.39399999999999924
+tt7456310,Anna,2019-06-19,2019,en,"France, United States, Canada, Russia, Serbia, Guadeloupe",Luc Besson,118,R,6.717,2971,6.7,106703,3.4,4.0,6.7085,3.7,3.0084999999999997
+tt8772262,Midsommar,2019-07-03,2019,en,"United States, Sweden",Ari Aster,148,R,7.152,8021,7.1,481955,8.3,7.2,7.1259999999999994,7.75,-0.6240000000000006
+tt0437086,Alita: Battle Angel,2019-01-31,2019,en,"United States, Japan, Canada",Robert Rodriguez,122,PG-13,7.245,9940,7.3,321252,6.1,5.3,7.2725,5.699999999999999,1.5725000000000007
+tt7349950,It Chapter Two,2019-09-04,2019,en,"United States, Canada",Andy Muschietti,169,R,6.838,9571,6.5,353654,6.2,5.8,6.6690000000000005,6.0,0.6690000000000005
+tt0448115,Shazam!,2019-03-29,2019,en,"United States, Canada",David F. Sandberg,132,PG-13,6.978,10166,7.0,412905,9.0,7.1,6.989,8.05,-1.0610000000000008
+tt4777008,Maleficent: Mistress of Evil,2019-10-16,2019,en,"United Kingdom, Canada, United States, France",Joachim Rønning,119,PG,7.294,6461,6.6,130828,4.0,4.3,6.946999999999999,4.15,2.796999999999999
+tt6450804,Terminator: Dark Fate,2019-10-23,2019,en,"United States, Hungary, Spain, China",Tim Miller,128,R,6.4,5635,6.2,210760,7.0,5.4,6.300000000000001,6.2,0.10000000000000053
+tt1302006,The Irishman,2019-11-01,2019,en,United States,Martin Scorsese,209,R,7.576,7469,7.8,468945,9.5,9.4,7.688,9.45,-1.7619999999999996
+tt3281548,Little Women,2019-12-25,2019,en,United States,Greta Gerwig,135,PG,7.9,6802,7.8,283447,9.5,9.1,7.85,9.3,-1.450000000000001
+tt6565702,Dark Phoenix,2019-06-05,2019,en,United States,Simon Kinberg,113,PG-13,5.963,7047,5.7,227430,2.2,4.3,5.8315,3.25,2.5815
+tt5884052,Pokémon Detective Pikachu,2019-05-03,2019,en,"United Kingdom, Canada, Japan, United States",Rob Letterman,104,PG,6.907,7323,6.5,196534,6.8,5.3,6.7035,6.05,0.6535000000000002
+tt6095472,The Angry Birds Movie 2,2019-08-02,2019,en,"Finland, United States, Canada, Kazakhstan","John Rice, Thurop Van Orman",97,PG,7.046,1869,6.4,42212,7.2,6.0,6.723000000000001,6.6,0.12300000000000111
+tt6472976,Five Feet Apart,2019-03-14,2019,en,United States,Justin Baldoni,116,PG-13,8.215,5902,7.2,95803,5.2,5.3,7.7075,5.25,2.4574999999999996
+tt6723592,Tenet,2020-08-22,2020,en,"United Kingdom, United States",Christopher Nolan,150,PG-13,7.174,11050,7.3,684003,7.0,6.9,7.237,6.95,0.2869999999999999
+tt3794354,Sonic the Hedgehog,2020-02-12,2020,en,"United States, Japan, Canada, United Kingdom",Jeff Fowler,99,PG,7.284,10367,6.5,192228,6.4,4.7,6.8919999999999995,5.550000000000001,1.3419999999999987
+tt2948372,Soul,2020-12-25,2020,en,United States,"Pete Docter, Kemp Powers",100,PG,8.093,11356,8.0,441986,9.5,8.3,8.0465,8.9,-0.8535000000000004
+tt8244784,The Hunt,2020-03-11,2020,en,"United States, China, Japan",Craig Zobel,90,R,6.639,3609,6.6,150338,5.7,5.0,6.6195,5.35,1.2695000000000007
+tt7737786,Greenland,2020-07-29,2020,en,"United States, United Kingdom",Ric Roman Waugh,119,PG-13,7.126,5255,6.4,153226,7.8,6.4,6.763,7.1,-0.33699999999999974
+tt7126948,Wonder Woman 1984,2020-12-16,2020,en,United States,Patty Jenkins,151,PG-13,6.367,9020,5.3,310651,5.7,6.0,5.8335,5.85,-0.016499999999999737
+tt8936646,Extraction,2020-04-23,2020,en,"United States, India, Thailand, Australia, Canada, Bangladesh",Sam Hargrave,116,R,7.291,6579,6.8,287244,6.7,5.6,7.0455000000000005,6.15,0.8955000000000002
+tt7713068,Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn),2020-02-05,2020,en,United States,Cathy Yan,109,R,6.878,10780,6.1,282042,7.9,6.0,6.489,6.95,-0.4610000000000003
+tt8850222,Peninsula,2020-07-15,2020,ko,South Korea,Yeon Sang-ho,116,Not Rated,6.719,2569,5.5,42670,5.5,5.1,6.109500000000001,5.3,0.8095000000000008
+tt10600398,We Can Be Heroes,2020-12-25,2020,en,United States,Robert Rodriguez,100,PG,5.949,813,4.7,19369,7.6,5.1,5.3245000000000005,6.35,-1.0254999999999992
+tt7846844,Enola Holmes,2020-09-23,2020,en,United States,Harry Bradbeer,123,PG-13,7.226,6527,6.6,245450,9.1,6.8,6.913,7.949999999999999,-1.036999999999999
+tt10362466,After We Collided,2020-09-02,2020,en,United States,Roger Kumble,105,R,7.155,5454,5.1,43720,1.3,1.4,6.1274999999999995,1.35,4.7775
+tt6048922,Greyhound,2020-07-09,2020,en,"United States, Canada, China",Aaron Schneider,91,PG-13,7.407,3282,7.0,131335,7.8,6.4,7.2035,7.1,0.10350000000000037
+tt1502397,Bad Boys for Life,2020-01-15,2020,en,United States,"Adil El Arbi, Bilall Fallah",124,R,7.115,8715,6.5,196819,7.6,5.9,6.8075,6.75,0.05750000000000011
+tt7556122,The Old Guard,2020-07-09,2020,en,"United States, United Kingdom, Morocco",Gina Prince-Bythewood,125,R,7.097,4786,6.7,208963,8.0,7.0,6.8985,7.5,-0.6014999999999997
+tt8367814,The Gentlemen,2020-01-01,2020,en,"United States, United Kingdom",Guy Ritchie,113,R,7.663,6554,7.8,452815,7.6,5.1,7.7315000000000005,6.35,1.3815000000000008
+tt2850386,The Croods: A New Age,2020-11-25,2020,en,"United States, Japan",Joel Crawford,95,PG,7.442,4122,6.9,60294,7.6,5.6,7.171,6.6,0.5710000000000006
+tt6673612,Dolittle,2020-01-02,2020,en,"United States, China, Japan",Stephen Gaghan,101,PG,6.576,3861,5.6,78473,1.5,2.6,6.087999999999999,2.05,4.037999999999999
+tt7146812,Onward,2020-02-29,2020,en,"United States, Japan",Dan Scanlon,102,PG,7.641,6545,7.4,184850,8.8,6.1,7.5205,7.45,0.07050000000000001
+tt4566758,Mulan,2020-09-04,2020,en,"United States, China",Niki Caro,115,PG-13,6.829,7023,5.8,167252,7.1,6.6,6.3145,6.85,-0.5354999999999999
+tt5774060,Underwater,2020-01-08,2020,en,United States,William Eubank,95,PG-13,6.279,3434,5.9,106059,4.8,4.8,6.0895,4.8,1.2895000000000003
+tt5198068,Wolfwalkers,2020-10-26,2020,en,"Ireland, Luxembourg, France, China, United States","Tomm Moore, Ross Stewart",103,PG,8.192,1368,8.0,44353,9.9,8.7,8.096,9.3,-1.2040000000000006
+tt6473066,Clouds,2020-10-09,2020,en,United States,Justin Baldoni,121,PG-13,8.24,1048,7.5,12175,8.3,5.5,7.87,6.9,0.9699999999999998
+tt0293429,Mortal Kombat,2021-04-07,2021,en,United States,Simon McQuoid,110,R,6.977,6325,6.1,205042,5.5,4.4,6.5385,4.95,1.5884999999999998
+tt10872600,Spider-Man: No Way Home,2021-12-15,2021,en,United States,Jon Watts,148,PG-13,7.933,21893,8.1,1017543,9.3,7.1,8.0165,8.2,-0.18349999999999866
+tt1160419,Dune,2021-09-15,2021,en,"Canada, United States",Denis Villeneuve,155,PG-13,7.78,14796,8.0,1038179,8.3,7.4,7.890000000000001,7.8500000000000005,0.040000000000000036
+tt12361974,Zack Snyder's Justice League,2021-03-18,2021,en,United States,Zack Snyder,242,R,8.088,10763,7.9,472346,7.1,5.4,7.994,6.25,1.7439999999999998
+tt9376612,Shang-Chi and the Legend of the Ten Rings,2021-09-01,2021,en,United States,Destin Daniel Cretton,132,PG-13,7.495,10328,7.3,486812,9.2,7.1,7.3975,8.149999999999999,-0.7524999999999986
+tt3228774,Cruella,2021-05-26,2021,en,"United States, United Kingdom, Ireland, Australia, Canada",Craig Gillespie,134,PG-13,7.971,10015,7.3,293600,7.5,5.9,7.6355,6.7,0.9355000000000002
+tt11083552,Wrath of Man,2021-04-22,2021,en,"United Kingdom, United States",Guy Ritchie,119,R,7.6,6052,7.1,237787,6.8,5.7,7.35,6.25,1.0999999999999996
+tt7888964,Nobody,2021-03-18,2021,en,"United States, China, Japan",Ilya Naishuller,92,R,7.879,8268,7.4,391880,8.3,6.4,7.6395,7.3500000000000005,0.2894999999999994
+tt6264654,Free Guy,2021-08-11,2021,en,"United States, Canada",Shawn Levy,115,PG-13,7.45,9752,7.1,487068,8.0,6.2,7.275,7.1,0.1750000000000007
+tt3480822,Black Widow,2021-07-07,2021,en,United States,Cate Shortland,134,PG-13,7.168,11195,6.6,476594,7.9,6.8,6.884,7.35,-0.4659999999999993
+tt9777666,The Tomorrow War,2021-09-03,2021,en,United States,Chris McKay,138,PG-13,7.467,4070,6.6,251689,5.1,4.5,7.0335,4.8,2.2335000000000003
+tt7069210,The Conjuring: The Devil Made Me Do It,2021-05-25,2021,en,United States,Michael Chaves,112,R,7.353,6503,6.2,168696,5.6,5.3,6.7765,5.449999999999999,1.3265000000000011
+tt14331144,Jujutsu Kaisen 0,2021-12-24,2021,ja,Japan,Sunghoo Park,112,PG-13,8.098,1718,7.8,59986,9.6,7.1,7.949,8.35,-0.4009999999999998
+tt5034838,Godzilla vs. Kong,2021-03-24,2021,en,"United States, Australia, Hong Kong",Adam Wingard,113,PG-13,7.534,10590,6.3,263824,7.5,5.9,6.917,6.7,0.21699999999999964
+tt11235772,The Voyeurs,2021-08-25,2021,en,United States,Michael Mohan,116,R,6.511,1164,6.1,44090,4.5,5.4,6.3055,4.95,1.3555000000000001
+tt9032400,Eternals,2021-11-03,2021,en,United States,Chloé Zhao,156,PG-13,6.773,9093,6.2,423444,4.7,5.2,6.4864999999999995,4.95,1.5364999999999993
+tt6467266,Sing 2,2021-12-01,2021,en,"Japan, United States","Garth Jennings, Christophe Lourdelet",110,PG,7.832,4750,7.3,100000,7.2,4.9,7.566,6.050000000000001,1.5159999999999991
+tt7097896,Venom: Let There Be Carnage,2021-09-30,2021,en,"United States, Canada, United Kingdom",Andy Serkis,97,PG-13,6.745,11131,5.9,300820,5.8,4.9,6.3225,5.35,0.9725000000000001
+tt2382320,No Time to Die,2021-09-29,2021,en,"United Kingdom, United States",Cary Joji Fukunaga,163,PG-13,7.339,7064,7.3,481524,8.3,6.8,7.3195,7.550000000000001,-0.23050000000000104
+tt8332922,A Quiet Place Part II,2021-05-21,2021,en,United States,John Krasinski,97,PG-13,7.433,7341,7.2,315806,9.1,7.1,7.3165,8.1,-0.7835000000000001
+tt6856242,The King's Man,2021-12-22,2021,en,"United Kingdom, United States",Matthew Vaughn,131,R,6.711,5031,6.3,193928,4.1,4.4,6.5055,4.25,2.2554999999999996
+tt5109280,Raya and the Last Dragon,2021-03-03,2021,en,United States,"Don Hall, Carlos López Estrada, Paul Briggs",107,PG,7.8,7252,7.3,186413,9.3,7.4,7.55,8.350000000000001,-0.8000000000000016
+tt10366460,CODA,2021-08-13,2021,en,"France, Canada, United States",Sian Heder,111,PG-13,7.891,2570,8.0,204556,9.4,7.2,7.9455,8.3,-0.3545000000000007
+tt12801262,Luca,2021-06-17,2021,en,United States,Enrico Casarosa,95,PG,7.783,8922,7.4,222432,9.1,7.1,7.5915,8.1,-0.5084999999999997
+tt6932874,The Boss Baby: Family Business,2021-07-01,2021,en,United States,Tom McGrath,107,PG,7.331,2681,5.9,26125,4.6,3.9,6.615500000000001,4.25,2.365500000000001
+tt6920084,Resident Evil: Welcome to Raccoon City,2021-11-24,2021,en,"Canada, Germany",Johannes Roberts,107,R,5.935,2676,5.2,71905,3.0,4.4,5.5675,3.7,1.8674999999999997
+tt10838180,The Matrix Resurrections,2021-12-16,2021,en,"United States, Australia",Lana Wachowski,148,R,6.333,6432,5.6,301242,6.3,6.3,5.9665,6.3,-0.3334999999999999
+tt6654210,Infinite,2021-09-09,2021,en,United States,Antoine Fuqua,106,PG-13,6.564,2125,5.5,70002,1.7,2.8,6.032,2.25,3.782
+tt3420504,Finch,2021-11-04,2021,en,"United States, India",Miguel Sapochnik,115,PG-13,7.804,3923,6.9,110382,7.4,5.7,7.352,6.550000000000001,0.8019999999999996
+tt7991608,Red Notice,2021-11-04,2021,en,"United States, Italy",Rawson Marshall Thurber,118,PG-13,6.733,6400,6.3,353719,3.7,3.7,6.5165,3.7,2.8164999999999996
+tt5433138,F9,2021-05-19,2021,en,"Japan, United States, Georgia, United Kingdom",Justin Lin,143,PG-13,7.007,7678,5.2,179684,5.9,5.8,6.1035,5.85,0.2535000000000007
+tt1745960,Top Gun: Maverick,2022-05-21,2022,en,United States,Joseph Kosinski,130,PG-13,8.152,10838,8.2,855273,9.6,7.8,8.175999999999998,8.7,-0.5240000000000009
+tt1630029,Avatar: The Way of Water,2022-12-14,2022,en,United States,James Cameron,192,PG-13,7.59,14043,7.5,601100,7.6,6.7,7.545,7.15,0.3949999999999996
+tt1877830,The Batman,2022-03-01,2022,en,United States,Matt Reeves,176,PG-13,7.66,11856,7.8,923764,8.5,7.2,7.73,7.85,-0.11999999999999922
+tt9419884,Doctor Strange in the Multiverse of Madness,2022-05-04,2022,en,United States,Sam Raimi,126,PG-13,7.225,10261,6.9,543288,7.3,6.0,7.0625,6.65,0.41249999999999964
+tt11866324,Prey,2022-08-02,2022,en,United States,Dan Trachtenberg,100,R,7.659,7672,7.1,267591,9.4,7.1,7.3795,8.25,-0.8704999999999998
+tt14114802,The Outfit,2022-02-25,2022,en,United Kingdom,Graham Moore,105,R,7.083,1341,7.2,83010,8.6,6.9,7.141500000000001,7.75,-0.6084999999999994
+tt6443346,Black Adam,2022-10-19,2022,en,"Canada, Hungary, New Zealand, United States",Jaume Collet-Serra,125,PG-13,6.811,6987,6.1,303175,3.9,4.1,6.4555,4.0,2.4555
+tt9114286,Black Panther: Wakanda Forever,2022-11-09,2022,en,United States,Ryan Coogler,161,PG-13,7.004,7425,6.6,368850,8.4,6.7,6.802,7.550000000000001,-0.7480000000000011
+tt8097030,Turning Red,2022-03-10,2022,en,"United States, Canada",Domee Shi,100,PG,7.318,5759,6.9,171863,9.5,8.3,7.109,8.9,-1.7910000000000004
+tt8041270,Jurassic World Dominion,2022-06-01,2022,en,"United States, China",Colin Trevorrow,147,PG-13,6.601,7009,5.6,245361,2.9,3.8,6.1005,3.3499999999999996,2.7505000000000006
+tt6710474,Everything Everywhere All at Once,2022-03-24,2022,en,United States,"Daniel Kwan, Daniel Scheinert",139,R,7.722,7885,7.7,627115,9.3,8.1,7.711,8.7,-0.988999999999999
+tt10640346,Babylon,2022-12-22,2022,en,United States,Damien Chazelle,189,R,7.358,3748,7.1,204188,5.7,6.1,7.228999999999999,5.9,1.3289999999999988
+tt9764362,The Menu,2022-11-17,2022,en,United States,Mark Mylod,107,R,7.173,6132,7.2,496461,8.8,7.1,7.1865000000000006,7.95,-0.7634999999999996
+tt2180339,Deep Water,2022-03-17,2022,en,"Australia, United States, Canada",Adrian Lyne,115,R,5.821,1626,5.5,69441,3.5,5.3,5.6605,4.4,1.2604999999999995
+tt12412888,Sonic the Hedgehog 2,2022-03-30,2022,en,"United States, Japan",Jeff Fowler,122,PG,7.432,5845,6.5,115967,6.9,4.7,6.966,5.800000000000001,1.1659999999999995
+tt10648342,Thor: Love and Thunder,2022-07-06,2022,en,"Australia, United States",Taika Waititi,118,PG-13,6.37,8521,6.1,459337,6.3,5.7,6.234999999999999,6.0,0.23499999999999943
+tt12593682,Bullet Train,2022-08-03,2022,en,"United States, Japan",David Leitch,127,R,7.414,7472,7.3,519374,5.3,4.9,7.356999999999999,5.1,2.2569999999999997
+tt1649418,The Gray Man,2022-07-13,2022,en,"United States, Czech Republic, United Kingdom, Canada, France, Denmark, Thailand, Vietnam, Cambodia","Anthony Russo, Joe Russo",122,PG-13,6.902,4202,6.5,272240,4.5,4.9,6.7010000000000005,4.7,2.0010000000000003
+tt11365186,Redeeming Love,2022-01-21,2022,en,United States,D.J. Caruso,134,PG-13,7.829,738,6.7,18365,1.1,3.2,7.2645,2.1500000000000004,5.1145
+tt15325794,Fall,2022-08-11,2022,en,"United Kingdom, United States",Scott Mann,107,PG-13,7.106,4493,6.4,132169,7.9,6.2,6.753,7.050000000000001,-0.2970000000000006
+tt21819250,Selena Gomez: My Mind & Me,2022-11-04,2022,en,United States,Alek Keshishian,95,R,8.497,590,7.3,6723,9.7,6.8,7.8985,8.25,-0.3514999999999997
+tt5113044,Minions: The Rise of Gru,2022-06-29,2022,en,United States,"Kyle Balda, Brad Ableson, Jonathan del Val",87,PG,7.27,3997,6.5,102656,6.9,5.6,6.885,6.25,0.6349999999999998
+tt7214954,Luck,2022-08-05,2022,en,"United States, Spain","Peggy Holmes, Javier Abad",105,G,7.722,1942,6.5,35004,4.8,4.8,7.111000000000001,4.8,2.311000000000001
+tt13560574,X,2022-03-17,2022,en,"United States, New Zealand",Ti West,105,R,6.717,3924,6.5,221644,9.4,8.0,6.608499999999999,8.7,-2.0915
+tt11245972,Scream,2022-01-12,2022,en,United States,"Matt Bettinelli-Olpin, Tyler Gillett",114,R,6.686,3846,6.3,184069,7.6,6.0,6.493,6.8,-0.3069999999999995
+tt8178634,RRR,2022-03-24,2022,te,India,S.S. Rajamouli,187,TV-MA,7.7,1580,7.8,201689,9.6,8.3,7.75,8.95,-1.1999999999999993
+tt4123432,Fantastic Beasts: The Secrets of Dumbledore,2022-04-06,2022,en,"United Kingdom, United States",David Yates,142,PG-13,6.627,5067,6.2,191265,4.6,4.7,6.4135,4.65,1.7634999999999996
+tt15474916,Smile,2022-09-23,2022,en,United States,Parker Finn,115,R,6.666,4022,6.5,227711,8.0,6.8,6.583,7.4,-0.8170000000000002
+tt14846026,Sisu,2022-09-09,2022,fi,"Finland, United States, United Kingdom",Jalmari Helander,91,R,7.408,2806,6.9,116816,9.4,7.0,7.154,8.2,-1.0459999999999994
+tt9848626,Hotel Transylvania: Transformania,2022-01-31,2022,en,United States,"Derek Drymon, Jennifer Kluska",87,PG,7.035,3005,6.0,46388,4.7,4.6,6.5175,4.65,1.8674999999999997
+tt7405458,A Man Called Otto,2022-12-28,2022,en,"United States, Sweden, Canada, Ireland, United Kingdom",Marc Forster,126,PG-13,7.75,3556,7.5,207902,7.0,5.1,7.625,6.05,1.5750000000000002
+tt10676048,The Marvels,2023-11-08,2023,en,United States,Nia DaCosta,105,PG-13,5.94,3342,5.5,161921,6.3,5.0,5.720000000000001,5.65,0.07000000000000028
+tt6718170,The Super Mario Bros. Movie,2023-04-05,2023,en,"Japan, United States","Aaron Horvath, Michael Jelenic, Pierre Leduc",92,PG,7.587,10577,7.0,292599,5.9,4.6,7.2935,5.25,2.0435
+tt15398776,Oppenheimer,2023-07-19,2023,en,"United States, United Kingdom",Christopher Nolan,180,R,8.031,11685,8.2,1024033,9.3,9.0,8.1155,9.15,-1.0344999999999995
+tt9362722,Spider-Man: Across the Spider-Verse,2023-05-31,2023,en,United States,"Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",140,PG,8.332,8523,8.5,509515,9.5,8.6,8.416,9.05,-0.6340000000000003
+tt14849194,The Holdovers,2023-10-27,2023,en,United States,Alexander Payne,133,R,7.649,2477,7.9,247029,9.7,8.2,7.7745,8.95,-1.1754999999999995
+tt1517268,Barbie,2023-07-19,2023,en,"United States, United Kingdom",Greta Gerwig,114,PG-13,6.926,11033,6.8,667737,8.8,8.0,6.8629999999999995,8.4,-1.5370000000000008
+tt10366206,John Wick: Chapter 4,2023-03-21,2023,en,"United States, Germany",Chad Stahelski,169,R,7.706,7867,7.6,405485,9.4,7.8,7.6530000000000005,8.6,-0.9469999999999992
+tt5433140,Fast X,2023-05-17,2023,en,"United States, China, Japan, Spain, United Kingdom, Iceland",Louis Leterrier,141,PG-13,6.998,6283,5.7,145538,5.6,5.6,6.349,5.6,0.7490000000000006
+tt13345606,Evil Dead Rise,2023-04-12,2023,en,"Ireland, New Zealand, United States",Lee Cronin,96,R,6.916,3628,6.5,165402,8.5,6.9,6.708,7.7,-0.992
+tt6791350,Guardians of the Galaxy Vol. 3,2023-05-03,2023,en,"United States, New Zealand, France, Canada",James Gunn,150,PG-13,7.925,8236,7.9,470167,8.2,6.4,7.9125,7.3,0.6124999999999998
+tt9663764,Aquaman and the Lost Kingdom,2023-12-20,2023,en,"United States, United Kingdom, Canada, Australia, Iceland",James Wan,124,PG-13,6.522,3462,5.6,117603,3.3,4.2,6.061,3.75,2.311
+tt26047818,Anyone But You,2023-12-21,2023,en,"United States, Australia",Will Gluck,103,R,6.78,3037,6.1,163540,5.3,5.2,6.4399999999999995,5.25,1.1899999999999995
+tt15789038,Elemental,2023-06-14,2023,en,United States,Peter Sohn,101,PG,7.577,5262,7.0,163663,7.3,5.8,7.2885,6.55,0.7385000000000002
+tt0439572,The Flash,2023-06-13,2023,en,"United States, Canada, Australia, New Zealand",Andy Muschietti,144,PG-13,6.614,4960,6.6,246759,6.2,5.5,6.606999999999999,5.85,0.7569999999999997
+tt13238346,Past Lives,2023-06-02,2023,en,"United States, South Korea",Celine Song,105,PG-13,7.709,2292,7.8,171844,9.5,9.4,7.7545,9.45,-1.6954999999999991
+tt6166392,Wonka,2023-12-06,2023,en,"United States, United Kingdom, Canada",Paul King,116,PG,7.038,4360,6.9,188015,8.2,6.6,6.969,7.3999999999999995,-0.43099999999999916
+tt9603212,Mission: Impossible - Dead Reckoning Part One,2023-07-08,2023,en,United States,Christopher McQuarrie,163,PG-13,7.502,5077,7.6,326383,9.6,8.1,7.551,8.85,-1.2989999999999995
+tt17024450,The Equalizer 3,2023-08-30,2023,en,"United States, Italy, Australia",Antoine Fuqua,109,R,7.287,3685,6.8,160776,7.6,5.8,7.0435,6.699999999999999,0.3435000000000006
+tt14230458,Poor Things,2023-12-07,2023,en,"Ireland, United Kingdom, United States, Hungary",Yorgos Lanthimos,141,R,7.645,5450,7.7,391223,9.2,8.8,7.672499999999999,9.0,-1.3275000000000006
+tt6495056,Migration,2023-12-06,2023,en,"Japan, United States",Benjamin Renner,83,PG,7.35,2224,6.6,45901,7.3,5.6,6.975,6.449999999999999,0.5250000000000004
+tt5090568,Transformers: Rise of the Beasts,2023-06-06,2023,en,"United States, Canada, United Kingdom, New Zealand, Hungary, Peru, China",Steven Caple Jr.,127,PG-13,7.171,5243,6.0,129623,5.1,4.2,6.5855,4.65,1.9354999999999993
+tt16419074,Air,2023-04-05,2023,en,United States,Ben Affleck,111,R,7.3,2311,7.4,190839,9.3,7.3,7.35,8.3,-0.9500000000000011
+tt9224104,Meg 2: The Trench,2023-08-02,2023,en,"United States, China, Thailand, Germany, Canada, United Kingdom",Ben Wheatley,116,PG-13,6.379,3939,5.0,101683,2.7,4.0,5.6895,3.35,2.3394999999999997
+tt23289160,Godzilla Minus One,2023-11-03,2023,ja,Japan,Takashi Yamazaki,124,PG-13,7.568,3132,7.7,200436,9.9,8.1,7.634,9.0,-1.3659999999999997
+tt5971474,The Little Mermaid,2023-05-18,2023,en,United States,Rob Marshall,135,PG,6.276,3296,7.2,177541,6.7,5.9,6.7379999999999995,6.300000000000001,0.43799999999999883
+tt16431870,The Family Plan,2023-12-14,2023,en,United States,Simon Cellan Jones,118,PG-13,7.217,1864,6.3,62349,2.7,3.9,6.7585,3.3,3.4585
+tt6587046,The Boy and the Heron,2023-07-14,2023,ja,Japan,Hayao Miyazaki,124,PG-13,7.402,2612,7.3,123968,9.6,9.1,7.351,9.35,-1.9989999999999997
+tt17663992,Scream VI,2023-03-08,2023,en,United States,"Matt Bettinelli-Olpin, Tyler Gillett",122,R,6.95,3156,6.4,147729,7.7,6.1,6.675000000000001,6.9,-0.22499999999999964
+tt23736044,Monster,2023-06-02,2023,ja,Japan,Hirokazu Koreeda,127,PG-13,7.912,872,7.8,40489,9.7,7.9,7.856,8.8,-0.9440000000000008
+tt11858890,The Creator,2023-09-27,2023,en,"United States, Japan, Cambodia",Gareth Edwards,133,PG-13,7.006,3790,6.7,194415,6.7,6.3,6.853,6.5,0.35299999999999976
+tt4589218,Five Nights at Freddy's,2023-10-25,2023,en,United States,Emma Tammi,109,PG-13,7.326,4988,5.4,135714,3.3,3.3,6.3629999999999995,3.3,3.0629999999999997
+tt3291150,Expend4bles,2023-09-15,2023,en,United States,Scott Waugh,103,R,6.072,1867,4.8,55479,1.4,3.0,5.436,2.2,3.2359999999999998
+tt10954600,Ant-Man and the Wasp: Quantumania,2023-02-15,2023,en,"United States, Australia, Canada",Peyton Reed,124,PG-13,6.2,5791,6.0,268749,4.6,4.8,6.1,4.699999999999999,1.4000000000000004
+tt6263850,Deadpool & Wolverine,2024-07-24,2024,en,"United States, Canada",Shawn Levy,128,R,7.557,8548,7.5,565006,7.7,5.6,7.5285,6.65,0.8784999999999998
+tt22022452,Inside Out 2,2024-06-11,2024,en,United States,Kelsey Mann,96,PG,7.544,6631,7.5,245290,9.1,7.3,7.522,8.2,-0.677999999999999
+tt21692408,Kung Fu Panda 4,2024-03-02,2024,en,"United States, China, Japan","Mike Mitchell, Stephanie Stine",94,PG,7.0,3467,6.3,78494,7.1,5.4,6.65,6.25,0.40000000000000036
+tt15314262,The Beekeeper,2024-01-08,2024,en,"United Kingdom, United States",David Ayer,105,R,7.24,4158,6.3,179196,7.1,5.3,6.77,6.199999999999999,0.5700000000000003
+tt7510222,Despicable Me 4,2024-06-20,2024,en,United States,"Chris Renaud, Patrick Delage",94,PG,6.985,3174,6.2,76384,5.6,5.2,6.5925,5.4,1.1925
+tt13622970,Moana 2,2024-11-21,2024,en,"United States, Canada","David G. Derrick Jr., Jason Hand, Dana Ledoux Miller",100,PG,6.999,3043,6.3,124885,6.1,5.8,6.6495,5.949999999999999,0.6995000000000005
+tt1262426,Wicked,2024-10-16,2024,en,"United Kingdom, United States, Canada",Jon M. Chu,160,PG,6.908,2999,7.4,191746,8.8,7.3,7.154,8.05,-0.8960000000000008
+tt15239678,Dune: Part Two,2024-02-27,2024,en,"United States, Canada, United Arab Emirates, Hungary, Italy, New Zealand, Jordan, Gambia",Denis Villeneuve,166,PG-13,8.125,7870,8.4,734902,9.2,7.9,8.2625,8.55,-0.2875000000000014
+tt18259086,Sonic the Hedgehog 3,2024-12-19,2024,en,"United States, Japan",Jeff Fowler,110,PG,7.61,3242,6.9,79715,8.6,5.6,7.255000000000001,7.1,0.15500000000000114
+tt16366836,Venom: The Last Dance,2024-10-22,2024,en,"United States, United Kingdom, Spain, Canada",Kelly Marcel,110,PG-13,6.7,4166,6.0,149838,4.0,4.1,6.35,4.05,2.3
+tt29623480,The Wild Robot,2024-09-12,2024,en,"United States, Japan",Chris Sanders,102,PG,8.304,5989,8.2,216281,9.7,8.5,8.251999999999999,9.1,-0.8480000000000008
+tt14539740,Godzilla x Kong: The New Empire,2024-03-27,2024,en,"United States, Australia",Adam Wingard,115,PG-13,7.044,4622,6.0,132830,5.4,4.7,6.522,5.050000000000001,1.4719999999999995
+tt9466114,The Idea of You,2024-05-02,2024,en,United States,Michael Showalter,115,R,7.302,1920,6.3,82785,8.0,6.7,6.801,7.35,-0.5489999999999995
+tt17526714,The Substance,2024-09-07,2024,en,"United Kingdom, France",Coralie Fargeat,141,R,7.134,5932,7.2,416556,8.9,7.8,7.167,8.35,-1.1829999999999998
+tt18412256,Alien: Romulus,2024-08-13,2024,en,"United Kingdom, United States, Hungary, Australia, New Zealand, Canada",Fede Alvarez,119,R,7.164,4495,7.1,285643,8.0,6.4,7.132,7.2,-0.0680000000000005
+tt4772188,Flow,2024-08-29,2024,lv,"Latvia, Belgium, France",Gints Zilbalodis,85,PG,8.1,2777,7.9,121667,9.7,8.7,8.0,9.2,-1.1999999999999993
+tt9214772,Monkey Man,2024-04-03,2024,en,"Canada, Singapore, United States",Dev Patel,121,R,6.876,1389,6.8,98051,8.9,7.0,6.838,7.95,-1.112
+tt8790086,Kraven the Hunter,2024-12-11,2024,en,"United Kingdom, Iceland, Canada, United States",J.C. Chandor,127,R,6.434,2311,5.5,78716,1.5,3.5,5.9670000000000005,2.5,3.4670000000000005
+tt12037194,Furiosa: A Mad Max Saga,2024-05-22,2024,en,"Australia, United States",George Miller,148,R,7.5,4820,7.5,311953,9.0,7.9,7.5,8.45,-0.9499999999999993
+tt11389872,Kingdom of the Planet of the Apes,2024-05-08,2024,en,"United States, Canada",Wes Ball,145,PG-13,7.052,4223,6.8,166568,8.0,6.6,6.926,7.3,-0.37399999999999967
+tt23468450,Longlegs,2024-07-10,2024,en,"Canada, United States",Osgood Perkins,101,R,6.529,2612,6.5,219990,8.5,7.7,6.5145,8.1,-1.5854999999999997
+tt9218128,Gladiator II,2024-11-13,2024,en,"United Kingdom, United States",Ridley Scott,148,R,6.614,4370,6.5,288555,7.0,6.4,6.557,6.7,-0.1429999999999998
+tt20215234,Conclave,2024-10-25,2024,en,"United Kingdom, United States",Edward Berger,120,PG,7.185,3360,7.4,257839,9.3,7.9,7.2925,8.600000000000001,-1.307500000000001
+tt13186482,Mufasa: The Lion King,2024-12-18,2024,en,"United States, Canada",Barry Jenkins,118,PG,7.304,2634,6.6,80914,5.6,5.6,6.952,5.6,1.3520000000000003
+tt4919268,Bad Boys: Ride or Die,2024-06-05,2024,en,United States,"Adil El Arbi, Bilall Fallah",115,R,7.323,3309,6.5,113239,6.5,5.4,6.9115,5.95,0.9615
+tt28607951,Anora,2024-10-14,2024,en,United States,Sean Baker,139,R,7.063,3109,7.4,270515,9.3,9.1,7.2315000000000005,9.2,-1.9684999999999988
+tt1684562,The Fall Guy,2024-04-24,2024,en,"Canada, Australia, United States",David Leitch,126,PG-13,6.958,3697,6.8,261545,8.2,7.3,6.879,7.75,-0.8710000000000004
+tt29268110,Smile 2,2024-10-16,2024,en,"United States, Canada",Parker Finn,127,R,6.586,2127,6.7,133105,8.6,6.7,6.643000000000001,7.65,-1.0069999999999997
+tt27911000,Terrifier 3,2024-10-09,2024,en,United States,Damien Leone,125,Unrated,6.784,1929,6.2,61278,7.8,6.2,6.492,7.0,-0.508
+tt11762114,Mean Girls,2024-01-10,2024,en,United States,"Samantha Jayne, Arturo Perez Jr.",112,PG-13,5.88,717,5.5,40605,6.8,5.8,5.6899999999999995,6.3,-0.6100000000000003
+tt8864596,Transformers One,2024-09-11,2024,en,United States,Josh Cooley,104,PG,7.964,1596,7.6,62745,8.9,6.5,7.782,7.7,0.08199999999999985
+tt5040012,Nosferatu,2024-12-25,2024,en,United States,Robert Eggers,132,R,6.708,3612,7.1,264518,8.5,7.8,6.904,8.15,-1.2460000000000004
+tt30057084,Babygirl,2024-12-25,2024,en,"Netherlands, United States",Halina Reijn,114,R,5.697,1179,5.8,79489,7.6,7.9,5.7485,7.75,-2.0015
+tt5779228,The Garfield Movie,2024-04-30,2024,en,"United States, United Kingdom, Hong Kong",Mark Dindal,101,PG,6.995,1427,5.7,26657,3.6,3.1,6.3475,3.35,2.9975

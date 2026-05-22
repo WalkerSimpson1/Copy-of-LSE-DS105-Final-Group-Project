@@ -14,13 +14,33 @@
       "original_language": "en",
       "original_title": "Avengers: Infinity War",
       "overview": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
-      "popularity": 47.326,
+      "popularity": 41.4899,
       "poster_path": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
       "release_date": "2018-04-25",
       "softcore": false,
       "video": false,
-      "vote_average": 8.234,
-      "vote_count": 31849
+      "vote_average": 8.235,
+      "vote_count": 31944
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/9ywA15OAiwjSTvg3cBs9B7kOCBF.jpg",
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "id": 337167,
+      "title": "Fifty Shades Freed",
+      "original_language": "en",
+      "original_title": "Fifty Shades Freed",
+      "overview": "Believing they have left behind shadowy figures from their past, newlyweds Christian and Ana fully embrace an inextricable connection and shared life of luxury. But just as she steps into her role as Mrs. Grey and he relaxes into an unfamiliar stability, new threats could jeopardize their happy ending before it even begins.",
+      "popularity": 23.6685,
+      "poster_path": "/jjPJ4s3DWZZvI4vw8Xfi4Vqa1Q8.jpg",
+      "release_date": "2018-01-17",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.675,
+      "vote_count": 8339
     },
     {
       "adult": false,
@@ -36,54 +56,13 @@
       "original_language": "en",
       "original_title": "Spider-Man: Into the Spider-Verse",
       "overview": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
-      "popularity": 21.6603,
+      "popularity": 20.5045,
       "poster_path": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
       "release_date": "2018-12-06",
       "softcore": false,
       "video": false,
       "vote_average": 8.393,
-      "vote_count": 17144
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/5a7lMDn3nAj2ByO0X1fg6BhUphR.jpg",
-      "genre_ids": [
-        12,
-        28,
-        878
-      ],
-      "id": 333339,
-      "title": "Ready Player One",
-      "original_language": "en",
-      "original_title": "Ready Player One",
-      "overview": "When the creator of a popular video game system dies, a virtual contest is created to compete for his fortune.",
-      "popularity": 20.6783,
-      "poster_path": "/pU1ULUq8D3iRxl1fdX2lZIzdHuI.jpg",
-      "release_date": "2018-03-28",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.583,
-      "vote_count": 16819
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/9ywA15OAiwjSTvg3cBs9B7kOCBF.jpg",
-      "genre_ids": [
-        18,
-        10749
-      ],
-      "id": 337167,
-      "title": "Fifty Shades Freed",
-      "original_language": "en",
-      "original_title": "Fifty Shades Freed",
-      "overview": "Believing they have left behind shadowy figures from their past, newlyweds Christian and Ana fully embrace an inextricable connection and shared life of luxury. But just as she steps into her role as Mrs. Grey and he relaxes into an unfamiliar stability, new threats could jeopardize their happy ending before it even begins.",
-      "popularity": 17.9631,
-      "poster_path": "/jjPJ4s3DWZZvI4vw8Xfi4Vqa1Q8.jpg",
-      "release_date": "2018-01-17",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.673,
-      "vote_count": 8330
+      "vote_count": 17195
     },
     {
       "adult": false,
@@ -98,13 +77,13 @@
       "original_language": "en",
       "original_title": "Black Panther",
       "overview": "King T'Challa returns home to the reclusive, technologically advanced African nation of Wakanda to serve as his country's new leader. However, T'Challa soon finds that he is challenged for the throne by factions within his own country as well as without. Using powers reserved to Wakandan kings, T'Challa assumes the Black Panther mantle to join with ex-girlfriend Nakia, the queen-mother, his princess-kid sister, members of the Dora Milaje (the Wakandan 'special forces') and an American secret agent, to prevent Wakanda from being dragged into a world war.",
-      "popularity": 16.223,
+      "popularity": 16.978,
       "poster_path": "/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
       "release_date": "2018-02-13",
       "softcore": false,
       "video": false,
-      "vote_average": 7.362,
-      "vote_count": 23416
+      "vote_average": 7.363,
+      "vote_count": 23459
     },
     {
       "adult": false,
@@ -119,13 +98,55 @@
       "original_language": "en",
       "original_title": "Deadpool 2",
       "overview": "Wisecracking mercenary Deadpool battles the evil and powerful Cable and other bad guys to save a boy's life.",
-      "popularity": 14.8619,
+      "popularity": 15.104,
       "poster_path": "/to0spRl1CMDvyUbOnbb4fTk3VAd.jpg",
       "release_date": "2018-05-15",
       "softcore": false,
       "video": false,
       "vote_average": 7.49,
-      "vote_count": 19147
+      "vote_count": 19191
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/gJbTXKNTL6O7r7PzF6ZRkJGBlPp.jpg",
+      "genre_ids": [
+        27,
+        9648,
+        53
+      ],
+      "id": 493922,
+      "title": "Hereditary",
+      "original_language": "en",
+      "original_title": "Hereditary",
+      "overview": "Following the death of the Leigh family matriarch, Annie and her children uncover disturbing secrets about their heritage. Their daily lives are not only impacted, but they also become entangled in a chilling fate from which they cannot escape, driving them to the brink of madness.",
+      "popularity": 14.5708,
+      "poster_path": "/hjlZSXM86wJrfCv5VKfR5DI2VeU.jpg",
+      "release_date": "2018-06-07",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.291,
+      "vote_count": 8553
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/5a7lMDn3nAj2ByO0X1fg6BhUphR.jpg",
+      "genre_ids": [
+        12,
+        28,
+        878
+      ],
+      "id": 333339,
+      "title": "Ready Player One",
+      "original_language": "en",
+      "original_title": "Ready Player One",
+      "overview": "When the creator of a popular video game system dies, a virtual contest is created to compete for his fortune.",
+      "popularity": 13.4566,
+      "poster_path": "/pU1ULUq8D3iRxl1fdX2lZIzdHuI.jpg",
+      "release_date": "2018-03-28",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.585,
+      "vote_count": 16880
     },
     {
       "adult": false,
@@ -140,13 +161,198 @@
       "original_language": "en",
       "original_title": "Green Book",
       "overview": "Tony Lip, a bouncer in 1962, is hired to drive pianist Don Shirley on a tour through the Deep South in the days when African Americans, forced to find alternate accommodations and services due to segregation laws below the Mason-Dixon Line, relied on a guide called The Negro Motorist Green Book.",
-      "popularity": 12.8083,
+      "popularity": 13.1716,
       "poster_path": "/7BsvSuDQuoqhWmU2fL7W2GOcZHU.jpg",
       "release_date": "2018-11-16",
       "softcore": false,
       "video": false,
-      "vote_average": 8.223,
-      "vote_count": 12806
+      "vote_average": 8.224,
+      "vote_count": 12839
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/nHRUtBwFNnNN70vcQ7lAsjc2T6S.jpg",
+      "genre_ids": [
+        27,
+        18,
+        878
+      ],
+      "id": 447332,
+      "title": "A Quiet Place",
+      "original_language": "en",
+      "original_title": "A Quiet Place",
+      "overview": "A family is forced to live in silence while hiding from creatures that hunt by sound.",
+      "popularity": 12.6794,
+      "poster_path": "/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
+      "release_date": "2018-04-03",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.392,
+      "vote_count": 15311
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/x1j5VVU4ypEx1hM0PDYGwCJvwtS.jpg",
+      "genre_ids": [
+        27,
+        9648
+      ],
+      "id": 508642,
+      "title": "Gonjiam: Haunted Asylum",
+      "original_language": "ko",
+      "original_title": "\uace4\uc9c0\uc554",
+      "overview": "The crew of a horror web series travels to an abandoned asylum for a live broadcast, but they encounter much more than expected as they move deeper inside the nightmarish old building.",
+      "popularity": 12.0461,
+      "poster_path": "/fNqlsmu2tiI1bXcpU31yjHPkiJz.jpg",
+      "release_date": "2018-03-28",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.275,
+      "vote_count": 916
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/cMnVmutb5mVgIBeiMOncAbwNjvG.jpg",
+      "genre_ids": [
+        27
+      ],
+      "id": 439079,
+      "title": "The Nun",
+      "original_language": "en",
+      "original_title": "The Nun",
+      "overview": "A priest with a dark past and a novice nearing her final vows are sent by the Vatican to Romania to investigate a nun's death and face a demonic force.",
+      "popularity": 11.6464,
+      "poster_path": "/sFC1ElvoKGdHJIWRpNB3xWJ9lJA.jpg",
+      "release_date": "2018-09-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.904,
+      "vote_count": 7159
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/iYdgEUE2W2aJkgqfSjf1x3gFfuV.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "id": 363088,
+      "title": "Ant-Man and the Wasp",
+      "original_language": "en",
+      "original_title": "Ant-Man and the Wasp",
+      "overview": "Just when his time under house arrest is about to end, Scott Lang once again puts his freedom at risk to help Hope van Dyne and Dr. Hank Pym dive into the quantum realm and try to accomplish, against time and any chance of success, a very dangerous rescue mission.",
+      "popularity": 11.0574,
+      "poster_path": "/2mnK5VtjzYRWvQB1zLhZWtAJwzk.jpg",
+      "release_date": "2018-07-04",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.903,
+      "vote_count": 14165
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6WA9stUMbIkEPxn3D5SWlA8FIi7.jpg",
+      "genre_ids": [
+        12,
+        878,
+        53
+      ],
+      "id": 351286,
+      "title": "Jurassic World: Fallen Kingdom",
+      "original_language": "en",
+      "original_title": "Jurassic World: Fallen Kingdom",
+      "overview": "Three years after Jurassic World was destroyed, Isla Nublar now sits abandoned. When the island's dormant volcano begins roaring to life, Owen and Claire mount a campaign to rescue the remaining dinosaurs from this extinction-level event.",
+      "popularity": 10.9626,
+      "poster_path": "/x2Us3jR6ToMJjbcPbLimYoxf6xr.jpg",
+      "release_date": "2018-06-06",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.531,
+      "vote_count": 12738
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/ibKeXahq4JD63z6uWQphqoJLvNw.jpg",
+      "genre_ids": [
+        28,
+        878,
+        27
+      ],
+      "id": 345940,
+      "title": "The Meg",
+      "original_language": "en",
+      "original_title": "The Meg",
+      "overview": "A deep sea submersible pilot revisits his past fears in the Mariana Trench, and accidentally unleashes the seventy foot ancestor of the Great White Shark believed to be extinct.",
+      "popularity": 10.548,
+      "poster_path": "/eyWICPcxOuTcDDDbTMOZawoOn8d.jpg",
+      "release_date": "2018-08-09",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.248,
+      "vote_count": 8178
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/hMANgfPHR1tRObNp2oPiOi9mMlz.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "id": 424783,
+      "title": "Bumblebee",
+      "original_language": "en",
+      "original_title": "Bumblebee",
+      "overview": "On the run in the year 1987, Bumblebee finds refuge in a junkyard in a small Californian beach town. Charlie, on the cusp of turning 18 and trying to find her place in the world, discovers Bumblebee, battle-scarred and broken.  When Charlie revives him, she quickly learns this is no ordinary yellow VW bug.",
+      "popularity": 10.3254,
+      "poster_path": "/fw02ONlDhrYjTSZV8XO6hhU3ds3.jpg",
+      "release_date": "2018-11-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.72,
+      "vote_count": 6610
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/vm8mhrjk5nQ562UQ0KbUzi0yOHr.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "id": 427641,
+      "title": "Rampage",
+      "original_language": "en",
+      "original_title": "Rampage",
+      "overview": "Primatologist Davis Okoye shares an unshakable bond with George, the extraordinarily intelligent, silverback gorilla who has been in his care since birth.  But a rogue genetic experiment gone awry mutates this gentle ape into a raging creature of enormous size.  To make matters worse, it\u2019s soon discovered there are other similarly altered animals.  As these newly created alpha predators tear across North America, destroying everything in their path, Okoye teams with a discredited genetic engineer to secure an antidote, fighting his way through an ever-changing battlefield, not only to halt a global catastrophe but to save the fearsome creature that was once his friend.",
+      "popularity": 10.302,
+      "poster_path": "/MGADip4thVSErP34FAAfzFBTZ5.jpg",
+      "release_date": "2018-04-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.4,
+      "vote_count": 7490
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/5jnoAA74Qwb5w6B9FMvnc20n6Ie.jpg",
+      "genre_ids": [
+        28,
+        12
+      ],
+      "id": 353081,
+      "title": "Mission: Impossible - Fallout",
+      "original_language": "en",
+      "original_title": "Mission: Impossible - Fallout",
+      "overview": "When an IMF mission ends badly, the world is faced with dire consequences. As Ethan Hunt takes it upon himself to fulfill his original briefing, the CIA begin to question his loyalty and his motives. The IMF team find themselves in a race against time, hunted by assassins while trying to prevent a global catastrophe.",
+      "popularity": 10.2826,
+      "poster_path": "/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
+      "release_date": "2018-07-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.449,
+      "vote_count": 9114
     },
     {
       "adult": false,
@@ -162,13 +368,13 @@
       "original_language": "en",
       "original_title": "Incredibles 2",
       "overview": "Elastigirl springs into action to save the day, while Mr. Incredible faces his greatest challenge yet \u2013 taking care of the problems of his three children.",
-      "popularity": 12.7006,
+      "popularity": 10.2586,
       "poster_path": "/9lFKBtaVIhP7E2Pk0IY1CwTKTMZ.jpg",
       "release_date": "2018-06-14",
       "softcore": false,
       "video": false,
       "vote_average": 7.451,
-      "vote_count": 13631
+      "vote_count": 13659
     },
     {
       "adult": false,
@@ -182,76 +388,13 @@
       "original_language": "en",
       "original_title": "Bohemian Rhapsody",
       "overview": "Singer Freddie Mercury, guitarist Brian May, drummer Roger Taylor and bass guitarist John Deacon take the music world by storm when they form the rock 'n' roll band Queen in 1970. Hit songs become instant classics. When Mercury's increasingly wild lifestyle starts to spiral out of control, Queen soon faces its greatest challenge yet \u2013 finding a way to keep the band together amid the success and excess.",
-      "popularity": 11.6223,
+      "popularity": 9.9711,
       "poster_path": "/lHu1wtNaczFPGFDTrjCSzeLPTKN.jpg",
       "release_date": "2018-10-24",
       "softcore": false,
       "video": false,
       "vote_average": 7.957,
-      "vote_count": 17727
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/gJbTXKNTL6O7r7PzF6ZRkJGBlPp.jpg",
-      "genre_ids": [
-        27,
-        9648,
-        53
-      ],
-      "id": 493922,
-      "title": "Hereditary",
-      "original_language": "en",
-      "original_title": "Hereditary",
-      "overview": "Following the death of the Leigh family matriarch, Annie and her children uncover disturbing secrets about their heritage. Their daily lives are not only impacted, but they also become entangled in a chilling fate from which they cannot escape, driving them to the brink of madness.",
-      "popularity": 11.5362,
-      "poster_path": "/hjlZSXM86wJrfCv5VKfR5DI2VeU.jpg",
-      "release_date": "2018-06-07",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.293,
-      "vote_count": 8520
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/6WA9stUMbIkEPxn3D5SWlA8FIi7.jpg",
-      "genre_ids": [
-        12,
-        878,
-        53
-      ],
-      "id": 351286,
-      "title": "Jurassic World: Fallen Kingdom",
-      "original_language": "en",
-      "original_title": "Jurassic World: Fallen Kingdom",
-      "overview": "Three years after Jurassic World was destroyed, Isla Nublar now sits abandoned. When the island's dormant volcano begins roaring to life, Owen and Claire mount a campaign to rescue the remaining dinosaurs from this extinction-level event.",
-      "popularity": 11.4784,
-      "poster_path": "/x2Us3jR6ToMJjbcPbLimYoxf6xr.jpg",
-      "release_date": "2018-06-06",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.53,
-      "vote_count": 12710
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/9QusGjxcYvfPD1THg6oW3RLeNn7.jpg",
-      "genre_ids": [
-        28,
-        12,
-        14
-      ],
-      "id": 297802,
-      "title": "Aquaman",
-      "original_language": "en",
-      "original_title": "Aquaman",
-      "overview": "Half-human, half-Atlantean Arthur Curry is taken on the journey of his lifetime to discover if he is worth of being a king.",
-      "popularity": 11.379,
-      "poster_path": "/ufl63EFcc5XpByEV2Ecdw6WJZAI.jpg",
-      "release_date": "2018-12-07",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.9,
-      "vote_count": 14869
+      "vote_count": 17755
     },
     {
       "adult": false,
@@ -265,160 +408,15 @@
       "original_language": "en",
       "original_title": "Venom",
       "overview": "Investigative journalist Eddie Brock attempts a comeback following a scandal, but accidentally becomes the host of Venom, a violent, super powerful alien symbiote. Soon, he must rely on his newfound powers to protect the world from a shadowy organization looking for a symbiote of their own.",
-      "popularity": 11.2415,
+      "popularity": 9.9048,
       "poster_path": "/2uNW4WbgBXL25BAbXGLnLqX71Sw.jpg",
       "release_date": "2018-09-28",
       "softcore": false,
       "video": false,
-      "vote_average": 6.825,
-      "vote_count": 17180
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/5jnoAA74Qwb5w6B9FMvnc20n6Ie.jpg",
-      "genre_ids": [
-        28,
-        12
-      ],
-      "id": 353081,
-      "title": "Mission: Impossible - Fallout",
-      "original_language": "en",
-      "original_title": "Mission: Impossible - Fallout",
-      "overview": "When an IMF mission ends badly, the world is faced with dire consequences. As Ethan Hunt takes it upon himself to fulfill his original briefing, the CIA begin to question his loyalty and his motives. The IMF team find themselves in a race against time, hunted by assassins while trying to prevent a global catastrophe.",
-      "popularity": 11.1996,
-      "poster_path": "/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
-      "release_date": "2018-07-25",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.448,
-      "vote_count": 9094
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/nHRUtBwFNnNN70vcQ7lAsjc2T6S.jpg",
-      "genre_ids": [
-        27,
-        18,
-        878
-      ],
-      "id": 447332,
-      "title": "A Quiet Place",
-      "original_language": "en",
-      "original_title": "A Quiet Place",
-      "overview": "A family is forced to live in silence while hiding from creatures that hunt by sound.",
-      "popularity": 10.9094,
-      "poster_path": "/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
-      "release_date": "2018-04-03",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.391,
-      "vote_count": 15282
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/cMnVmutb5mVgIBeiMOncAbwNjvG.jpg",
-      "genre_ids": [
-        27
-      ],
-      "id": 439079,
-      "title": "The Nun",
-      "original_language": "en",
-      "original_title": "The Nun",
-      "overview": "A priest with a dark past and a novice nearing her final vows are sent by the Vatican to Romania to investigate a nun's death and face a demonic force.",
-      "popularity": 10.3243,
-      "poster_path": "/sFC1ElvoKGdHJIWRpNB3xWJ9lJA.jpg",
-      "release_date": "2018-09-05",
-      "softcore": false,
-      "video": false,
-      "vote_average": 5.902,
-      "vote_count": 7145
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/13VjjUeJ6mcDUB36XRu4YFpYNSm.jpg",
-      "genre_ids": [
-        28,
-        80,
-        53
-      ],
-      "id": 400535,
-      "title": "Sicario: Day of the Soldado",
-      "original_language": "en",
-      "original_title": "Sicario: Day of the Soldado",
-      "overview": "Agent Matt Graver teams up with operative Alejandro Gillick to prevent Mexican drug cartels from smuggling terrorists across the United States border.",
-      "popularity": 9.9179,
-      "poster_path": "/qcLYofEhNh51Sk1jUWjmKHLzkqw.jpg",
-      "release_date": "2018-06-27",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.938,
-      "vote_count": 4011
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/7LZ0K4FsALrt7OeNIGOVLNuKQRU.jpg",
-      "genre_ids": [
-        878,
-        12,
-        28
-      ],
-      "id": 348350,
-      "title": "Solo: A Star Wars Story",
-      "original_language": "en",
-      "original_title": "Solo: A Star Wars Story",
-      "overview": "Through a series of daring escapades deep within a dark and dangerous criminal underworld, Han Solo meets his mighty future copilot Chewbacca and encounters the notorious gambler Lando Calrissian.",
-      "popularity": 9.7834,
-      "poster_path": "/4oD6VEccFkorEBTEDXtpLAaz0Rl.jpg",
-      "release_date": "2018-05-15",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.6,
-      "vote_count": 9226
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/55eNvuXNumZ3oDmtcsJvzGhKyLZ.jpg",
-      "genre_ids": [
-        28,
-        53,
-        80
-      ],
-      "id": 345887,
-      "title": "The Equalizer 2",
-      "original_language": "en",
-      "original_title": "The Equalizer 2",
-      "overview": "Robert McCall, who serves an unflinching justice for the exploited and oppressed, embarks on a relentless, globe-trotting quest for vengeance when his former partner is murdered.",
-      "popularity": 9.7679,
-      "poster_path": "/cQvc9N6JiMVKqol3wcYrGshsIdZ.jpg",
-      "release_date": "2018-07-19",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.786,
-      "vote_count": 5940
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
-      "genre_ids": [
-        16,
-        35,
-        10751,
-        14
-      ],
-      "id": 360920,
-      "title": "The Grinch",
-      "original_language": "en",
-      "original_title": "The Grinch",
-      "overview": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration.",
-      "popularity": 9.7243,
-      "poster_path": "/smxA8yvZ0LzDPer9BIRd4pyOpx1.jpg",
-      "release_date": "2018-11-08",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.867,
-      "vote_count": 4423
+      "vote_average": 6.826,
+      "vote_count": 17206
     }
   ],
   "total_pages": 17,
-  "total_results": 325
+  "total_results": 326
 }

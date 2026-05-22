@@ -1,0 +1,40 @@
+{
+  "Title": "Cloud Atlas",
+  "Year": "2012",
+  "Rated": "R",
+  "Released": "26 Oct 2012",
+  "Runtime": "172 min",
+  "Genre": "Drama, Mystery, Sci-Fi",
+  "Director": "Tom Tykwer, Lana Wachowski, Lilly Wachowski",
+  "Writer": "David Mitchell, Lana Wachowski, Tom Tykwer",
+  "Actors": "Tom Hanks, Halle Berry, Hugh Grant",
+  "Plot": "As souls are born and reborn, they renew their connections to one another throughout the ages.",
+  "Language": "English, Spanish, Ukrainian, Korean",
+  "Country": "United States, Germany, Hong Kong, Singapore, China, United Kingdom, Spain",
+  "Awards": "15 wins & 79 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMTczMTgxMjc4NF5BMl5BanBnXkFtZTcwNjM5MTA2OA@@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.3/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "66%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "55/100"
+    }
+  ],
+  "Metascore": "55",
+  "imdbRating": "7.3",
+  "imdbVotes": "385,516",
+  "imdbID": "tt1371111",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$27,108,272",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

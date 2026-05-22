@@ -1,0 +1,40 @@
+{
+  "Title": "The Hills Have Eyes 2",
+  "Year": "2007",
+  "Rated": "R",
+  "Released": "23 Mar 2007",
+  "Runtime": "89 min",
+  "Genre": "Horror, Thriller",
+  "Director": "Martin Weisz",
+  "Writer": "Wes Craven, Jonathan Craven",
+  "Actors": "Daniella Alonso, Jacob Vargas, Michael Bailey Smith",
+  "Plot": "A group of National Guard trainees find themselves battling against a vicious group of mutants on their last day of training in the desert.",
+  "Language": "English",
+  "Country": "United States, Morocco",
+  "Awards": "N/A",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMDE1ODZmNTQtZTk0YS00MDdlLTk5MTAtZGIzMGZjNGI5NTI3XkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "5.1/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "13%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "32/100"
+    }
+  ],
+  "Metascore": "32",
+  "imdbRating": "5.1",
+  "imdbVotes": "69,781",
+  "imdbID": "tt0800069",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$20,804,166",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

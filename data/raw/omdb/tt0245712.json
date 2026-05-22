@@ -1,0 +1,40 @@
+{
+  "Title": "Amores Perros",
+  "Year": "2000",
+  "Rated": "R",
+  "Released": "13 Apr 2001",
+  "Runtime": "154 min",
+  "Genre": "Drama, Thriller",
+  "Director": "Alejandro G. I\u00f1\u00e1rritu",
+  "Writer": "Guillermo Arriaga",
+  "Actors": "Emilio Echevarr\u00eda, Gael Garc\u00eda Bernal, Goya Toledo",
+  "Plot": "An amateur dog fighter, a supermodel, and a derelict assassin, all separately struggling to find love, find their lives transformed by a devastating car wreck in Mexico City.",
+  "Language": "Spanish",
+  "Country": "Mexico",
+  "Awards": "Nominated for 1 Oscar. 56 wins & 24 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BMmUzNDI1MDYtNmIxNC00NjczLTk0ZDEtYWFkZDcxMWVhYTEwXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "8.0/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "93%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "83/100"
+    }
+  ],
+  "Metascore": "83",
+  "imdbRating": "8.0",
+  "imdbVotes": "271,447",
+  "imdbID": "tt0245712",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$5,408,467",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

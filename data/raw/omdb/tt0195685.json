@@ -1,0 +1,40 @@
+{
+  "Title": "Erin Brockovich",
+  "Year": "2000",
+  "Rated": "R",
+  "Released": "17 Mar 2000",
+  "Runtime": "131 min",
+  "Genre": "Biography, Drama",
+  "Director": "Steven Soderbergh",
+  "Writer": "Susannah Grant",
+  "Actors": "Julia Roberts, Albert Finney, David Brisbin",
+  "Plot": "A flamboyant law firm secretary works tirelessly to gain justice for a small town wrecked by a utility company's pollution.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "Won 1 Oscar. 33 wins & 59 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BZTNkNzkzYTEtYTJkMC00MTNkLWE0YjMtOGYxNGI0ODNiMzIwXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.5/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "87%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "73/100"
+    }
+  ],
+  "Metascore": "73",
+  "imdbRating": "7.5",
+  "imdbVotes": "243,561",
+  "imdbID": "tt0195685",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$125,595,205",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

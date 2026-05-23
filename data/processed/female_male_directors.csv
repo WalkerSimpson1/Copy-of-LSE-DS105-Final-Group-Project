@@ -1,50 +1,50 @@
-imdb_id,title,release_date,release_year,original_language,country,director,director_gender,runtime,rated,tmdb_rating,tmdb_votes,imdb_rating,imdb_votes,rotten_tomatoes_10,metascore_10,user_score,critic_score,user_critic_gap
-tt0172495,Gladiator,2000-05-04,2000,en,"United States, United Kingdom, Malta, Morocco",Ridley Scott,Male,155,R,8.226,20849,8.5,1844518,8.0,6.7,8.363,7.35,1.013
-tt0208092,Snatch,2000-09-01,2000,en,"United Kingdom, United States",Guy Ritchie,Male,102,R,7.8,9954,8.2,976126,7.4,5.5,8.0,6.45,1.5499999999999998
-tt0207201,What Women Want,2000-12-15,2000,en,United States,Nancy Meyers,Female,127,PG-13,6.451,4370,6.5,236520,5.3,4.7,6.4755,5.0,1.4755000000000003
-tt0159097,The Virgin Suicides,2000-04-21,2000,en,United States,Sofia Coppola,Female,97,R,7.13,3602,7.2,181615,8.0,7.7,7.165,7.85,-0.6849999999999996
-tt0265086,Black Hawk Down,2001-12-28,2001,en,"United States, United Kingdom",Ridley Scott,Male,144,R,7.4,6344,7.7,454170,7.7,7.4,7.550000000000001,7.550000000000001,0.0
-tt0139654,Training Day,2001-10-05,2001,en,United States,Antoine Fuqua,Male,122,R,7.523,6585,7.8,516062,7.4,7.1,7.6615,7.25,0.4115000000000002
-tt0167261,The Lord of the Rings: The Two Towers,2002-12-18,2002,en,"New Zealand, United States",Peter Jackson,Male,179,PG-13,8.418,23848,8.8,1954618,9.5,8.7,8.609,9.1,-0.49099999999999966
-tt0167260,The Lord of the Rings: The Return of the King,2003-12-17,2003,en,"New Zealand, United States",Peter Jackson,Male,201,PG-13,8.498,26503,9.0,2161991,9.4,9.4,8.748999999999999,9.4,-0.6510000000000016
-tt0335266,Lost in Translation,2003-09-18,2003,en,"United States, Japan",Sofia Coppola,Female,102,R,7.382,8066,7.7,525233,9.5,9.1,7.541,9.3,-1.7590000000000003
-tt0314353,Tears of the Sun,2003-03-07,2003,en,United States,Antoine Fuqua,Male,121,R,6.888,2606,6.6,137079,3.4,4.8,6.744,4.1,2.644
-tt0387564,Saw,2004-10-01,2004,en,United States,James Wan,Male,103,R,7.42,10040,7.6,508842,5.0,4.6,7.51,4.8,2.71
-tt0320661,Kingdom of Heaven,2005-05-03,2005,en,"United Kingdom, Germany, Spain, Morocco, United States, Italy, France",Ridley Scott,Male,144,R,7.036,4935,7.3,347384,3.9,6.3,7.167999999999999,5.1,2.0679999999999996
-tt0360717,King Kong,2005-12-12,2005,en,"United States, New Zealand, Germany",Peter Jackson,Male,187,PG-13,6.889,8482,7.2,465049,8.4,8.1,7.0445,8.25,-1.2054999999999998
-tt0457939,The Holiday,2006-12-05,2006,en,United States,Nancy Meyers,Female,136,PG-13,7.099,5628,7.0,365357,5.1,5.2,7.0495,5.15,1.8994999999999997
-tt0822854,Shooter,2007-03-22,2007,en,United States,Antoine Fuqua,Male,124,R,7.122,5437,7.2,373788,4.7,5.3,7.161,5.0,2.1609999999999996
-tt0765429,American Gangster,2007-11-02,2007,en,"United Kingdom, United States",Ridley Scott,Male,157,R,7.592,6026,7.8,483108,8.1,7.6,7.696,7.85,-0.15399999999999991
-tt0455760,Dead Silence,2007-03-16,2007,en,"Canada, United States",James Wan,Male,89,R,6.452,2446,6.1,106735,2.2,3.4,6.276,2.8,3.476
-tt0988045,Sherlock Holmes,2009-12-23,2009,en,"United States, Germany",Guy Ritchie,Male,128,PG-13,7.219,14750,7.5,702387,7.0,5.7,7.359500000000001,6.35,1.009500000000001
-tt0380510,The Lovely Bones,2009-12-26,2009,en,"United Kingdom, New Zealand, United States",Peter Jackson,Male,135,PG-13,7.059,4933,6.6,189603,3.1,4.2,6.8294999999999995,3.6500000000000004,3.179499999999999
-tt1591095,Insidious,2011-03-31,2011,en,"United States, Canada",James Wan,Male,103,PG-13,6.94,7303,6.8,365703,6.6,5.2,6.87,5.9,0.9699999999999998
-tt1515091,Sherlock Holmes: A Game of Shadows,2011-11-22,2011,en,United States,Guy Ritchie,Male,129,PG-13,7.145,10918,7.4,498829,6.0,4.8,7.2725,5.4,1.8724999999999996
-tt0903624,The Hobbit: An Unexpected Journey,2012-12-12,2012,en,"New Zealand, United States",Peter Jackson,Male,169,PG-13,7.373,19600,7.8,926871,6.4,5.8,7.5865,6.1,1.4865000000000004
-tt1446714,Prometheus,2012-05-30,2012,en,"United Kingdom, United States",Ridley Scott,Male,124,R,6.596,13232,7.0,691831,7.3,6.4,6.798,6.85,-0.0519999999999996
-tt1457767,The Conjuring,2013-07-18,2013,en,United States,James Wan,Male,112,R,7.538,12689,7.5,620597,8.6,6.8,7.519,7.699999999999999,-0.18099999999999916
-tt1170358,The Hobbit: The Desolation of Smaug,2013-12-11,2013,en,"New Zealand, United States",Peter Jackson,Male,161,PG-13,7.578,14173,7.8,752978,7.4,6.6,7.689,7.0,0.6890000000000001
-tt2302755,Olympus Has Fallen,2013-03-20,2013,en,United States,Antoine Fuqua,Male,119,R,6.415,7052,6.5,304539,4.9,4.1,6.4575,4.5,1.9574999999999996
-tt0455944,The Equalizer,2014-09-24,2014,en,United States,Antoine Fuqua,Male,132,R,7.286,9925,7.3,464792,6.1,5.7,7.292999999999999,5.9,1.392999999999999
-tt2310332,The Hobbit: The Battle of the Five Armies,2014-12-10,2014,en,"New Zealand, United States",Peter Jackson,Male,144,R,7.334,15327,7.4,617163,5.9,5.9,7.367,5.9,1.4669999999999996
-tt1528100,Exodus: Gods and Kings,2014-12-03,2014,en,"United Kingdom, Spain, United States",Ridley Scott,Male,150,PG-13,5.884,4844,6.0,186124,2.9,5.2,5.942,4.05,1.8920000000000003
-tt3659388,The Martian,2015-09-30,2015,en,"United States, United Kingdom, Hungary, Jordan",Ridley Scott,Male,144,PG-13,7.698,21178,8.0,999128,9.1,8.0,7.849,8.55,-0.7010000000000005
-tt2820852,Furious 7,2015-04-01,2015,en,"United States, China, Japan, Canada, United Arab Emirates",James Wan,Male,137,PG-13,7.2,11264,7.1,437204,8.1,6.7,7.15,7.4,-0.25
-tt2361509,The Intern,2015-09-23,2015,en,United States,Nancy Meyers,Female,121,PG-13,7.229,7315,7.1,304419,5.9,5.1,7.1645,5.5,1.6645000000000003
-tt1798684,Southpaw,2015-07-22,2015,en,"United States, China, Hong Kong",Antoine Fuqua,Male,124,R,7.363,5804,7.3,276562,5.9,5.7,7.3315,5.800000000000001,1.5314999999999994
-tt3065204,The Conjuring 2,2016-06-08,2016,en,United States,James Wan,Male,134,R,7.294,9153,7.3,341821,8.0,6.5,7.297,7.25,0.04699999999999971
-tt0451279,Wonder Woman,2017-05-30,2017,en,"United States, China, Hong Kong",Patty Jenkins,Female,141,PG-13,7.209,20884,7.3,732467,9.3,7.6,7.2545,8.45,-1.1954999999999991
-tt2316204,Alien: Covenant,2017-05-09,2017,en,"United Kingdom, United States",Ridley Scott,Male,122,R,6.175,9394,6.4,344333,6.5,6.5,6.2875,6.5,-0.21250000000000036
-tt1972591,King Arthur: Legend of the Sword,2017-05-10,2017,en,"United Kingdom, United States, India, Canada",Guy Ritchie,Male,126,PG-13,6.557,6045,6.7,243115,3.1,4.1,6.628500000000001,3.5999999999999996,3.028500000000001
-tt1477834,Aquaman,2018-12-07,2018,en,United States,James Wan,Male,143,PG-13,6.867,14886,6.8,552623,6.6,5.5,6.8335,6.05,0.7835000000000001
-tt3281548,Little Women,2019-12-25,2019,en,United States,Greta Gerwig,Female,135,PG,7.854,6823,7.8,283447,9.5,9.1,7.827,9.3,-1.4730000000000008
-tt6139732,Aladdin,2019-05-22,2019,en,"United States, United Kingdom, Singapore, Canada, Czech Republic, Serbia, China",Guy Ritchie,Male,128,PG,7.085,10597,6.9,312476,5.7,5.3,6.9925,5.5,1.4924999999999997
-tt7126948,Wonder Woman 1984,2020-12-16,2020,en,United States,Patty Jenkins,Female,151,PG-13,6.369,9041,5.3,310651,5.7,6.0,5.8345,5.85,-0.015499999999999403
-tt8367814,The Gentlemen,2020-01-01,2020,en,"United States, United Kingdom",Guy Ritchie,Male,113,R,7.662,6586,7.8,452815,7.6,5.1,7.731,6.35,1.3810000000000002
-tt11083552,Wrath of Man,2021-04-22,2021,en,"United Kingdom, United States",Guy Ritchie,Male,119,R,7.573,6075,7.1,237787,6.8,5.7,7.3365,6.25,1.0865
-tt9032400,Eternals,2021-11-03,2021,en,United States,Chloé Zhao,Female,156,PG-13,6.773,9114,6.2,423444,4.7,5.2,6.4864999999999995,4.95,1.5364999999999993
-tt1517268,Barbie,2023-07-19,2023,en,"United States, United Kingdom",Greta Gerwig,Female,114,PG-13,6.925,11081,6.8,667737,8.8,8.0,6.8625,8.4,-1.5375000000000005
-tt9663764,Aquaman and the Lost Kingdom,2023-12-20,2023,en,"United States, United Kingdom, Canada, Australia, Iceland",James Wan,Male,124,PG-13,6.527,3475,5.6,117603,3.3,4.2,6.0634999999999994,3.75,2.3134999999999994
-tt17024450,The Equalizer 3,2023-08-30,2023,en,"United States, Italy, Australia",Antoine Fuqua,Male,109,R,7.287,3699,6.8,160776,7.6,5.8,7.0435,6.699999999999999,0.3435000000000006
-tt4873118,Guy Ritchie's The Covenant,2023-04-19,2023,en,"United Kingdom, Spain, United States",Guy Ritchie,Male,123,R,7.719,3161,7.5,206008,8.2,6.3,7.609500000000001,7.25,0.3595000000000006
-tt9218128,Gladiator II,2024-11-13,2024,en,"United Kingdom, United States",Ridley Scott,Male,148,R,6.6,4409,6.4,296954,7.0,6.4,6.5,6.7,-0.20000000000000018
+imdb_id,title,release_date,release_year,original_language,country,director,director_gender,runtime,rated,tmdb_rating,tmdb_votes,imdb_rating,imdb_votes,rotten_tomatoes_10,metascore_10,user_score,critic_score,user_critic_gap,box_office,genres,genre_list
+tt0172495,Gladiator,2000-05-04,2000,en,"United States, United Kingdom, Malta, Morocco",Ridley Scott,Male,155,R,8.226,20849,8.5,1844518,8.0,6.7,8.363,7.35,1.013,187705427.0,"Action, Drama, Adventure","['Action', 'Drama', 'Adventure']"
+tt0209144,Memento,2000-10-11,2000,en,United States,Christopher Nolan,Male,113,R,8.177,16197,8.4,1432382,9.3,8.3,8.288499999999999,8.8,-0.5115000000000016,25544867.0,"Mystery, Thriller","['Mystery', 'Thriller']"
+tt0208092,Snatch,2000-09-01,2000,en,"United Kingdom, United States",Guy Ritchie,Male,102,R,7.8,9954,8.2,976126,7.4,5.5,8.0,6.45,1.5499999999999998,30328156.0,"Crime, Comedy","['Crime', 'Comedy']"
+tt0207201,What Women Want,2000-12-15,2000,en,United States,Nancy Meyers,Female,127,PG-13,6.451,4370,6.5,236520,5.3,4.7,6.4755,5.0,1.4755000000000003,182811707.0,"Comedy, Romance","['Comedy', 'Romance']"
+tt0159097,The Virgin Suicides,2000-04-21,2000,en,United States,Sofia Coppola,Female,97,R,7.13,3602,7.2,181615,8.0,7.7,7.165,7.85,-0.6849999999999996,4906229.0,"Drama, Romance","['Drama', 'Romance']"
+tt0265086,Black Hawk Down,2001-12-28,2001,en,"United States, United Kingdom",Ridley Scott,Male,144,R,7.4,6344,7.7,454170,7.7,7.4,7.550000000000001,7.550000000000001,0.0,108638745.0,"Action, War, History","['Action', 'War', 'History']"
+tt0139654,Training Day,2001-10-05,2001,en,United States,Antoine Fuqua,Male,122,R,7.523,6585,7.8,516062,7.4,7.1,7.6615,7.25,0.4115000000000002,76631907.0,"Action, Crime, Drama","['Action', 'Crime', 'Drama']"
+tt0335266,Lost in Translation,2003-09-18,2003,en,"United States, Japan",Sofia Coppola,Female,102,R,7.382,8066,7.7,525233,9.5,9.1,7.541,9.3,-1.7590000000000003,44585453.0,"Drama, Comedy, Romance","['Drama', 'Comedy', 'Romance']"
+tt0314353,Tears of the Sun,2003-03-07,2003,en,United States,Antoine Fuqua,Male,121,R,6.888,2606,6.6,137079,3.4,4.8,6.744,4.1,2.644,43734876.0,"War, Action, Drama","['War', 'Action', 'Drama']"
+tt0387564,Saw,2004-10-01,2004,en,United States,James Wan,Male,103,R,7.42,10040,7.6,508842,5.0,4.6,7.51,4.8,2.71,56000369.0,"Horror, Mystery, Crime","['Horror', 'Mystery', 'Crime']"
+tt0320661,Kingdom of Heaven,2005-05-03,2005,en,"United Kingdom, Germany, Spain, Morocco, United States, Italy, France",Ridley Scott,Male,144,R,7.036,4935,7.3,347384,3.9,6.3,7.167999999999999,5.1,2.0679999999999996,47527678.0,"Drama, Action, Adventure, History, War","['Drama', 'Action', 'Adventure', 'History', 'War']"
+tt0457939,The Holiday,2006-12-05,2006,en,United States,Nancy Meyers,Female,136,PG-13,7.099,5628,7.0,365357,5.1,5.2,7.0495,5.15,1.8994999999999997,63224849.0,"Comedy, Romance","['Comedy', 'Romance']"
+tt0822854,Shooter,2007-03-22,2007,en,United States,Antoine Fuqua,Male,124,R,7.122,5437,7.2,373788,4.7,5.3,7.161,5.0,2.1609999999999996,47003582.0,"Drama, Action, Thriller","['Drama', 'Action', 'Thriller']"
+tt0765429,American Gangster,2007-11-02,2007,en,"United Kingdom, United States",Ridley Scott,Male,157,R,7.592,6026,7.8,483108,8.1,7.6,7.696,7.85,-0.15399999999999991,130164645.0,"Drama, Crime","['Drama', 'Crime']"
+tt0455760,Dead Silence,2007-03-16,2007,en,"Canada, United States",James Wan,Male,89,R,6.452,2446,6.1,106735,2.2,3.4,6.276,2.8,3.476,16809076.0,Horror,['Horror']
+tt0468569,The Dark Knight,2008-07-16,2008,en,"United States, United Kingdom",Christopher Nolan,Male,152,PG-13,8.5,35739,9.1,3161907,9.4,8.5,8.8,8.95,-0.14999999999999858,534987076.0,"Action, Crime, Thriller","['Action', 'Crime', 'Thriller']"
+tt0988045,Sherlock Holmes,2009-12-23,2009,en,"United States, Germany",Guy Ritchie,Male,128,PG-13,7.219,14750,7.5,702387,7.0,5.7,7.359500000000001,6.35,1.009500000000001,209028679.0,"Adventure, Crime, Mystery","['Adventure', 'Crime', 'Mystery']"
+tt1375666,Inception,2010-07-15,2010,en,"United Kingdom, United States",Christopher Nolan,Male,148,PG-13,8.372,39221,8.8,2811614,8.7,7.4,8.586,8.05,0.5359999999999996,292587330.0,"Action, Science Fiction, Adventure","['Action', 'Science Fiction', 'Adventure']"
+tt1591095,Insidious,2011-03-31,2011,en,"United States, Canada",James Wan,Male,103,PG-13,6.94,7303,6.8,365703,6.6,5.2,6.87,5.9,0.9699999999999998,54009150.0,"Horror, Thriller","['Horror', 'Thriller']"
+tt1515091,Sherlock Holmes: A Game of Shadows,2011-11-22,2011,en,United States,Guy Ritchie,Male,129,PG-13,7.145,10918,7.4,498829,6.0,4.8,7.2725,5.4,1.8724999999999996,186848418.0,"Adventure, Mystery, Crime","['Adventure', 'Mystery', 'Crime']"
+tt1446714,Prometheus,2012-05-30,2012,en,"United Kingdom, United States",Ridley Scott,Male,124,R,6.596,13232,7.0,691831,7.3,6.4,6.798,6.85,-0.0519999999999996,126477084.0,"Science Fiction, Mystery, Horror","['Science Fiction', 'Mystery', 'Horror']"
+tt1457767,The Conjuring,2013-07-18,2013,en,United States,James Wan,Male,112,R,7.538,12689,7.5,620597,8.6,6.8,7.519,7.699999999999999,-0.18099999999999916,137446368.0,"Horror, Thriller","['Horror', 'Thriller']"
+tt2302755,Olympus Has Fallen,2013-03-20,2013,en,United States,Antoine Fuqua,Male,119,R,6.415,7052,6.5,304539,4.9,4.1,6.4575,4.5,1.9574999999999996,98925640.0,"Action, Thriller","['Action', 'Thriller']"
+tt0816692,Interstellar,2014-11-05,2014,en,"United States, United Kingdom, Canada",Christopher Nolan,Male,169,PG-13,8.474,39756,8.7,2516752,7.3,7.4,8.587,7.35,1.237,203227580.0,"Adventure, Drama, Science Fiction","['Adventure', 'Drama', 'Science Fiction']"
+tt0455944,The Equalizer,2014-09-24,2014,en,United States,Antoine Fuqua,Male,132,R,7.286,9925,7.3,464792,6.1,5.7,7.292999999999999,5.9,1.392999999999999,101530738.0,"Thriller, Action, Crime","['Thriller', 'Action', 'Crime']"
+tt1528100,Exodus: Gods and Kings,2014-12-03,2014,en,"United Kingdom, Spain, United States",Ridley Scott,Male,150,PG-13,5.884,4844,6.0,186124,2.9,5.2,5.942,4.05,1.8920000000000003,65014513.0,"Adventure, Drama, Action","['Adventure', 'Drama', 'Action']"
+tt3659388,The Martian,2015-09-30,2015,en,"United States, United Kingdom, Hungary, Jordan",Ridley Scott,Male,144,PG-13,7.698,21178,8.0,999128,9.1,8.0,7.849,8.55,-0.7010000000000005,228433663.0,"Science Fiction, Drama, Adventure","['Science Fiction', 'Drama', 'Adventure']"
+tt2820852,Furious 7,2015-04-01,2015,en,"United States, China, Japan, Canada, United Arab Emirates",James Wan,Male,137,PG-13,7.2,11264,7.1,437204,8.1,6.7,7.15,7.4,-0.25,353007020.0,"Action, Crime, Thriller","['Action', 'Crime', 'Thriller']"
+tt2361509,The Intern,2015-09-23,2015,en,United States,Nancy Meyers,Female,121,PG-13,7.229,7315,7.1,304419,5.9,5.1,7.1645,5.5,1.6645000000000003,75764672.0,Comedy,['Comedy']
+tt1798684,Southpaw,2015-07-22,2015,en,"United States, China, Hong Kong",Antoine Fuqua,Male,124,R,7.363,5804,7.3,276562,5.9,5.7,7.3315,5.800000000000001,1.5314999999999994,52421953.0,"Action, Drama","['Action', 'Drama']"
+tt3065204,The Conjuring 2,2016-06-08,2016,en,United States,James Wan,Male,134,R,7.294,9153,7.3,341821,8.0,6.5,7.297,7.25,0.04699999999999971,102516140.0,Horror,['Horror']
+tt0451279,Wonder Woman,2017-05-30,2017,en,"United States, China, Hong Kong",Patty Jenkins,Female,141,PG-13,7.209,20884,7.3,732467,9.3,7.6,7.2545,8.45,-1.1954999999999991,412845172.0,"Action, Adventure, Fantasy","['Action', 'Adventure', 'Fantasy']"
+tt5013056,Dunkirk,2017-07-19,2017,en,"United Kingdom, Netherlands, France, United States",Christopher Nolan,Male,106,PG-13,7.452,17542,7.8,800591,9.2,9.4,7.6259999999999994,9.3,-1.6740000000000013,189740665.0,"War, Action, Drama","['War', 'Action', 'Drama']"
+tt2316204,Alien: Covenant,2017-05-09,2017,en,"United Kingdom, United States",Ridley Scott,Male,122,R,6.175,9394,6.4,344333,6.5,6.5,6.2875,6.5,-0.21250000000000036,74262031.0,"Horror, Science Fiction","['Horror', 'Science Fiction']"
+tt1972591,King Arthur: Legend of the Sword,2017-05-10,2017,en,"United Kingdom, United States, India, Canada",Guy Ritchie,Male,126,PG-13,6.557,6045,6.7,243115,3.1,4.1,6.628500000000001,3.5999999999999996,3.028500000000001,39175066.0,"Action, Drama, Fantasy","['Action', 'Drama', 'Fantasy']"
+tt1477834,Aquaman,2018-12-07,2018,en,United States,James Wan,Male,143,PG-13,6.867,14886,6.8,552623,6.6,5.5,6.8335,6.05,0.7835000000000001,335104314.0,"Action, Adventure, Fantasy","['Action', 'Adventure', 'Fantasy']"
+tt3281548,Little Women,2019-12-25,2019,en,United States,Greta Gerwig,Female,135,PG,7.854,6823,7.8,283447,9.5,9.1,7.827,9.3,-1.4730000000000008,108101214.0,"Drama, Romance","['Drama', 'Romance']"
+tt6139732,Aladdin,2019-05-22,2019,en,"United States, United Kingdom, Singapore, Canada, Czech Republic, Serbia, China",Guy Ritchie,Male,128,PG,7.085,10597,6.9,312476,5.7,5.3,6.9925,5.5,1.4924999999999997,355559216.0,"Adventure, Fantasy, Romance, Family","['Adventure', 'Fantasy', 'Romance', 'Family']"
+tt6723592,Tenet,2020-08-22,2020,en,"United Kingdom, United States",Christopher Nolan,Male,150,PG-13,7.176,11080,7.3,684003,7.0,6.9,7.2379999999999995,6.95,0.28799999999999937,58504105.0,"Action, Thriller, Science Fiction","['Action', 'Thriller', 'Science Fiction']"
+tt7126948,Wonder Woman 1984,2020-12-16,2020,en,United States,Patty Jenkins,Female,151,PG-13,6.369,9041,5.3,310651,5.7,6.0,5.8345,5.85,-0.015499999999999403,46801036.0,"Action, Adventure, Fantasy","['Action', 'Adventure', 'Fantasy']"
+tt8367814,The Gentlemen,2020-01-01,2020,en,"United States, United Kingdom",Guy Ritchie,Male,113,R,7.662,6586,7.8,452815,7.6,5.1,7.731,6.35,1.3810000000000002,36471795.0,"Comedy, Crime, Action","['Comedy', 'Crime', 'Action']"
+tt11083552,Wrath of Man,2021-04-22,2021,en,"United Kingdom, United States",Guy Ritchie,Male,119,R,7.573,6075,7.1,237787,6.8,5.7,7.3365,6.25,1.0865,27466489.0,"Thriller, Crime, Drama","['Thriller', 'Crime', 'Drama']"
+tt9032400,Eternals,2021-11-03,2021,en,United States,Chloé Zhao,Female,156,PG-13,6.773,9114,6.2,423444,4.7,5.2,6.4864999999999995,4.95,1.5364999999999993,164870234.0,"Science Fiction, Action, Adventure","['Science Fiction', 'Action', 'Adventure']"
+tt15398776,Oppenheimer,2023-07-19,2023,en,"United States, United Kingdom",Christopher Nolan,Male,180,R,8.032,11745,8.2,1024033,9.3,9.0,8.116,9.15,-1.0340000000000007,330078895.0,"Drama, History","['Drama', 'History']"
+tt1517268,Barbie,2023-07-19,2023,en,"United States, United Kingdom",Greta Gerwig,Female,114,PG-13,6.925,11081,6.8,667737,8.8,8.0,6.8625,8.4,-1.5375000000000005,636238421.0,"Comedy, Adventure, Fantasy","['Comedy', 'Adventure', 'Fantasy']"
+tt9663764,Aquaman and the Lost Kingdom,2023-12-20,2023,en,"United States, United Kingdom, Canada, Australia, Iceland",James Wan,Male,124,PG-13,6.527,3475,5.6,117603,3.3,4.2,6.0634999999999994,3.75,2.3134999999999994,124481226.0,"Action, Adventure, Fantasy","['Action', 'Adventure', 'Fantasy']"
+tt17024450,The Equalizer 3,2023-08-30,2023,en,"United States, Italy, Australia",Antoine Fuqua,Male,109,R,7.287,3699,6.8,160776,7.6,5.8,7.0435,6.699999999999999,0.3435000000000006,92373751.0,"Action, Thriller, Crime","['Action', 'Thriller', 'Crime']"
+tt4873118,Guy Ritchie's The Covenant,2023-04-19,2023,en,"United Kingdom, Spain, United States",Guy Ritchie,Male,123,R,7.719,3161,7.5,206008,8.2,6.3,7.609500000000001,7.25,0.3595000000000006,16938039.0,"War, Action, Thriller","['War', 'Action', 'Thriller']"
+tt9218128,Gladiator II,2024-11-13,2024,en,"United Kingdom, United States",Ridley Scott,Male,148,R,6.6,4409,6.4,296954,7.0,6.4,6.5,6.7,-0.20000000000000018,172438016.0,"Action, Adventure, Drama","['Action', 'Adventure', 'Drama']"

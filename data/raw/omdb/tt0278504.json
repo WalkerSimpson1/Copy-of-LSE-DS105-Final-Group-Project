@@ -1,0 +1,40 @@
+{
+  "Title": "Insomnia",
+  "Year": "2002",
+  "Rated": "R",
+  "Released": "24 May 2002",
+  "Runtime": "118 min",
+  "Genre": "Drama, Mystery, Thriller",
+  "Director": "Christopher Nolan",
+  "Writer": "Hillary Seitz, Nikolaj Frobenius, Erik Skjoldbj\u00e6rg",
+  "Actors": "Al Pacino, Robin Williams, Hilary Swank",
+  "Plot": "A Los Angeles detective chases a murder suspect in a remote Alaskan town.",
+  "Language": "English",
+  "Country": "United States",
+  "Awards": "1 win & 11 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BOTE2NzQ0MzQtMDRmZi00ZWRiLWE4MDEtY2M1Mjc3OGY5N2JkXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "7.2/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "92%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "78/100"
+    }
+  ],
+  "Metascore": "78",
+  "imdbRating": "7.2",
+  "imdbVotes": "340,021",
+  "imdbID": "tt0278504",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$67,355,513",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

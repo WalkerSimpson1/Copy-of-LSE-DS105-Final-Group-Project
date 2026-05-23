@@ -1,0 +1,40 @@
+{
+  "Title": "U-571",
+  "Year": "2000",
+  "Rated": "PG-13",
+  "Released": "21 Apr 2000",
+  "Runtime": "116 min",
+  "Genre": "Action, War",
+  "Director": "Jonathan Mostow",
+  "Writer": "Jonathan Mostow, Sam Montgomery, David Ayer",
+  "Actors": "Matthew McConaughey, Bill Paxton, Harvey Keitel",
+  "Plot": "A German submarine is boarded by disguised American submariners trying to capture their Enigma cipher machine.",
+  "Language": "English, German",
+  "Country": "France, United States",
+  "Awards": "Won 1 Oscar. 4 wins & 10 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNmU2MjAxZGQtMGY3NC00ODYwLThkZWQtNzhjMDhhOTVlMWYyXkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.6/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "67%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "62/100"
+    }
+  ],
+  "Metascore": "62",
+  "imdbRating": "6.6",
+  "imdbVotes": "91,561",
+  "imdbID": "tt0141926",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$77,122,415",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

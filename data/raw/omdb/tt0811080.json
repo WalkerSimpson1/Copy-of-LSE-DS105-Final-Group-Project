@@ -1,0 +1,40 @@
+{
+  "Title": "Speed Racer",
+  "Year": "2008",
+  "Rated": "PG",
+  "Released": "09 May 2008",
+  "Runtime": "135 min",
+  "Genre": "Action, Adventure, Comedy",
+  "Director": "Lana Wachowski, Lilly Wachowski",
+  "Writer": "Lilly Wachowski, Lana Wachowski, Tatsuo Yoshida",
+  "Actors": "Emile Hirsch, Matthew Fox, Christina Ricci",
+  "Plot": "Young driver, Speed Racer, aspires to be champion of the racing world with the help of his family and his high-tech Mach 5 automobile.",
+  "Language": "English",
+  "Country": "United States, Germany, Australia, United Kingdom, Japan, France",
+  "Awards": "1 win & 12 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNzE3MWIxNzktYzQyMy00NGQ5LThmZTktM2ZkZjc0NWEzZTg5XkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.1/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "42%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "37/100"
+    }
+  ],
+  "Metascore": "37",
+  "imdbRating": "6.1",
+  "imdbVotes": "82,621",
+  "imdbID": "tt0811080",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$43,945,766",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

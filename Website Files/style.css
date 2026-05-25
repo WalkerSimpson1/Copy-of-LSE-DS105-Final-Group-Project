@@ -1,0 +1,132 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background-image: url("Images/background.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-color: #111;
+ 
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+ 
+      color: #f5f0e8;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.45);
+      z-index: 0;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 28px;
+      max-width: 700px;
+      width: 100%;
+    }
+
+    .subheading {
+      font-family: "Smokum", cursive;
+      font-size: 1.3rem;
+      letter-spacing: 0.25em;
+      color: #c9a84c;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-family: "Lobster", cursive;
+      font-size: clamp(2.8rem, 8vw, 5.5rem);
+      line-height: 1.1;
+      color: #f5f0e8;
+      text-shadow: 3px 3px 12px rgba(0, 0, 0, 0.8);
+    }
+
+    .divider {
+      width: 160px;
+      height: 1px;
+      background: #c9a84c;
+      opacity: 0.7;
+    }
+
+    .button-group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      width: 100%;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .nav-btn {
+      font-family: "Smokum", cursive;
+      font-size: 1.05rem;
+      letter-spacing: 0.1em;
+      color: #f5f0e8;
+      background: transparent;
+      border: 2px solid #f5f0e8;
+      padding: 14px 32px;
+      cursor: pointer;
+      text-decoration: none;
+
+      transition: background 0.25s ease, color 0.25s ease;
+ 
+      display: inline-block;
+      min-width: 160px;
+    }
+
+        .nav-btn:hover {
+      background: #f5f0e8;
+      color: #111;
+    }
+ 
+    .nav-btn.search {
+      min-width: 200px;
+      border-color: #c9a84c;
+      color: #c9a84c;
+    }
+ 
+    .nav-btn.search:hover {
+      background: #c9a84c;
+      color: #111;
+    }
+ 
+    .credits {
+      font-family: "Smokum", cursive;
+      font-size: 1rem;
+      letter-spacing: 0.15em;
+      color: #c9a84c;
+      margin-top: 8px;
+    }
+
+    #film-grain {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 2;
+        opacity: 0.08;
+}
+

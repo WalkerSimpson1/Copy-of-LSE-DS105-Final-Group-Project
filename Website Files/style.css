@@ -43,7 +43,7 @@
 
     .subheading {
       font-family: "Smokum", cursive;
-      font-size: 1.3rem;
+      font-size: 1.5rem;
       letter-spacing: 0.25em;
       color: #c9a84c;
       text-transform: uppercase;
@@ -92,11 +92,14 @@
 
       transition: background 0.25s ease, color 0.25s ease;
  
-      display: inline-block;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
       min-width: 160px;
     }
 
-        .nav-btn:hover {
+    .nav-btn:hover {
       background: #f5f0e8;
       color: #111;
     }
@@ -111,10 +114,17 @@
       background: #c9a84c;
       color: #111;
     }
+  
+    .btn-subtitle {
+      font-family: "Smokum", cursive;
+      font-size: 0.75rem;
+      letter-spacing: 0.05em;
+      opacity: 0.75;
+    }
  
     .credits {
       font-family: "Smokum", cursive;
-      font-size: 1rem;
+      font-size: 1.3rem;
       letter-spacing: 0.15em;
       color: #c9a84c;
       margin-top: 8px;

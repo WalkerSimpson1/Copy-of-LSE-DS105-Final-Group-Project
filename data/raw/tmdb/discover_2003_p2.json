@@ -3,45 +3,42 @@
   "results": [
     {
       "adult": false,
-      "backdrop_path": "/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+      "backdrop_path": "/cgjLr9VVQzp0mYQ6IUc3JlZ8Frp.jpg",
       "genre_ids": [
-        35,
-        10749,
-        18
+        14,
+        35
       ],
-      "id": 508,
-      "title": "Love Actually",
+      "id": 310,
+      "title": "Bruce Almighty",
       "original_language": "en",
-      "original_title": "Love Actually",
-      "overview": "Eight very different couples deal with their love lives in various loosely interrelated tales all set during a frantic month before Christmas in London.",
-      "popularity": 8.0157,
-      "poster_path": "/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
-      "release_date": "2003-09-07",
+      "original_title": "Bruce Almighty",
+      "overview": "Bruce Nolan toils as a \"human interest\" television reporter in Buffalo, NY, but despite his high ratings and the love of his beautiful girlfriend, Bruce remains unfulfilled. At the end of the worst day in his life, he angrily ridicules God \u2014 and the Almighty responds, endowing Bruce with all of His divine powers.",
+      "popularity": 7.9742,
+      "poster_path": "/wqkWrOFtYnZSvIMu8Lsmz7WIvKC.jpg",
+      "release_date": "2003-05-23",
       "softcore": false,
       "video": false,
-      "vote_average": 7.097,
-      "vote_count": 7383
+      "vote_average": 6.7,
+      "vote_count": 11470
     },
     {
       "adult": false,
-      "backdrop_path": "/8vQBXqDbb30qNpBcNYwTesSg75.jpg",
+      "backdrop_path": "/nF74HKjNe7X54XMcIc7ulK5InxR.jpg",
       "genre_ids": [
-        878,
-        12,
-        28
+        35
       ],
-      "id": 1927,
-      "title": "Hulk",
+      "id": 4256,
+      "title": "Scary Movie 3",
       "original_language": "en",
-      "original_title": "Hulk",
-      "overview": "Bruce Banner, a genetics researcher with a tragic past, suffers massive radiation exposure in his laboratory that causes him to transform into a raging green monster when he gets angry.",
-      "popularity": 8.0021,
-      "poster_path": "/UllIft2jLSBaay3zQyMV4GNdfy.jpg",
-      "release_date": "2003-06-19",
+      "original_title": "Scary Movie 3",
+      "overview": "In the third installment of the Scary Movie franchise, news anchorwoman Cindy Campbell has to investigate mysterious crop circles and killing video tapes, and help the President stop an alien invasion in the process.",
+      "popularity": 8.3242,
+      "poster_path": "/lpNG1nx67rvYze1b1R9q0YoSzrC.jpg",
+      "release_date": "2003-10-24",
       "softcore": false,
       "video": false,
-      "vote_average": 5.578,
-      "vote_count": 6248
+      "vote_average": 5.962,
+      "vote_count": 4469
     },
     {
       "adult": false,
@@ -56,52 +53,135 @@
       "original_language": "en",
       "original_title": "Terminator 3: Rise of the Machines",
       "overview": "It's been 10 years since John Connor saved Earth from Judgment Day, and he's now living under the radar, steering clear of using anything Skynet can trace. That is, until he encounters T-X, a robotic assassin ordered to finish what T-1000 started. Good thing Connor's former nemesis, the Terminator, is back to aid the now-adult Connor \u2026 just like he promised.",
-      "popularity": 7.9489,
+      "popularity": 7.7263,
       "poster_path": "/vvevzdYIrk2636maNW4qeWmlPFG.jpg",
       "release_date": "2003-07-02",
       "softcore": false,
       "video": false,
-      "vote_average": 6.19,
-      "vote_count": 7234
+      "vote_average": 6.192,
+      "vote_count": 7242
     },
     {
       "adult": false,
-      "backdrop_path": "/nF74HKjNe7X54XMcIc7ulK5InxR.jpg",
+      "backdrop_path": "/cdYj6HFpKp5NTmLiHHbNEGSmDT4.jpg",
+      "genre_ids": [
+        35,
+        10749
+      ],
+      "id": 9919,
+      "title": "How to Lose a Guy in 10 Days",
+      "original_language": "en",
+      "original_title": "How to Lose a Guy in 10 Days",
+      "overview": "It's the battle of wills, as Andie needs to prove she can dump a guy in 10 days, whereas Ben needs to prove he can win a girl in 10 days. Now, the clock is ticking\u2014and the wildly entertaining comedy smash is off and running in this irresistible tale of sex, lies and outrageous romantic fireworks!",
+      "popularity": 8.0716,
+      "poster_path": "/2dlftyPz7mTYbrsPvTogyFmYd7d.jpg",
+      "release_date": "2003-02-07",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.9,
+      "vote_count": 4464
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/gxSVZCUlDd8upT1G2wdrUdz2hxG.jpg",
+      "genre_ids": [
+        28,
+        80,
+        35
+      ],
+      "id": 8961,
+      "title": "Bad Boys II",
+      "original_language": "en",
+      "original_title": "Bad Boys II",
+      "overview": "Detectives Marcus Burnett and Mike Lowrey of the Miami Narcotics Task Force are tasked with stopping the flow of the drug Ecstasy into Miami. They track the drugs to the whacked-out Cuban drug lord Johnny Tapia, who is also involved in a bloody war with Russian and Haitian mobsters. If that isn't bad enough, there's tension between the two detectives when Marcus discovers that playboy Mike is secretly romancing Marcus\u2019 sister, Syd.",
+      "popularity": 7.4551,
+      "poster_path": "/yCvB5fG5aEPqa1St7ihY6KEAsHD.jpg",
+      "release_date": "2003-07-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.656,
+      "vote_count": 5929
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+      "genre_ids": [
+        35,
+        10749,
+        18
+      ],
+      "id": 508,
+      "title": "Love Actually",
+      "original_language": "en",
+      "original_title": "Love Actually",
+      "overview": "Eight very different couples deal with their love lives in various loosely interrelated tales all set during a frantic month before Christmas in London.",
+      "popularity": 7.3506,
+      "poster_path": "/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
+      "release_date": "2003-09-07",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.097,
+      "vote_count": 7385
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/2tZVYiosztNM1DAYUF59VPsNp9L.jpg",
       "genre_ids": [
         35
       ],
-      "id": 4256,
-      "title": "Scary Movie 3",
+      "id": 11635,
+      "title": "Old School",
       "original_language": "en",
-      "original_title": "Scary Movie 3",
-      "overview": "In the third installment of the Scary Movie franchise, news anchorwoman Cindy Campbell has to investigate mysterious crop circles and killing video tapes, and help the President stop an alien invasion in the process.",
-      "popularity": 7.9028,
-      "poster_path": "/lpNG1nx67rvYze1b1R9q0YoSzrC.jpg",
-      "release_date": "2003-10-24",
+      "original_title": "Old School",
+      "overview": "Three friends attempt to recapture their glory days by opening up a fraternity near their alma mater.",
+      "popularity": 7.1678,
+      "poster_path": "/nYtuwNHpEoIbTgS3aFPSEwZNN6l.jpg",
+      "release_date": "2003-02-21",
       "softcore": false,
       "video": false,
-      "vote_average": 5.964,
-      "vote_count": 4463
+      "vote_average": 6.627,
+      "vote_count": 2105
     },
     {
       "adult": false,
-      "backdrop_path": "/e7jIX02GiSwsgkU5lMpeKjwq2Zc.jpg",
+      "backdrop_path": "/wryDL17raofFbO5AfhH1WSm034Y.jpg",
       "genre_ids": [
-        14,
-        28
+        28,
+        80
       ],
-      "id": 9480,
-      "title": "Daredevil",
+      "id": 9654,
+      "title": "The Italian Job",
       "original_language": "en",
-      "original_title": "Daredevil",
-      "overview": "A man blinded in a childhood accident fights crime using his superhumanly-elevated remaining senses.",
-      "popularity": 7.7891,
-      "poster_path": "/oCDBwSkntYamuw8VJIxMRCtDBmi.jpg",
-      "release_date": "2003-02-14",
+      "original_title": "The Italian Job",
+      "overview": "Charlie Croker pulled off the crime of a lifetime. The one thing that he didn't plan on was being double-crossed. Along with a drop-dead gorgeous safecracker, Croker and his team take off to re-steal the loot and end up in a pulse-pounding, pedal-to-the-metal chase that careens up, down, above and below the streets of Los Angeles.",
+      "popularity": 8.0033,
+      "poster_path": "/eSkjK4kctyrWpFhxl35GPvSs6tI.jpg",
+      "release_date": "2003-05-30",
       "softcore": false,
       "video": false,
-      "vote_average": 5.3,
-      "vote_count": 5452
+      "vote_average": 6.789,
+      "vote_count": 6001
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/zsgdVbuEwqZbnUN9qLGEMBYf2Zo.jpg",
+      "genre_ids": [
+        14,
+        28,
+        53
+      ],
+      "id": 277,
+      "title": "Underworld",
+      "original_language": "en",
+      "original_title": "Underworld",
+      "overview": "Vampires and werewolves have waged a nocturnal war against each other for centuries. But all bets are off when a female vampire warrior named Selene, who's famous for her strength and werewolf-hunting prowess, becomes smitten with a peace-loving male werewolf, Michael, who wants to end the war.",
+      "popularity": 6.6831,
+      "poster_path": "/zsnQ41UZ3jo1wEeemF0eA9cAIU0.jpg",
+      "release_date": "2003-09-19",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.85,
+      "vote_count": 6585
     },
     {
       "adult": false,
@@ -117,52 +197,13 @@
       "original_language": "en",
       "original_title": "The League of Extraordinary Gentlemen",
       "overview": "To prevent a world war from breaking out, famous characters from Victorian literature band together to do battle against a cunning villain.",
-      "popularity": 7.7729,
+      "popularity": 6.4458,
       "poster_path": "/kdAuVFP63XXxnb983ry2pLCKd9S.jpg",
       "release_date": "2003-07-11",
       "softcore": false,
       "video": false,
-      "vote_average": 5.997,
-      "vote_count": 4358
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/tKnmfO5lAyu8hpTZMyMaI4lhZpJ.jpg",
-      "genre_ids": [
-        27,
-        9648
-      ],
-      "id": 9358,
-      "title": "Final Destination 2",
-      "original_language": "en",
-      "original_title": "Final Destination 2",
-      "overview": "When Kimberly has a violent premonition of a highway pileup she blocks the freeway, keeping a few others meant to die, safe...Or are they? The survivors mysteriously start dying and it's up to Kimberly to stop it before she's next.",
-      "popularity": 7.4667,
-      "poster_path": "/vnFgxRlLTA9fDNcGXLiHmgwmIEo.jpg",
-      "release_date": "2003-01-31",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.306,
-      "vote_count": 4811
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/2tZVYiosztNM1DAYUF59VPsNp9L.jpg",
-      "genre_ids": [
-        35
-      ],
-      "id": 11635,
-      "title": "Old School",
-      "original_language": "en",
-      "original_title": "Old School",
-      "overview": "Three friends attempt to recapture their glory days by opening up a fraternity near their alma mater.",
-      "popularity": 7.163,
-      "poster_path": "/nYtuwNHpEoIbTgS3aFPSEwZNN6l.jpg",
-      "release_date": "2003-02-21",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.625,
-      "vote_count": 2102
+      "vote_average": 6.003,
+      "vote_count": 4367
     },
     {
       "adult": false,
@@ -177,54 +218,55 @@
       "original_language": "en",
       "original_title": "Big Fish",
       "overview": "Throughout his life Edward Bloom has always been a man of big appetites, enormous passions and tall tales. In his later years, he remains a huge mystery to his son, William. Now, to get to know the real man, Will begins piecing together a true picture of his father from flashbacks of his amazing adventures.",
-      "popularity": 7.1323,
+      "popularity": 6.2273,
       "poster_path": "/tjK063yCgaBAluVU72rZ6PKPH2l.jpg",
       "release_date": "2003-12-10",
       "softcore": false,
       "video": false,
-      "vote_average": 7.757,
-      "vote_count": 7750
+      "vote_average": 7.8,
+      "vote_count": 7753
     },
     {
       "adult": false,
-      "backdrop_path": "/wryDL17raofFbO5AfhH1WSm034Y.jpg",
+      "backdrop_path": "/aH4MrSu8fwjRiEMGfdRwpsYu2PW.jpg",
       "genre_ids": [
-        28,
-        80
+        35,
+        10751,
+        14
       ],
-      "id": 9654,
-      "title": "The Italian Job",
+      "id": 10330,
+      "title": "Freaky Friday",
       "original_language": "en",
-      "original_title": "The Italian Job",
-      "overview": "Charlie Croker pulled off the crime of a lifetime. The one thing that he didn't plan on was being double-crossed. Along with a drop-dead gorgeous safecracker, Croker and his team take off to re-steal the loot and end up in a pulse-pounding, pedal-to-the-metal chase that careens up, down, above and below the streets of Los Angeles.",
-      "popularity": 6.939,
-      "poster_path": "/eSkjK4kctyrWpFhxl35GPvSs6tI.jpg",
-      "release_date": "2003-05-30",
+      "original_title": "Freaky Friday",
+      "overview": "Mother and daughter bicker over everything -- what Anna wears, whom she likes and what she wants to do when she's older. In turn, Anna detests Tess's fianc\u00e9. When a magical fortune cookie switches their personalities, they each get a peek at how the other person feels, thinks and lives.",
+      "popularity": 6.5731,
+      "poster_path": "/ipKcZ4Up7dp18XpsfYUc9NKZy3g.jpg",
+      "release_date": "2003-08-05",
       "softcore": false,
       "video": false,
-      "vote_average": 6.788,
-      "vote_count": 5994
+      "vote_average": 6.582,
+      "vote_count": 4264
     },
     {
       "adult": false,
-      "backdrop_path": "/vUOyNqvRdXkQcOL24XHZYXGqeeO.jpg",
+      "backdrop_path": "/k5MTAtE9CCi5TWA84qaFMYv3ajB.jpg",
       "genre_ids": [
-        10752,
-        28,
-        18
+        35,
+        10751,
+        10402
       ],
-      "id": 9567,
-      "title": "Tears of the Sun",
+      "id": 1584,
+      "title": "The School of Rock",
       "original_language": "en",
-      "original_title": "Tears of the Sun",
-      "overview": "Navy SEAL Lieutenant A.K. Waters and his elite squadron of tactical specialists are forced to choose between their duty and their humanity, between following orders by ignoring the conflict that surrounds them, or finding the courage to follow their conscience and protect a group of innocent refugees. When the democratic government of Nigeria collapses and the country is taken over by a ruthless military dictator, Waters, a fiercely loyal and hardened veteran is dispatched on a routine mission to retrieve a Doctors Without Borders physician.",
-      "popularity": 6.6705,
-      "poster_path": "/psP90zHD3ZYGLCLpt4B3MbtrlWr.jpg",
-      "release_date": "2003-03-07",
+      "original_title": "The School of Rock",
+      "overview": "Fired from his band and hard up for cash, guitarist and vocalist Dewey Finn finagles his way into a job as a fifth-grade substitute teacher at a private school, where he secretly begins teaching his straight-A students the finer points of rock 'n' roll and the power of sticking it to the man. But as the school\u2019s stern principal closes in and the Battle of the Bands looms, Dewey risks everything to prove that rock 'n' roll can change lives.",
+      "popularity": 6.1813,
+      "poster_path": "/zXLXaepIBvFVLU25DH3wv4IPSbe.jpg",
+      "release_date": "2003-10-03",
       "softcore": false,
       "video": false,
-      "vote_average": 6.888,
-      "vote_count": 2606
+      "vote_average": 7.083,
+      "vote_count": 6170
     },
     {
       "adult": false,
@@ -240,13 +282,76 @@
       "original_language": "en",
       "original_title": "The Cat in the Hat",
       "overview": "During a rainy day, and while their mother is out, Conrad and Sally, and their pet fish, are visited by the mischievous Cat in the Hat. Fun soon turns to mayhem, and the siblings must figure out how to rid themselves of the maniacal Cat.",
-      "popularity": 6.6375,
+      "popularity": 5.5523,
       "poster_path": "/uYYLz67e5xEQMsY858VSSCDsLU6.jpg",
       "release_date": "2003-11-21",
       "softcore": false,
       "video": false,
-      "vote_average": 5.301,
-      "vote_count": 1777
+      "vote_average": 5.299,
+      "vote_count": 1779
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/vUOyNqvRdXkQcOL24XHZYXGqeeO.jpg",
+      "genre_ids": [
+        10752,
+        28,
+        18
+      ],
+      "id": 9567,
+      "title": "Tears of the Sun",
+      "original_language": "en",
+      "original_title": "Tears of the Sun",
+      "overview": "Navy SEAL Lieutenant A.K. Waters and his elite squadron of tactical specialists are forced to choose between their duty and their humanity, between following orders by ignoring the conflict that surrounds them, or finding the courage to follow their conscience and protect a group of innocent refugees. When the democratic government of Nigeria collapses and the country is taken over by a ruthless military dictator, Waters, a fiercely loyal and hardened veteran is dispatched on a routine mission to retrieve a Doctors Without Borders physician.",
+      "popularity": 6.7129,
+      "poster_path": "/psP90zHD3ZYGLCLpt4B3MbtrlWr.jpg",
+      "release_date": "2003-03-07",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.887,
+      "vote_count": 2608
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/r3xsFBD1VTUusk393bBc7SsDUJe.jpg",
+      "genre_ids": [
+        80,
+        18,
+        53
+      ],
+      "id": 553,
+      "title": "Dogville",
+      "original_language": "en",
+      "original_title": "Dogville",
+      "overview": "A woman on the run from the mob is reluctantly accepted in a small Colorado community in exchange for labor, but when a search visits the town, she learns that their support has a price.",
+      "popularity": 5.7239,
+      "poster_path": "/lraVawavIXh5geMlVjpzCw9TGwR.jpg",
+      "release_date": "2003-05-21",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.8,
+      "vote_count": 2689
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/syKbZiHVdXw0NcH6NdXWEKZaECv.jpg",
+      "genre_ids": [
+        18,
+        27,
+        9648
+      ],
+      "id": 4552,
+      "title": "A Tale of Two Sisters",
+      "original_language": "ko",
+      "original_title": "\uc7a5\ud654, \ud64d\ub828",
+      "overview": "Two sisters return home after a stay in a mental institution, only to face disturbing events and a strained relationship with their stepmother. As eerie occurrences unfold, dark family secrets begin to surface, blurring the line between reality and nightmare.",
+      "popularity": 5.5527,
+      "poster_path": "/l3exwhwyGE0NnHJ3lFQ7eXoBSkH.jpg",
+      "release_date": "2003-06-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.096,
+      "vote_count": 1333
     },
     {
       "adult": false,
@@ -262,138 +367,35 @@
       "original_language": "en",
       "original_title": "Mystic River",
       "overview": "The lives of three men who were childhood friends are shattered when one of them suffers a family tragedy.",
-      "popularity": 6.6234,
+      "popularity": 5.8902,
       "poster_path": "/hCHVDbo6XJGj3r2i4hVjKhE0GKF.jpg",
       "release_date": "2003-10-08",
       "softcore": false,
       "video": false,
       "vote_average": 7.743,
-      "vote_count": 7439
+      "vote_count": 7442
     },
     {
       "adult": false,
-      "backdrop_path": "/zsgdVbuEwqZbnUN9qLGEMBYf2Zo.jpg",
+      "backdrop_path": "/bYk4H2MSvNWckhrYhZNQHe8v90o.jpg",
       "genre_ids": [
-        14,
-        28,
-        53
-      ],
-      "id": 277,
-      "title": "Underworld",
-      "original_language": "en",
-      "original_title": "Underworld",
-      "overview": "Vampires and werewolves have waged a nocturnal war against each other for centuries. But all bets are off when a female vampire warrior named Selene, who's famous for her strength and werewolf-hunting prowess, becomes smitten with a peace-loving male werewolf, Michael, who wants to end the war.",
-      "popularity": 6.575,
-      "poster_path": "/zsnQ41UZ3jo1wEeemF0eA9cAIU0.jpg",
-      "release_date": "2003-09-19",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.849,
-      "vote_count": 6582
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/dfSAFTqNLfB3YAs9Ppy13EUaNYI.jpg",
-      "genre_ids": [
-        28,
-        53,
-        80
-      ],
-      "id": 9257,
-      "title": "S.W.A.T.",
-      "original_language": "en",
-      "original_title": "S.W.A.T.",
-      "overview": "Hondo Harrelson recruits Jim Street to join an elite unit of the Los Angeles Police Department. Together they seek out more members, including tough Deke Kay and single mom Chris Sanchez. The team's first big assignment is to escort crime boss Alex Montel to prison. It seems routine, but when Montel offers a huge reward to anyone who can break him free, criminals of various stripes step up for the prize.",
-      "popularity": 6.0306,
-      "poster_path": "/bon63yPVIgUFLP2653Dg9GCOJLJ.jpg",
-      "release_date": "2003-08-08",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.158,
-      "vote_count": 2702
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/aH4MrSu8fwjRiEMGfdRwpsYu2PW.jpg",
-      "genre_ids": [
-        10751,
-        14,
         35,
+        18,
+        10751,
         10749
       ],
-      "id": 10330,
-      "title": "Freaky Friday",
+      "id": 21542,
+      "title": "Love Don't Co$t a Thing",
       "original_language": "en",
-      "original_title": "Freaky Friday",
-      "overview": "Mother and daughter bicker over everything -- what Anna wears, whom she likes and what she wants to do when she's older. In turn, Anna detests Tess's fianc\u00e9. When a magical fortune cookie switches their personalities, they each get a peek at how the other person feels, thinks and lives.",
-      "popularity": 5.9885,
-      "poster_path": "/ipKcZ4Up7dp18XpsfYUc9NKZy3g.jpg",
-      "release_date": "2003-08-05",
+      "original_title": "Love Don't Co$t a Thing",
+      "overview": "A high school outcast pays a cheerleader to pose as his girlfriend so he can be considered cool.",
+      "popularity": 6.538,
+      "poster_path": "/88zspc72LIkfiuMnGpHnsWCuqEH.jpg",
+      "release_date": "2003-12-12",
       "softcore": false,
       "video": false,
-      "vote_average": 6.581,
-      "vote_count": 4260
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/v2YxWPX2yKdo6arIAknJzKLxhZY.jpg",
-      "genre_ids": [
-        878,
-        12,
-        53
-      ],
-      "id": 9341,
-      "title": "The Core",
-      "original_language": "en",
-      "original_title": "The Core",
-      "overview": "Geophysicist Dr. Josh Keyes discovers that an unknown force has caused the earth's inner core to stop rotating. With the planet's magnetic field rapidly deteriorating, our atmosphere literally starts to come apart at the seams with catastrophic consequences. To resolve the crisis, Keyes, along with a team of the world's most gifted scientists, travel into the earth's core. Their mission: detonate a device that will reactivate the core.",
-      "popularity": 5.9062,
-      "poster_path": "/iMPR3OFhKNVvJw4eZoRhf9RzfHJ.jpg",
-      "release_date": "2003-03-28",
-      "softcore": false,
-      "video": false,
-      "vote_average": 5.823,
-      "vote_count": 2142
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/pPZUYQx5PuH4xkXkFizirTd0ey1.jpg",
-      "genre_ids": [
-        27
-      ],
-      "id": 11351,
-      "title": "Jeepers Creepers 2",
-      "original_language": "en",
-      "original_title": "Jeepers Creepers 2",
-      "overview": "When their bus is crippled on the side of a deserted road, a team of high school athletes discover an opponent they cannot defeat \u2013 and may not survive.",
-      "popularity": 5.9049,
-      "poster_path": "/u2ghDfjcs3y5c8ata3COc4pWiAN.jpg",
-      "release_date": "2003-08-08",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.171,
-      "vote_count": 1803
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/k5MTAtE9CCi5TWA84qaFMYv3ajB.jpg",
-      "genre_ids": [
-        35,
-        10402,
-        10751
-      ],
-      "id": 1584,
-      "title": "The School of Rock",
-      "original_language": "en",
-      "original_title": "The School of Rock",
-      "overview": "Fired from his band and hard up for cash, guitarist and vocalist Dewey Finn finagles his way into a job as a fifth-grade substitute teacher at a private school, where he secretly begins teaching his straight-A students the finer points of rock 'n' roll and the power of sticking it to the man. But as the school\u2019s stern principal closes in and the Battle of the Bands looms, Dewey risks everything to prove that rock 'n' roll can change lives.",
-      "popularity": 5.7572,
-      "poster_path": "/zXLXaepIBvFVLU25DH3wv4IPSbe.jpg",
-      "release_date": "2003-10-03",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.084,
-      "vote_count": 6167
+      "vote_average": 7.601,
+      "vote_count": 691
     },
     {
       "adult": false,
@@ -406,13 +408,13 @@
       "original_language": "en",
       "original_title": "Freddy vs. Jason",
       "overview": "Freddy Krueger and Jason Voorhees return to terrorize the teenagers of Elm Street. Only this time, they're out to get each other, too.",
-      "popularity": 5.6765,
+      "popularity": 5.8339,
       "poster_path": "/f9ZASRUfl8Jlco7rgRx3ujPR0P7.jpg",
       "release_date": "2003-08-15",
       "softcore": false,
       "video": false,
       "vote_average": 6.089,
-      "vote_count": 2826
+      "vote_count": 2828
     }
   ],
   "total_pages": 8,

@@ -1,0 +1,40 @@
+{
+  "Title": "The Outpost",
+  "Year": "2019",
+  "Rated": "R",
+  "Released": "03 Jul 2020",
+  "Runtime": "123 min",
+  "Genre": "Action, Drama, History",
+  "Director": "Rod Lurie",
+  "Writer": "Paul Tamasy, Eric Johnson, Jake Tapper",
+  "Actors": "Scott Eastwood, Caleb Landry Jones, Orlando Bloom",
+  "Plot": "A small team of U.S. soldiers battles against hundreds of Taliban fighters in Afghanistan.",
+  "Language": "English",
+  "Country": "United States, United Kingdom",
+  "Awards": "2 wins & 7 nominations total",
+  "Poster": "https://m.media-amazon.com/images/M/MV5BNTQyZDhkYWYtMDE3YS00NWEyLWI1YWYtOTg4YzM5MTM1YTE0XkEyXkFqcGc@._V1_SX300.jpg",
+  "Ratings": [
+    {
+      "Source": "Internet Movie Database",
+      "Value": "6.9/10"
+    },
+    {
+      "Source": "Rotten Tomatoes",
+      "Value": "91%"
+    },
+    {
+      "Source": "Metacritic",
+      "Value": "71/100"
+    }
+  ],
+  "Metascore": "71",
+  "imdbRating": "6.9",
+  "imdbVotes": "47,354",
+  "imdbID": "tt3833480",
+  "Type": "movie",
+  "DVD": "N/A",
+  "BoxOffice": "$186,635",
+  "Production": "N/A",
+  "Website": "N/A",
+  "Response": "True"
+}

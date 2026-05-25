@@ -3,25 +3,26 @@
   "results": [
     {
       "adult": false,
-      "backdrop_path": "/zv1xOEQzebKyku349qDZ085FZlO.jpg",
+      "backdrop_path": "/6u4zm2EiOHbDS6A6VWaybdWkdNL.jpg",
       "genre_ids": [
-        10752,
+        53,
+        18,
+        9648,
         10749,
-        36,
-        28
+        36
       ],
-      "id": 676,
-      "title": "Pearl Harbor",
+      "id": 2057,
+      "title": "Original Sin",
       "original_language": "en",
-      "original_title": "Pearl Harbor",
-      "overview": "The lifelong friendship between Rafe McCawley and Danny Walker is put to the ultimate test when the two ace fighter pilots become entangled in a love triangle with beautiful Naval nurse Evelyn Johnson. But the rivalry between the friends-turned-foes is immediately put on hold when they find themselves at the center of Japan's devastating attack on Pearl Harbor on Dec. 7, 1941.",
-      "popularity": 8.5634,
-      "poster_path": "/y8A0Cvp8WQmZ3bjbnsL53lY0dsC.jpg",
-      "release_date": "2001-05-21",
+      "original_title": "Original Sin",
+      "overview": "A young man is plunged into a life of subterfuge, deceit and mistaken identity in pursuit of a femme fatale whose heart is never quite within his grasp.",
+      "popularity": 8.666,
+      "poster_path": "/7wB76uteIjw95oygMdCkmcibJg3.jpg",
+      "release_date": "2001-05-08",
       "softcore": false,
       "video": false,
-      "vote_average": 6.935,
-      "vote_count": 6982
+      "vote_average": 6.137,
+      "vote_count": 903
     },
     {
       "adult": false,
@@ -36,56 +37,13 @@
       "original_language": "en",
       "original_title": "Training Day",
       "overview": "On his first day on the job as a narcotics officer, a rookie cop works with a rogue detective who isn't what he appears.",
-      "popularity": 8.4602,
+      "popularity": 7.8087,
       "poster_path": "/bUeiwBQdupBLQthMCHKV7zv56uv.jpg",
       "release_date": "2001-10-05",
       "softcore": false,
       "video": false,
-      "vote_average": 7.523,
-      "vote_count": 6585
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/6u4zm2EiOHbDS6A6VWaybdWkdNL.jpg",
-      "genre_ids": [
-        53,
-        18,
-        9648,
-        10749,
-        36
-      ],
-      "id": 2057,
-      "title": "Original Sin",
-      "original_language": "en",
-      "original_title": "Original Sin",
-      "overview": "A young man is plunged into a life of subterfuge, deceit and mistaken identity in pursuit of a femme fatale whose heart is never quite within his grasp.",
-      "popularity": 8.4059,
-      "poster_path": "/7wB76uteIjw95oygMdCkmcibJg3.jpg",
-      "release_date": "2001-05-08",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.137,
-      "vote_count": 903
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/tEhvOU8nJp4v9goYwrJTASJJD3C.jpg",
-      "genre_ids": [
-        18,
-        10749
-      ],
-      "id": 1791,
-      "title": "The Piano Teacher",
-      "original_language": "fr",
-      "original_title": "La Pianiste",
-      "overview": "Erika Kohut, a sexually repressed piano teacher living with her domineering mother, meets a young man who starts romantically pursuing her.",
-      "popularity": 7.9218,
-      "poster_path": "/gNHKYQnP1RnqEhkivHJzBPb4MOP.jpg",
-      "release_date": "2001-09-05",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.3,
-      "vote_count": 1272
+      "vote_average": 7.521,
+      "vote_count": 6591
     },
     {
       "adult": false,
@@ -100,13 +58,34 @@
       "original_language": "en",
       "original_title": "Intimacy",
       "overview": "Failed musician Jay abandoned his family and now earns a living as head bartender in a trendy London pub. Every Wednesday afternoon, a woman comes to his house for graphic, almost wordless, sex. One day, Jay follows her and learns about her. This eventually disrupts their relationship.",
-      "popularity": 7.3702,
+      "popularity": 7.828,
       "poster_path": "/aiPhBVo2eNhuPw5Pezx4BHagvUx.jpg",
       "release_date": "2001-01-20",
       "softcore": false,
       "video": false,
-      "vote_average": 6.25,
-      "vote_count": 549
+      "vote_average": 6.244,
+      "vote_count": 550
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/msCHK5Kh1YbdZ0zPJ2nzPUhhSN9.jpg",
+      "genre_ids": [
+        14,
+        18,
+        9648
+      ],
+      "id": 141,
+      "title": "Donnie Darko",
+      "original_language": "en",
+      "original_title": "Donnie Darko",
+      "overview": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
+      "popularity": 9.1337,
+      "poster_path": "/sv7D4vlfIH25lNjQYoXzoOFCYaz.jpg",
+      "release_date": "2001-01-19",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.763,
+      "vote_count": 13394
     },
     {
       "adult": false,
@@ -122,92 +101,33 @@
       "original_language": "en",
       "original_title": "Shallow Hal",
       "overview": "After taking his dying father's advice, Hal dates only the embodiments of female physical perfection. But that all changes after Hal has an unexpected run-in with self-help guru Tony Robbins. Intrigued by Hal's shallowness, Robbins hypnotizes him into seeing the beauty that exists even in the least physically appealing women. Hal soon falls for Rosemary, but he doesn't realize that his gorgeous girlfriend is actually a 300-pound-not-so-hottie.",
-      "popularity": 7.2003,
+      "popularity": 8.2089,
       "poster_path": "/q4lZrHWTWuybb6pzMucj1c0ngCW.jpg",
       "release_date": "2001-11-01",
       "softcore": false,
       "video": false,
-      "vote_average": 6.175,
-      "vote_count": 3151
+      "vote_average": 6.174,
+      "vote_count": 3154
     },
     {
       "adult": false,
-      "backdrop_path": "/lyf1jjoMD1Pe7KD6KKEqL4Owgeb.jpg",
+      "backdrop_path": "/tEhvOU8nJp4v9goYwrJTASJJD3C.jpg",
       "genre_ids": [
-        35
-      ],
-      "id": 11397,
-      "title": "Not Another Teen Movie",
-      "original_language": "en",
-      "original_title": "Not Another Teen Movie",
-      "overview": "On a bet, a gridiron hero at John Hughes High School sets out to turn a bespectacled plain Jane into a beautiful and popular prom queen in this outrageous send-up of the teen movies of the 1980s and '90s.",
-      "popularity": 6.7344,
-      "poster_path": "/9ZaGxvj1mqdKVLpSloq4mzS7SK6.jpg",
-      "release_date": "2001-12-07",
-      "softcore": false,
-      "video": false,
-      "vote_average": 5.817,
-      "vote_count": 2286
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/m0yTFeh8vrsMP0fQDdYGSh4xthX.jpg",
-      "genre_ids": [
-        27
-      ],
-      "id": 8922,
-      "title": "Jeepers Creepers",
-      "original_language": "en",
-      "original_title": "Jeepers Creepers",
-      "overview": "On a desolate country highway, two homeward-bound teens are nearly run off the road by a maniac in a beat-up truck, and later spot him shoving what appears to be a body down a sewer pipe.",
-      "popularity": 6.6491,
-      "poster_path": "/g410Y1U1ELbmJG14Zru3UAimm1G.jpg",
-      "release_date": "2001-07-01",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.479,
-      "vote_count": 3277
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/sgU7YubDFMosoJQLtcrBCcEG1sq.jpg",
-      "genre_ids": [
-        35,
+        18,
         10749
       ],
-      "id": 2770,
-      "title": "American Pie 2",
-      "original_language": "en",
-      "original_title": "American Pie 2",
-      "overview": "After a year apart - attending different schools, meeting different people - the guys rent a beach house and vow to make this the best summer ever. As it turns out, whether that will happen or not has a lot to do with the girls. Between the wild parties, outrageous revelations and yes, a trip to band camp, they discover that times change and people change, but in the end, it's all about sticking together.",
-      "popularity": 6.5905,
-      "poster_path": "/854ZZxXdeabAs90mrV72NqShJqR.jpg",
-      "release_date": "2001-08-10",
+      "id": 1791,
+      "title": "The Piano Teacher",
+      "original_language": "fr",
+      "original_title": "La Pianiste",
+      "overview": "Erika Kohut, a sexually repressed piano teacher living with her domineering mother, meets a young man who starts romantically pursuing her.",
+      "popularity": 7.9753,
+      "poster_path": "/gNHKYQnP1RnqEhkivHJzBPb4MOP.jpg",
+      "release_date": "2001-09-05",
       "softcore": false,
       "video": false,
-      "vote_average": 6.253,
-      "vote_count": 5298
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/bL41GVWvp4YJDJ50PDcxaN4cds9.jpg",
-      "genre_ids": [
-        12,
-        28,
-        14
-      ],
-      "id": 1995,
-      "title": "Lara Croft: Tomb Raider",
-      "original_language": "en",
-      "original_title": "Lara Croft: Tomb Raider",
-      "overview": "Orphaned heiress, English aristocrat and intrepid archaeologist, Lara Croft, embarks on a dangerous quest to retrieve the two halves of an ancient artifact which controls time before it falls into the wrong hands. As an extremely rare planetary alignment is about to occur for the first time in 5,000 years, the fearless tomb raider will have to team up with rival adventurers and sworn enemies to collect the pieces, while time is running out. But, in the end, who can harness the archaic talisman's unlimited power?",
-      "popularity": 6.5218,
-      "poster_path": "/ye5h6fhfz8TkKV4QeuTucvFzxB9.jpg",
-      "release_date": "2001-06-15",
-      "softcore": false,
-      "video": false,
-      "vote_average": 5.911,
-      "vote_count": 6504
+      "vote_average": 7.257,
+      "vote_count": 1273
     },
     {
       "adult": false,
@@ -222,13 +142,33 @@
       "original_language": "en",
       "original_title": "A.I. Artificial Intelligence",
       "overview": "David, a robotic boy\u2014the first of his kind programmed to love\u2014is adopted as a test case by a Cybertronics employee and his wife. Though he gradually becomes their child, a series of unexpected circumstances make this life impossible for David.",
-      "popularity": 6.3514,
+      "popularity": 7.4748,
       "poster_path": "/8MZSGX5JORoO72EfuAEcejH5yHn.jpg",
       "release_date": "2001-06-29",
       "softcore": false,
       "video": false,
-      "vote_average": 7.054,
-      "vote_count": 6646
+      "vote_average": 7.055,
+      "vote_count": 6652
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/7aW9IZjpsoTXYEARlnOvTtl6EBr.jpg",
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "id": 1391,
+      "title": "Y Tu Mam\u00e1 Tambi\u00e9n",
+      "original_language": "es",
+      "original_title": "Y tu mam\u00e1 tambi\u00e9n",
+      "overview": "In Mexico, two teenage boys and an attractive older woman embark on a road trip and learn a thing or two about life, friendship, sex, and each other.",
+      "popularity": 6.9016,
+      "poster_path": "/aj3rqjab8jfc2fWmcS3H3c5qbur.jpg",
+      "release_date": "2001-06-08",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.4,
+      "vote_count": 1747
     },
     {
       "adult": false,
@@ -244,33 +184,72 @@
       "original_language": "en",
       "original_title": "A Knight's Tale",
       "overview": "William Thatcher, a knight's peasant apprentice, gets a chance at glory when the knight dies suddenly mid-tournament. Posing as a knight himself, William won't stop until he's crowned tournament champion\u2014assuming matters of the heart don't get in the way.",
-      "popularity": 6.273,
+      "popularity": 6.5718,
       "poster_path": "/srb1XnrlDZHcdpjBKqUu4qAzxKU.jpg",
       "release_date": "2001-05-11",
       "softcore": false,
       "video": false,
-      "vote_average": 6.872,
-      "vote_count": 3375
+      "vote_average": 6.873,
+      "vote_count": 3378
     },
     {
       "adult": false,
-      "backdrop_path": "/7aW9IZjpsoTXYEARlnOvTtl6EBr.jpg",
+      "backdrop_path": "/sgU7YubDFMosoJQLtcrBCcEG1sq.jpg",
       "genre_ids": [
-        18,
+        35,
         10749
       ],
-      "id": 1391,
-      "title": "Y Tu Mam\u00e1 Tambi\u00e9n",
-      "original_language": "es",
-      "original_title": "Y tu mam\u00e1 tambi\u00e9n",
-      "overview": "In Mexico, two teenage boys and an attractive older woman embark on a road trip and learn a thing or two about life, friendship, sex, and each other.",
-      "popularity": 6.2326,
-      "poster_path": "/aj3rqjab8jfc2fWmcS3H3c5qbur.jpg",
-      "release_date": "2001-06-08",
+      "id": 2770,
+      "title": "American Pie 2",
+      "original_language": "en",
+      "original_title": "American Pie 2",
+      "overview": "After a year apart - attending different schools, meeting different people - the guys rent a beach house and vow to make this the best summer ever. As it turns out, whether that will happen or not has a lot to do with the girls. Between the wild parties, outrageous revelations and yes, a trip to band camp, they discover that times change and people change, but in the end, it's all about sticking together.",
+      "popularity": 7.0351,
+      "poster_path": "/854ZZxXdeabAs90mrV72NqShJqR.jpg",
+      "release_date": "2001-08-10",
       "softcore": false,
       "video": false,
-      "vote_average": 7.42,
-      "vote_count": 1746
+      "vote_average": 6.253,
+      "vote_count": 5300
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/sBecqcXgrLRiwufYr6apGnYA70k.jpg",
+      "genre_ids": [
+        35,
+        10749
+      ],
+      "id": 9778,
+      "title": "Serendipity",
+      "original_language": "en",
+      "original_title": "Serendipity",
+      "overview": "Although strangers Sara and Jonathan are both already in relationships, they realize they have genuine chemistry after a chance encounter \u2013 but part company soon after. Years later, they each yearn to reunite, despite being destined for the altar. But to give true love a chance, they have to find one another again.",
+      "popularity": 5.9525,
+      "poster_path": "/4jS66Qmq2Ru5S2YzHVknGd4xJyT.jpg",
+      "release_date": "2001-10-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.0,
+      "vote_count": 2146
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/m0yTFeh8vrsMP0fQDdYGSh4xthX.jpg",
+      "genre_ids": [
+        27
+      ],
+      "id": 8922,
+      "title": "Jeepers Creepers",
+      "original_language": "en",
+      "original_title": "Jeepers Creepers",
+      "overview": "On a desolate country highway, two homeward-bound teens are nearly run off the road by a maniac in a beat-up truck, and later spot him shoving what appears to be a body down a sewer pipe.",
+      "popularity": 7.1895,
+      "poster_path": "/g410Y1U1ELbmJG14Zru3UAimm1G.jpg",
+      "release_date": "2001-07-01",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.478,
+      "vote_count": 3279
     },
     {
       "adult": false,
@@ -286,13 +265,74 @@
       "original_language": "en",
       "original_title": "Planet of the Apes",
       "overview": "After a spectacular crash-landing on an uncharted planet, brash astronaut Leo Davidson finds himself trapped in a savage world where talking apes dominate the human race. Desperate to find a way home, Leo must evade the invincible gorilla army led by Ruthless General Thade.",
-      "popularity": 6.1523,
+      "popularity": 6.092,
       "poster_path": "/3ZWsuP5rExMSji7erxnb1P5SK6F.jpg",
       "release_date": "2001-07-26",
       "softcore": false,
       "video": false,
-      "vote_average": 5.77,
+      "vote_average": 5.8,
       "vote_count": 4405
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/bL41GVWvp4YJDJ50PDcxaN4cds9.jpg",
+      "genre_ids": [
+        12,
+        28,
+        14
+      ],
+      "id": 1995,
+      "title": "Lara Croft: Tomb Raider",
+      "original_language": "en",
+      "original_title": "Lara Croft: Tomb Raider",
+      "overview": "Orphaned heiress, English aristocrat and intrepid archaeologist, Lara Croft, embarks on a dangerous quest to retrieve the two halves of an ancient artifact which controls time before it falls into the wrong hands. As an extremely rare planetary alignment is about to occur for the first time in 5,000 years, the fearless tomb raider will have to team up with rival adventurers and sworn enemies to collect the pieces, while time is running out. But, in the end, who can harness the archaic talisman's unlimited power?",
+      "popularity": 6.9599,
+      "poster_path": "/ye5h6fhfz8TkKV4QeuTucvFzxB9.jpg",
+      "release_date": "2001-06-15",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.911,
+      "vote_count": 6507
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/lyf1jjoMD1Pe7KD6KKEqL4Owgeb.jpg",
+      "genre_ids": [
+        35
+      ],
+      "id": 11397,
+      "title": "Not Another Teen Movie",
+      "original_language": "en",
+      "original_title": "Not Another Teen Movie",
+      "overview": "On a bet, a gridiron hero at John Hughes High School sets out to turn a bespectacled plain Jane into a beautiful and popular prom queen in this outrageous send-up of the teen movies of the 1980s and '90s.",
+      "popularity": 6.3093,
+      "poster_path": "/9ZaGxvj1mqdKVLpSloq4mzS7SK6.jpg",
+      "release_date": "2001-12-07",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.816,
+      "vote_count": 2289
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/yZzPTih3HQZUBghrWirt0Rk17uE.jpg",
+      "genre_ids": [
+        28,
+        878,
+        53
+      ],
+      "id": 10796,
+      "title": "The One",
+      "original_language": "en",
+      "original_title": "The One",
+      "overview": "A sheriff's deputy fights an alternate universe version of himself who grows stronger with each alternate self he kills.",
+      "popularity": 6.2139,
+      "poster_path": "/gcr3t71KmeXINemMrhaGBGVJPwW.jpg",
+      "release_date": "2001-11-02",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.136,
+      "vote_count": 1731
     },
     {
       "adult": false,
@@ -307,33 +347,33 @@
       "original_language": "en",
       "original_title": "Vanilla Sky",
       "overview": "David Aames has it all: wealth, good looks and gorgeous women on his arm. But just as he begins falling for the warmhearted Sofia, his face is horribly disfigured in a car accident. That's just the beginning of his troubles as the lines between illusion and reality, between life and death, are blurred.",
-      "popularity": 6.072,
+      "popularity": 5.7494,
       "poster_path": "/cAh2pCiNPftsY3aSqJuIOde7uWr.jpg",
       "release_date": "2001-12-14",
       "softcore": false,
       "video": false,
-      "vote_average": 6.82,
-      "vote_count": 4642
+      "vote_average": 6.818,
+      "vote_count": 4645
     },
     {
       "adult": false,
-      "backdrop_path": "/sBecqcXgrLRiwufYr6apGnYA70k.jpg",
+      "backdrop_path": "/x30bpi16AFWrfGVhYMqujbcCAWS.jpg",
       "genre_ids": [
-        35,
-        10749
+        27,
+        53
       ],
-      "id": 9778,
-      "title": "Serendipity",
+      "id": 9378,
+      "title": "Thir13en Ghosts",
       "original_language": "en",
-      "original_title": "Serendipity",
-      "overview": "Although strangers Sara and Jonathan are both already in relationships, they realize they have genuine chemistry after a chance encounter \u2013 but part company soon after. Years later, they each yearn to reunite, despite being destined for the altar. But to give true love a chance, they have to find one another again.",
-      "popularity": 6.0041,
-      "poster_path": "/4jS66Qmq2Ru5S2YzHVknGd4xJyT.jpg",
-      "release_date": "2001-10-05",
+      "original_title": "Thir13en Ghosts",
+      "overview": "Arthur and his two children inherit his uncle's estate: a glass house that serves as a prison to twelve ghosts. When the family, accompanied by a nanny and an attorney, enter the house they find themselves trapped inside an evil machine 'designed by the Devil and powered by the dead' to open the Eye of Hell. Aided by a ghost hunter and his rival, a ghost rights activist out to set the ghosts free, the group must do what they can to get out of the house alive.",
+      "popularity": 6.1265,
+      "poster_path": "/6yrrddjIjx0ElCRZp5pTZeqrj3k.jpg",
+      "release_date": "2001-10-25",
       "softcore": false,
       "video": false,
-      "vote_average": 6.964,
-      "vote_count": 2145
+      "vote_average": 6.29,
+      "vote_count": 2356
     },
     {
       "adult": false,
@@ -351,13 +391,13 @@
       "original_language": "ja",
       "original_title": "\u5438\u8840\u9b3c\u30cf\u30f3\u30bf\u30fcD \u30d6\u30e9\u30c3\u30c9\u30e9\u30b9\u30c8",
       "overview": "D, a legendary dhampir competes with a motley family of bounty hunters to track down Charlotte Elbourne, a young woman who has seemingly been abducted by vampire nobleman Meier Link.",
-      "popularity": 5.8834,
+      "popularity": 5.3078,
       "poster_path": "/9ipbQRgOq6Ilxpwagfa98ikgR9v.jpg",
       "release_date": "2001-04-21",
       "softcore": false,
       "video": false,
-      "vote_average": 7.677,
-      "vote_count": 791
+      "vote_average": 7.683,
+      "vote_count": 794
     },
     {
       "adult": false,
@@ -371,56 +411,13 @@
       "original_language": "es",
       "original_title": "Luc\u00eda y el sexo",
       "overview": "Various lives converge on an isolated island, all connected by an author whose novel has become inextricably entwined with his own life.",
-      "popularity": 5.4443,
+      "popularity": 6.277,
       "poster_path": "/gvErAg9bv7xOO3B40gottv6Bqip.jpg",
       "release_date": "2001-08-24",
       "softcore": false,
       "video": false,
       "vote_average": 6.7,
       "vote_count": 623
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/wfStsmeSW7MtvYhD9Ac6ETXdbmx.jpg",
-      "genre_ids": [
-        10751,
-        28,
-        35,
-        12,
-        878
-      ],
-      "id": 10054,
-      "title": "Spy Kids",
-      "original_language": "en",
-      "original_title": "Spy Kids",
-      "overview": "Carmen and Juni think their parents are boring. Little do they know that in their day, Gregorio and Ingrid Cortez were the top secret agents from their respective countries. They gave up that life to raise their children. Now, the disappearances of several of their old colleagues forces the Cortez' return from retirement. What they didn't count on was Carmen and Juni joining the \"family business.\"",
-      "popularity": 5.4296,
-      "poster_path": "/j3rUkHIAAoKr6jU30q3Db4fcIF9.jpg",
-      "release_date": "2001-03-18",
-      "softcore": false,
-      "video": false,
-      "vote_average": 5.817,
-      "vote_count": 3701
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/x30bpi16AFWrfGVhYMqujbcCAWS.jpg",
-      "genre_ids": [
-        27,
-        53
-      ],
-      "id": 9378,
-      "title": "Thir13en Ghosts",
-      "original_language": "en",
-      "original_title": "Thir13en Ghosts",
-      "overview": "Arthur and his two children inherit his uncle's estate: a glass house that serves as a prison to twelve ghosts. When the family, accompanied by a nanny and an attorney, enter the house they find themselves trapped inside an evil machine 'designed by the Devil and powered by the dead' to open the Eye of Hell. Aided by a ghost hunter and his rival, a ghost rights activist out to set the ghosts free, the group must do what they can to get out of the house alive.",
-      "popularity": 5.4154,
-      "poster_path": "/6yrrddjIjx0ElCRZp5pTZeqrj3k.jpg",
-      "release_date": "2001-10-25",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.29,
-      "vote_count": 2352
     }
   ],
   "total_pages": 8,

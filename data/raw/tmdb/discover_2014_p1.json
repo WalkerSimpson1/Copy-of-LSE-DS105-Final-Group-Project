@@ -19,8 +19,8 @@
       "release_date": "2014-11-05",
       "softcore": false,
       "video": false,
-      "vote_average": 8.474,
-      "vote_count": 39797
+      "vote_average": 8.475,
+      "vote_count": 39803
     },
     {
       "adult": false,
@@ -43,7 +43,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.724,
-      "vote_count": 16563
+      "vote_count": 16567
     },
     {
       "adult": false,
@@ -65,7 +65,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.189,
-      "vote_count": 18080
+      "vote_count": 18082
     },
     {
       "adult": false,
@@ -85,8 +85,8 @@
       "release_date": "2014-10-01",
       "softcore": false,
       "video": false,
-      "vote_average": 7.89,
-      "vote_count": 19933
+      "vote_average": 7.9,
+      "vote_count": 19936
     },
     {
       "adult": false,
@@ -106,8 +106,8 @@
       "release_date": "2014-10-10",
       "softcore": false,
       "video": false,
-      "vote_average": 8.4,
-      "vote_count": 16607
+      "vote_average": 8.375,
+      "vote_count": 16608
     },
     {
       "adult": false,
@@ -128,7 +128,28 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.334,
-      "vote_count": 15336
+      "vote_count": 15338
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/wNAfVj1ObGNye5fQM4tJXJGtU0.jpg",
+      "genre_ids": [
+        53,
+        28,
+        80
+      ],
+      "id": 156022,
+      "title": "The Equalizer",
+      "original_language": "en",
+      "original_title": "The Equalizer",
+      "overview": "McCall believes he has put his mysterious past behind him and dedicated himself to beginning a new, quiet life. But when he meets Teri, a young girl under the control of ultra-violent Russian gangsters, he can\u2019t stand idly by \u2013 he has to help her. Armed with hidden skills that allow him to serve vengeance against anyone who would brutalize the helpless, McCall comes out of his self-imposed retirement and finds his desire for justice reawakened. If someone has a problem, if the odds are stacked against them, if they have nowhere else to turn, McCall will help. He is The Equalizer.",
+      "popularity": 20.2427,
+      "poster_path": "/9u4yW7yPA0BQ2pv9XwiNzItwvp8.jpg",
+      "release_date": "2014-09-24",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.285,
+      "vote_count": 9932
     },
     {
       "adult": false,
@@ -149,28 +170,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.544,
-      "vote_count": 12908
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/wNAfVj1ObGNye5fQM4tJXJGtU0.jpg",
-      "genre_ids": [
-        53,
-        28,
-        80
-      ],
-      "id": 156022,
-      "title": "The Equalizer",
-      "original_language": "en",
-      "original_title": "The Equalizer",
-      "overview": "McCall believes he has put his mysterious past behind him and dedicated himself to beginning a new, quiet life. But when he meets Teri, a young girl under the control of ultra-violent Russian gangsters, he can\u2019t stand idly by \u2013 he has to help her. Armed with hidden skills that allow him to serve vengeance against anyone who would brutalize the helpless, McCall comes out of his self-imposed retirement and finds his desire for justice reawakened. If someone has a problem, if the odds are stacked against them, if they have nowhere else to turn, McCall will help. He is The Equalizer.",
-      "popularity": 20.2427,
-      "poster_path": "/9u4yW7yPA0BQ2pv9XwiNzItwvp8.jpg",
-      "release_date": "2014-09-24",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.286,
-      "vote_count": 9931
+      "vote_count": 12909
     },
     {
       "adult": false,
@@ -191,27 +191,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 6.538,
-      "vote_count": 14214
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/g5haoqEqt5VwVwQKEkoXY9zqSxb.jpg",
-      "genre_ids": [
-        35,
-        10749
-      ],
-      "id": 232672,
-      "title": "Blended",
-      "original_language": "en",
-      "original_title": "Blended",
-      "overview": "Recently divorced mom Lauren and widowed dad Jim let their friends push them into a blind date, which goes disastrously wrong. Unsurprisingly, neither wants to see the other ever again. However, fate intervenes when both Jim and Lauren, unbeknownst to each other, purchase one-half of the same vacation package at a South African resort for families, during spring break. They and their children are forced to share the same romantic suite and participate in a slew of family activities together.",
-      "popularity": 15.9289,
-      "poster_path": "/o2YrH9jS7CAfWjETHFeL0tth79E.jpg",
-      "release_date": "2014-05-21",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.896,
-      "vote_count": 3799
+      "vote_count": 14215
     },
     {
       "adult": false,
@@ -235,47 +215,23 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/2QMgoiDlTmrO9FngZft8GgZ2SbX.jpg",
+      "backdrop_path": "/g5haoqEqt5VwVwQKEkoXY9zqSxb.jpg",
       "genre_ids": [
-        10751,
-        16,
-        12,
-        35
+        35,
+        10749
       ],
-      "id": 270946,
-      "title": "Penguins of Madagascar",
+      "id": 232672,
+      "title": "Blended",
       "original_language": "en",
-      "original_title": "Penguins of Madagascar",
-      "overview": "Skipper, Kowalski, Rico and Private join forces with undercover organization The North Wind to stop the villainous Dr. Octavius Brine from destroying the world as we know it.",
-      "popularity": 13.8768,
-      "poster_path": "/dXbpNrPDZDMEbujFoOxmMNQVMHa.jpg",
-      "release_date": "2014-11-22",
+      "original_title": "Blended",
+      "overview": "Recently divorced mom Lauren and widowed dad Jim let their friends push them into a blind date, which goes disastrously wrong. Unsurprisingly, neither wants to see the other ever again. However, fate intervenes when both Jim and Lauren, unbeknownst to each other, purchase one-half of the same vacation package at a South African resort for families, during spring break. They and their children are forced to share the same romantic suite and participate in a slew of family activities together.",
+      "popularity": 15.9289,
+      "poster_path": "/o2YrH9jS7CAfWjETHFeL0tth79E.jpg",
+      "release_date": "2014-05-21",
       "softcore": false,
       "video": false,
-      "vote_average": 6.532,
-      "vote_count": 4467
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/4vf5Fv6OVXXrNqEXqiJnWxnNSyV.jpg",
-      "genre_ids": [
-        36,
-        18,
-        53,
-        10752
-      ],
-      "id": 205596,
-      "title": "The Imitation Game",
-      "original_language": "en",
-      "original_title": "The Imitation Game",
-      "overview": "Based on the real life story of legendary cryptanalyst Alan Turing, the film portrays the nail-biting race against time by Turing and his brilliant team of code-breakers at Britain's top-secret Government Code and Cypher School at Bletchley Park, during the darkest days of World War II.",
-      "popularity": 13.5001,
-      "poster_path": "/zSqJ1qFq8NXFfi7JeIYMlzyR0dx.jpg",
-      "release_date": "2014-11-14",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.984,
-      "vote_count": 18065
+      "vote_average": 6.896,
+      "vote_count": 3799
     },
     {
       "adult": false,
@@ -300,6 +256,28 @@
     },
     {
       "adult": false,
+      "backdrop_path": "/2QMgoiDlTmrO9FngZft8GgZ2SbX.jpg",
+      "genre_ids": [
+        10751,
+        16,
+        12,
+        35
+      ],
+      "id": 270946,
+      "title": "Penguins of Madagascar",
+      "original_language": "en",
+      "original_title": "Penguins of Madagascar",
+      "overview": "Skipper, Kowalski, Rico and Private join forces with undercover organization The North Wind to stop the villainous Dr. Octavius Brine from destroying the world as we know it.",
+      "popularity": 13.8768,
+      "poster_path": "/dXbpNrPDZDMEbujFoOxmMNQVMHa.jpg",
+      "release_date": "2014-11-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.532,
+      "vote_count": 4468
+    },
+    {
+      "adult": false,
       "backdrop_path": "/bdI6U1mT0kCdTJ6TWtiFxQ42GSn.jpg",
       "genre_ids": [
         80,
@@ -317,7 +295,52 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.709,
-      "vote_count": 11707
+      "vote_count": 11709
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/4vf5Fv6OVXXrNqEXqiJnWxnNSyV.jpg",
+      "genre_ids": [
+        36,
+        18,
+        53,
+        10752
+      ],
+      "id": 205596,
+      "title": "The Imitation Game",
+      "original_language": "en",
+      "original_title": "The Imitation Game",
+      "overview": "Based on the real life story of legendary cryptanalyst Alan Turing, the film portrays the nail-biting race against time by Turing and his brilliant team of code-breakers at Britain's top-secret Government Code and Cypher School at Bletchley Park, during the darkest days of World War II.",
+      "popularity": 13.5001,
+      "poster_path": "/zSqJ1qFq8NXFfi7JeIYMlzyR0dx.jpg",
+      "release_date": "2014-11-14",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.984,
+      "vote_count": 18066
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/8AAuJtCzaibYkbE0QVHc8EBsELB.jpg",
+      "genre_ids": [
+        14,
+        28,
+        12,
+        16,
+        10751
+      ],
+      "id": 82702,
+      "title": "How to Train Your Dragon 2",
+      "original_language": "en",
+      "original_title": "How to Train Your Dragon 2",
+      "overview": "Five years after uniting the dragons and Vikings of Berk, Hiccup and Toothless soar beyond their homeland, charting the vast unknown. During one of their adventures, the pair discover a secret cave that houses hundreds of wild dragons -- and a mysterious dragon rider with a startling connection to Hiccup. And as the ruthless dragon conqueror Drago Bludvist rises to seize control of both dragons and people alike, Hiccup must step into his role as a true leader and, alongside his friends and Toothless, protect Berk from a devastating war.",
+      "popularity": 12.8185,
+      "poster_path": "/d13Uj86LdbDLrfDoHR5aDOFYyJC.jpg",
+      "release_date": "2014-06-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.7,
+      "vote_count": 10427
     },
     {
       "adult": false,
@@ -344,51 +367,6 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/8AAuJtCzaibYkbE0QVHc8EBsELB.jpg",
-      "genre_ids": [
-        14,
-        28,
-        12,
-        16,
-        10751
-      ],
-      "id": 82702,
-      "title": "How to Train Your Dragon 2",
-      "original_language": "en",
-      "original_title": "How to Train Your Dragon 2",
-      "overview": "Five years after uniting the dragons and Vikings of Berk, Hiccup and Toothless soar beyond their homeland, charting the vast unknown. During one of their adventures, the pair discover a secret cave that houses hundreds of wild dragons -- and a mysterious dragon rider with a startling connection to Hiccup. And as the ruthless dragon conqueror Drago Bludvist rises to seize control of both dragons and people alike, Hiccup must step into his role as a true leader and, alongside his friends and Toothless, protect Berk from a devastating war.",
-      "popularity": 12.8185,
-      "poster_path": "/d13Uj86LdbDLrfDoHR5aDOFYyJC.jpg",
-      "release_date": "2014-06-05",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.681,
-      "vote_count": 10427
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/3SozaNPOYUadcmTPgndDibMyDNC.jpg",
-      "genre_ids": [
-        878,
-        28,
-        18,
-        53
-      ],
-      "id": 119450,
-      "title": "Dawn of the Planet of the Apes",
-      "original_language": "en",
-      "original_title": "Dawn of the Planet of the Apes",
-      "overview": "A group of scientists in San Francisco struggle to stay alive in the aftermath of a plague that is wiping out humanity, while Caesar tries to maintain dominance over his community of intelligent apes.",
-      "popularity": 10.3928,
-      "poster_path": "/mSmAc9G25fhOHH45SLEeagR0qi7.jpg",
-      "release_date": "2014-07-08",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.338,
-      "vote_count": 12206
-    },
-    {
-      "adult": false,
       "backdrop_path": "/4V1yIoAKPMRQwGBaSses8Bp2nsi.jpg",
       "genre_ids": [
         28,
@@ -404,8 +382,28 @@
       "release_date": "2014-05-27",
       "softcore": false,
       "video": false,
-      "vote_average": 7.6,
-      "vote_count": 15040
+      "vote_average": 7.638,
+      "vote_count": 15043
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/9udCLTxTFl28RxnK8Q05E154ZGa.jpg",
+      "genre_ids": [
+        35,
+        18
+      ],
+      "id": 120467,
+      "title": "The Grand Budapest Hotel",
+      "original_language": "en",
+      "original_title": "The Grand Budapest Hotel",
+      "overview": "The Grand Budapest Hotel tells of a legendary concierge at a famous European hotel between the wars and his friendship with a young employee who becomes his trusted prot\u00e9g\u00e9. The story involves the theft and recovery of a priceless Renaissance painting, the battle for an enormous family fortune and the slow and then sudden upheavals that transformed Europe during the first half of the 20th century.",
+      "popularity": 12.1134,
+      "poster_path": "/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+      "release_date": "2014-02-26",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.028,
+      "vote_count": 16076
     },
     {
       "adult": false,
@@ -426,7 +424,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.53,
-      "vote_count": 16237
+      "vote_count": 16238
     }
   ],
   "total_pages": 16,

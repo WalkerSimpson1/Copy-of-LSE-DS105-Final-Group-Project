@@ -3,24 +3,48 @@
   "results": [
     {
       "adult": false,
-      "backdrop_path": "/9fbAlFZjGz8Xkfs93EefMwZiDQM.jpg",
+      "backdrop_path": "/4EqTcyWfO807ihMzGHequR7x1Co.jpg",
+      "genre_ids": [
+        35,
+        10749,
+        14,
+        18
+      ],
+      "id": 103332,
+      "title": "Ruby Sparks",
+      "original_language": "en",
+      "original_title": "Ruby Sparks",
+      "overview": "Calvin is a young novelist who achieved phenomenal success early in his career but is now struggling with his writing \u2013 as well as his romantic life. Finally, he makes a breakthrough and creates a character named Ruby who inspires him. When Calvin finds Ruby, in the flesh, sitting on his couch about a week later, he is completely flabbergasted that his words have turned into a living, breathing person.",
+      "popularity": 8.9493,
+      "poster_path": "/zELurt0GVRkR5X5ymuk7KXUxhC8.jpg",
+      "release_date": "2012-07-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.123,
+      "vote_count": 1768
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/sDPk862OKB0Ckkvebo4M2k5AKly.jpg",
       "genre_ids": [
         28,
         12,
-        878
+        16,
+        10751,
+        14
       ],
-      "id": 49529,
-      "title": "John Carter",
+      "id": 81188,
+      "title": "Rise of the Guardians",
       "original_language": "en",
-      "original_title": "John Carter",
-      "overview": "John Carter is a war-weary, former military captain who's inexplicably transported to the mysterious and exotic planet of Barsoom (Mars) and reluctantly becomes embroiled in an epic conflict. It's a world on the brink of collapse, and Carter rediscovers his humanity when he realizes the survival of Barsoom and its people rests in his hands.",
-      "popularity": 8.0309,
-      "poster_path": "/lCxz1Yus07QCQQCb6I0Dr3Lmqpx.jpg",
-      "release_date": "2012-03-07",
+      "original_title": "Rise of the Guardians",
+      "overview": "When an evil spirit known as Pitch lays down the gauntlet to take over the world, the immortal Guardians must join forces for the first time to protect the hopes, beliefs and imagination of children all over the world.",
+      "popularity": 8.7223,
+      "poster_path": "/yfzmfWGjcmyugH6FZ13WcsUGiNj.jpg",
+      "release_date": "2012-11-21",
       "softcore": false,
       "video": false,
-      "vote_average": 6.366,
-      "vote_count": 6096
+      "vote_average": 7.374,
+      "vote_count": 7141
     },
     {
       "adult": false,
@@ -39,47 +63,48 @@
       "release_date": "2012-11-20",
       "softcore": false,
       "video": false,
-      "vote_average": 7.409,
+      "vote_average": 7.4,
       "vote_count": 13760
     },
     {
       "adult": false,
-      "backdrop_path": "/e74H6yfw9qh8uEJP3yVUfWlMvxe.jpg",
+      "backdrop_path": "/ihKsZZYMbyHXC1L7s90WDLITdC5.jpg",
       "genre_ids": [
-        18,
-        10749
+        28,
+        12,
+        53
       ],
-      "id": 109689,
-      "title": "I Want You",
-      "original_language": "es",
-      "original_title": "Tengo ganas de ti",
-      "overview": "After two years away, Hache returns to Barcelona seeking a fresh start. Falling for Gin while facing unresolved feelings for Babi, he must confront love, loss, and who he's becoming.",
-      "popularity": 8.9683,
-      "poster_path": "/m7JUNQu5zRsmFeUWZrGoV0fTp0B.jpg",
-      "release_date": "2012-06-22",
+      "id": 76163,
+      "title": "The Expendables 2",
+      "original_language": "en",
+      "original_title": "The Expendables 2",
+      "overview": "Mr. Church reunites the Expendables for what should be an easy paycheck, but when one of their men is murdered on the job, their quest for revenge puts them deep in enemy territory and up against an unexpected threat.",
+      "popularity": 8.2747,
+      "poster_path": "/74rTIGyGoIu5KSxDVMdr8H3MtMo.jpg",
+      "release_date": "2012-08-08",
       "softcore": false,
       "video": false,
-      "vote_average": 7.45,
-      "vote_count": 1964
+      "vote_average": 6.4,
+      "vote_count": 7168
     },
     {
       "adult": false,
-      "backdrop_path": "/pm6RRZOnkZW8MYIZPDnETD4FD40.jpg",
+      "backdrop_path": "/aM6E4DBP6588q3tEr9hz41ls80q.jpg",
       "genre_ids": [
-        35
+        18
       ],
-      "id": 87428,
-      "title": "That's My Boy",
+      "id": 84892,
+      "title": "The Perks of Being a Wallflower",
       "original_language": "en",
-      "original_title": "That's My Boy",
-      "overview": "While in his teens, Donny fathered a son, Todd, and raised him as a single parent up until Todd's 18th birthday. Now, after not seeing each other for years, Todd's world comes crashing down when Donny resurfaces just before Todd's wedding.",
-      "popularity": 6.6623,
-      "poster_path": "/oaLhdRsZ5Mq8VfZtA4Wlvjzzn0X.jpg",
-      "release_date": "2012-06-14",
+      "original_title": "The Perks of Being a Wallflower",
+      "overview": "Pittsburgh, Pennsylvania, 1991. High school freshman Charlie is a wallflower, always watching life from the sidelines, until two senior students, Sam and her stepbrother Patrick, become his mentors, helping him discover the joys of friendship, music and love.",
+      "popularity": 8.2201,
+      "poster_path": "/aKCvdFFF5n80P2VdS7d8YBwbCjh.jpg",
+      "release_date": "2012-09-20",
       "softcore": false,
       "video": false,
-      "vote_average": 5.802,
-      "vote_count": 2147
+      "vote_average": 7.8,
+      "vote_count": 11191
     },
     {
       "adult": false,
@@ -104,6 +129,48 @@
     },
     {
       "adult": false,
+      "backdrop_path": "/9fbAlFZjGz8Xkfs93EefMwZiDQM.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "id": 49529,
+      "title": "John Carter",
+      "original_language": "en",
+      "original_title": "John Carter",
+      "overview": "John Carter is a war-weary, former military captain who's inexplicably transported to the mysterious and exotic planet of Barsoom (Mars) and reluctantly becomes embroiled in an epic conflict. It's a world on the brink of collapse, and Carter rediscovers his humanity when he realizes the survival of Barsoom and its people rests in his hands.",
+      "popularity": 8.0309,
+      "poster_path": "/lCxz1Yus07QCQQCb6I0Dr3Lmqpx.jpg",
+      "release_date": "2012-03-07",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.366,
+      "vote_count": 6096
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/5M92Rtz6r01HLrN0TMrU8jCbyVm.jpg",
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "id": 82675,
+      "title": "Taken 2",
+      "original_language": "en",
+      "original_title": "Taken 2",
+      "overview": "In Istanbul, retired CIA operative Bryan Mills and his wife are taken hostage by the father of a kidnapper Mills killed while rescuing his daughter.",
+      "popularity": 7.5896,
+      "poster_path": "/yzAlcuJhpnxRPjaj7AHBRbNPQCJ.jpg",
+      "release_date": "2012-09-27",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.365,
+      "vote_count": 7098
+    },
+    {
+      "adult": false,
       "backdrop_path": "/fZvAroq9Vb5hhyKT6TxsjxJW7nm.jpg",
       "genre_ids": [
         12,
@@ -125,45 +192,24 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/5AhpUb8CAP0jZ4Wrn7AsRUYjZxB.jpg",
+      "backdrop_path": "/KBe9fHU5rVg4daoKnFwl1Cbc28.jpg",
       "genre_ids": [
-        28,
-        35,
-        878
+        12,
+        14,
+        18
       ],
-      "id": 41154,
-      "title": "Men in Black 3",
+      "id": 58595,
+      "title": "Snow White and the Huntsman",
       "original_language": "en",
-      "original_title": "Men in Black 3",
-      "overview": "Agents J and K are back...in time. J has seen some inexplicable things in his 15 years with the Men in Black, but nothing, not even aliens, perplexes him as much as his wry, reticent partner. But when K's life and the fate of the planet are put at stake, Agent J will have to travel back in time to put things right. J discovers that there are secrets to the universe that K never told him - secrets that will reveal themselves as he teams up with the young Agent K to save his partner, the agency, and the future of humankind.",
-      "popularity": 7.3096,
-      "poster_path": "/90DdoEStzeObs96fsYf4GG544iN.jpg",
-      "release_date": "2012-05-23",
+      "original_title": "Snow White and the Huntsman",
+      "overview": "After the Evil Queen marries the King, she performs a violent coup in which the King is murdered and his daughter, Snow White, is taken captive. Almost a decade later, a grown Snow White is still in the clutches of the Queen. In order to obtain immortality, The Evil Queen needs the heart of Snow White. After Snow escapes the castle, the Queen sends the Huntsman to find her in the Dark Forest.",
+      "popularity": 7.3877,
+      "poster_path": "/8HUa5kRubYbnAD5UVpnhTGGgMTW.jpg",
+      "release_date": "2012-05-30",
       "softcore": false,
       "video": false,
-      "vote_average": 6.542,
-      "vote_count": 10970
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/rgNzvSagnlc32TuMEBa529QFIig.jpg",
-      "genre_ids": [
-        878,
-        18,
-        53
-      ],
-      "id": 76726,
-      "title": "Chronicle",
-      "original_language": "en",
-      "original_title": "Chronicle",
-      "overview": "Three high school students make an incredible discovery, leading to their developing uncanny powers beyond their understanding. As they learn to control their abilities and use them to their advantage, their lives start to spin out of control, and their darker sides begin to take over.",
-      "popularity": 6.6863,
-      "poster_path": "/kdyrdFIt29FUmLIKvedAc2j4rpo.jpg",
-      "release_date": "2012-02-01",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.851,
-      "vote_count": 5716
+      "vote_average": 5.987,
+      "vote_count": 8222
     },
     {
       "adult": false,
@@ -185,26 +231,48 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.223,
-      "vote_count": 23277
+      "vote_count": 23279
     },
     {
       "adult": false,
-      "backdrop_path": "/aM6E4DBP6588q3tEr9hz41ls80q.jpg",
+      "backdrop_path": "/iVk4mVKwNE66JbBcoDwcYFvuUXM.jpg",
       "genre_ids": [
-        18
+        18,
+        53
       ],
-      "id": 84892,
-      "title": "The Perks of Being a Wallflower",
+      "id": 68734,
+      "title": "Argo",
       "original_language": "en",
-      "original_title": "The Perks of Being a Wallflower",
-      "overview": "Pittsburgh, Pennsylvania, 1991. High school freshman Charlie is a wallflower, always watching life from the sidelines, until two senior students, Sam and her stepbrother Patrick, become his mentors, helping him discover the joys of friendship, music and love.",
-      "popularity": 8.2201,
-      "poster_path": "/aKCvdFFF5n80P2VdS7d8YBwbCjh.jpg",
-      "release_date": "2012-09-20",
+      "original_title": "Argo",
+      "overview": "As the Iranian revolution reaches a boiling point, a CIA 'exfiltration' specialist concocts a risky plan to free six Americans who have found shelter at the home of the Canadian ambassador.",
+      "popularity": 7.3179,
+      "poster_path": "/m5gPWFZFIp4UJFABgWyLkbXv8GX.jpg",
+      "release_date": "2012-10-11",
       "softcore": false,
       "video": false,
-      "vote_average": 7.8,
-      "vote_count": 11190
+      "vote_average": 7.286,
+      "vote_count": 8947
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/5AhpUb8CAP0jZ4Wrn7AsRUYjZxB.jpg",
+      "genre_ids": [
+        28,
+        35,
+        878
+      ],
+      "id": 41154,
+      "title": "Men in Black 3",
+      "original_language": "en",
+      "original_title": "Men in Black 3",
+      "overview": "Agents J and K are back...in time. J has seen some inexplicable things in his 15 years with the Men in Black, but nothing, not even aliens, perplexes him as much as his wry, reticent partner. But when K's life and the fate of the planet are put at stake, Agent J will have to travel back in time to put things right. J discovers that there are secrets to the universe that K never told him - secrets that will reveal themselves as he teams up with the young Agent K to save his partner, the agency, and the future of humankind.",
+      "popularity": 7.3096,
+      "poster_path": "/90DdoEStzeObs96fsYf4GG544iN.jpg",
+      "release_date": "2012-05-23",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.542,
+      "vote_count": 10972
     },
     {
       "adult": false,
@@ -225,88 +293,6 @@
       "video": false,
       "vote_average": 7.305,
       "vote_count": 5572
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/iVk4mVKwNE66JbBcoDwcYFvuUXM.jpg",
-      "genre_ids": [
-        18,
-        53
-      ],
-      "id": 68734,
-      "title": "Argo",
-      "original_language": "en",
-      "original_title": "Argo",
-      "overview": "As the Iranian revolution reaches a boiling point, a CIA 'exfiltration' specialist concocts a risky plan to free six Americans who have found shelter at the home of the Canadian ambassador.",
-      "popularity": 7.3179,
-      "poster_path": "/m5gPWFZFIp4UJFABgWyLkbXv8GX.jpg",
-      "release_date": "2012-10-11",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.286,
-      "vote_count": 8946
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/3GTGFqZU2pXWg5fZPxDLNDdao28.jpg",
-      "genre_ids": [
-        27,
-        53
-      ],
-      "id": 125509,
-      "title": "Wrong Turn 5: Bloodlines",
-      "original_language": "en",
-      "original_title": "Wrong Turn 5: Bloodlines",
-      "overview": "A small West Virginia town is hosting the legendary Mountain Man Festival on Halloween, where throngs of costumed party goers gather for a wild night of music and mischief. But an inbred family of hillbilly cannibals kill the fun when they trick and treat themselves to a group of visiting college students.",
-      "popularity": 6.9738,
-      "poster_path": "/8fABep8FSRpeo8Ea4j3rfnoVgkg.jpg",
-      "release_date": "2012-10-18",
-      "softcore": false,
-      "video": false,
-      "vote_average": 5.477,
-      "vote_count": 1039
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/d1ACwtoBygLKkGjCq9LUXnmcki.jpg",
-      "genre_ids": [
-        28,
-        35,
-        80
-      ],
-      "id": 64688,
-      "title": "21 Jump Street",
-      "original_language": "en",
-      "original_title": "21 Jump Street",
-      "overview": "When cops Schmidt and Jenko join the secret Jump Street unit, they use their youthful appearances to go undercover as high school students. They trade in their guns and badges for backpacks, and set out to shut down a dangerous drug ring. But, as time goes on, Schmidt and Jenko discover that high school is nothing like it was just a few years earlier -- and, what's more, they must again confront the teenage terror and anxiety they thought they had left behind.",
-      "popularity": 6.9216,
-      "poster_path": "/8v3Sqv9UcIUC4ebmpKWROqPBINZ.jpg",
-      "release_date": "2012-03-14",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.9,
-      "vote_count": 11007
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/3NfM0sRwVLnsQkCd5YBPGvM9a5v.jpg",
-      "genre_ids": [
-        18,
-        53,
-        36
-      ],
-      "id": 80278,
-      "title": "The Impossible",
-      "original_language": "en",
-      "original_title": "The Impossible",
-      "overview": "In December 2004, close-knit family Maria, Henry and their three sons begin their winter vacation in Thailand. But the day after Christmas, the idyllic holiday turns into an incomprehensible nightmare when a terrifying roar rises from the depths of the sea, followed by a wall of black water that devours everything in its path. Though Maria and her family face their darkest hour, unexpected displays of kindness and courage ameliorate their terror.",
-      "popularity": 6.8115,
-      "poster_path": "/k0DLCiDbnYywOHiISALbl2EH2NE.jpg",
-      "release_date": "2012-09-09",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.371,
-      "vote_count": 6666
     },
     {
       "adult": false,
@@ -331,44 +317,23 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/akNBILfG0vh7WhuzjA1bXfrgpYI.jpg",
+      "backdrop_path": "/3GTGFqZU2pXWg5fZPxDLNDdao28.jpg",
       "genre_ids": [
-        28,
+        27,
         53
       ],
-      "id": 49040,
-      "title": "The Bourne Legacy",
+      "id": 125509,
+      "title": "Wrong Turn 5: Bloodlines",
       "original_language": "en",
-      "original_title": "The Bourne Legacy",
-      "overview": "New CIA operative Aaron Cross experiences life-or-death stakes that have been triggered by the previous actions of Jason Bourne.",
-      "popularity": 6.7647,
-      "poster_path": "/1aExL5DTGHj25ZfIC3dDwS84RWi.jpg",
-      "release_date": "2012-08-08",
+      "original_title": "Wrong Turn 5: Bloodlines",
+      "overview": "A small West Virginia town is hosting the legendary Mountain Man Festival on Halloween, where throngs of costumed party goers gather for a wild night of music and mischief. But an inbred family of hillbilly cannibals kill the fun when they trick and treat themselves to a group of visiting college students.",
+      "popularity": 6.9738,
+      "poster_path": "/8fABep8FSRpeo8Ea4j3rfnoVgkg.jpg",
+      "release_date": "2012-10-18",
       "softcore": false,
       "video": false,
-      "vote_average": 6.246,
-      "vote_count": 6118
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/5M92Rtz6r01HLrN0TMrU8jCbyVm.jpg",
-      "genre_ids": [
-        28,
-        80,
-        53
-      ],
-      "id": 82675,
-      "title": "Taken 2",
-      "original_language": "en",
-      "original_title": "Taken 2",
-      "overview": "In Istanbul, retired CIA operative Bryan Mills and his wife are taken hostage by the father of a kidnapper Mills killed while rescuing his daughter.",
-      "popularity": 7.5896,
-      "poster_path": "/yzAlcuJhpnxRPjaj7AHBRbNPQCJ.jpg",
-      "release_date": "2012-09-27",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.365,
-      "vote_count": 7097
+      "vote_average": 5.477,
+      "vote_count": 1039
     },
     {
       "adult": false,
@@ -393,26 +358,63 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/sDPk862OKB0Ckkvebo4M2k5AKly.jpg",
+      "backdrop_path": "/d1ACwtoBygLKkGjCq9LUXnmcki.jpg",
       "genre_ids": [
         28,
-        12,
-        16,
-        10751,
-        14
+        35,
+        80
       ],
-      "id": 81188,
-      "title": "Rise of the Guardians",
+      "id": 64688,
+      "title": "21 Jump Street",
       "original_language": "en",
-      "original_title": "Rise of the Guardians",
-      "overview": "When an evil spirit known as Pitch lays down the gauntlet to take over the world, the immortal Guardians must join forces for the first time to protect the hopes, beliefs and imagination of children all over the world.",
-      "popularity": 8.7223,
-      "poster_path": "/yfzmfWGjcmyugH6FZ13WcsUGiNj.jpg",
-      "release_date": "2012-11-21",
+      "original_title": "21 Jump Street",
+      "overview": "When cops Schmidt and Jenko join the secret Jump Street unit, they use their youthful appearances to go undercover as high school students. They trade in their guns and badges for backpacks, and set out to shut down a dangerous drug ring. But, as time goes on, Schmidt and Jenko discover that high school is nothing like it was just a few years earlier -- and, what's more, they must again confront the teenage terror and anxiety they thought they had left behind.",
+      "popularity": 6.9216,
+      "poster_path": "/8v3Sqv9UcIUC4ebmpKWROqPBINZ.jpg",
+      "release_date": "2012-03-14",
       "softcore": false,
       "video": false,
-      "vote_average": 7.374,
-      "vote_count": 7141
+      "vote_average": 6.9,
+      "vote_count": 11009
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/cJYerfZVf2rNwfGMK3MQ8lTbMnY.jpg",
+      "genre_ids": [
+        35,
+        14
+      ],
+      "id": 62213,
+      "title": "Dark Shadows",
+      "original_language": "en",
+      "original_title": "Dark Shadows",
+      "overview": "Vampire Barnabas Collins is inadvertently freed from his tomb and emerges into the very changed world of 1972. He returns to Collinwood Manor to find that his once-grand estate and family have fallen into ruin.",
+      "popularity": 6.893,
+      "poster_path": "/fd9Ck4cxVlmtXsbeGtQW7WFuUFI.jpg",
+      "release_date": "2012-05-09",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.1,
+      "vote_count": 7604
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/jmVWlCZ8hRtmrQGbKXXFHsrSohp.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 103663,
+      "title": "The Hunt",
+      "original_language": "da",
+      "original_title": "Jagten",
+      "overview": "A teacher lives a lonely life, all the while struggling over his son\u2019s custody. His life slowly gets better as he finds love and receives good news from his son, but his new luck is about to be brutally shattered by an innocent little lie.",
+      "popularity": 6.8763,
+      "poster_path": "/jkixsXzRh28q3PCqFoWcf7unghT.jpg",
+      "release_date": "2012-10-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.094,
+      "vote_count": 4750
     }
   ],
   "total_pages": 12,

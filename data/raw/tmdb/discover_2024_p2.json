@@ -3,24 +3,25 @@
   "results": [
     {
       "adult": false,
-      "backdrop_path": "/fypydCipcWDKDTTCoPucBsdGYXW.jpg",
+      "backdrop_path": "/4XPNNt0zfZKBqxxVWaQALd57UHl.jpg",
       "genre_ids": [
-        878,
         12,
-        28
+        16,
+        10751,
+        14
       ],
-      "id": 653346,
-      "title": "Kingdom of the Planet of the Apes",
-      "original_language": "en",
-      "original_title": "Kingdom of the Planet of the Apes",
-      "overview": "Several generations following Caesar's reign, apes \u2013 now the dominant species \u2013 live harmoniously while humans have been reduced to living in the shadows. As a new tyrannical ape leader builds his empire, one young ape undertakes a harrowing journey that will cause him to question all he's known about the past and to make choices that will define a future for apes and humans alike.",
-      "popularity": 15.8359,
-      "poster_path": "/gKkl37BQuKTanygYQG1pyYgLVgf.jpg",
-      "release_date": "2024-05-08",
+      "id": 823219,
+      "title": "Flow",
+      "original_language": "lv",
+      "original_title": "Straume",
+      "overview": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together.",
+      "popularity": 16.8388,
+      "poster_path": "/zME0Ul0w48MKkYBnFRn40M5qgLh.jpg",
+      "release_date": "2024-08-29",
       "softcore": false,
       "video": false,
-      "vote_average": 7.054,
-      "vote_count": 4242
+      "vote_average": 8.087,
+      "vote_count": 2812
     },
     {
       "adult": false,
@@ -40,7 +41,49 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.162,
-      "vote_count": 4530
+      "vote_count": 4531
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/fypydCipcWDKDTTCoPucBsdGYXW.jpg",
+      "genre_ids": [
+        878,
+        12,
+        28
+      ],
+      "id": 653346,
+      "title": "Kingdom of the Planet of the Apes",
+      "original_language": "en",
+      "original_title": "Kingdom of the Planet of the Apes",
+      "overview": "Several generations following Caesar's reign, apes \u2013 now the dominant species \u2013 live harmoniously while humans have been reduced to living in the shadows. As a new tyrannical ape leader builds his empire, one young ape undertakes a harrowing journey that will cause him to question all he's known about the past and to make choices that will define a future for apes and humans alike.",
+      "popularity": 15.8359,
+      "poster_path": "/gKkl37BQuKTanygYQG1pyYgLVgf.jpg",
+      "release_date": "2024-05-08",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.055,
+      "vote_count": 4243
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/hm21I7yc6oYBogTloET3eXsVPlq.jpg",
+      "genre_ids": [
+        28,
+        35,
+        10752
+      ],
+      "id": 799583,
+      "title": "The Ministry of Ungentlemanly Warfare",
+      "original_language": "en",
+      "original_title": "The Ministry of Ungentlemanly Warfare",
+      "overview": "During World War II, the British Army assigns a group of competent soldiers to carry out a mission against the Nazi forces behind enemy lines... A true story about a secret British WWII organization \u2014 the Special Operations Executive. Founded by Winston Churchill, their irregular warfare against the Germans helped to change the course of the war, and gave birth to modern black operations.",
+      "popularity": 15.319,
+      "poster_path": "/8aF0iAKH9MJMYAZdi0Slg77RYa2.jpg",
+      "release_date": "2024-04-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.013,
+      "vote_count": 1877
     },
     {
       "adult": false,
@@ -60,29 +103,8 @@
       "release_date": "2024-03-08",
       "softcore": false,
       "video": false,
-      "vote_average": 6.941,
-      "vote_count": 3030
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/bGGjyPqtNc8hhGkPo8W8D8t90bW.jpg",
-      "genre_ids": [
-        28,
-        12,
-        53
-      ],
-      "id": 539972,
-      "title": "Kraven the Hunter",
-      "original_language": "en",
-      "original_title": "Kraven the Hunter",
-      "overview": "Kraven Kravinoff's complex relationship with his ruthless gangster father, Nikolai, starts him down a path of vengeance with brutal consequences, motivating him to become not only the greatest hunter in the world, but also one of its most feared.",
-      "popularity": 17.4096,
-      "poster_path": "/1GvBhRxY6MELDfxFrete6BNhBB5.jpg",
-      "release_date": "2024-12-11",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.441,
-      "vote_count": 2328
+      "vote_average": 6.942,
+      "vote_count": 3031
     },
     {
       "adult": false,
@@ -100,29 +122,8 @@
       "release_date": "2024-10-09",
       "softcore": false,
       "video": false,
-      "vote_average": 6.788,
-      "vote_count": 1943
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg",
-      "genre_ids": [
-        28,
-        878,
-        12
-      ],
-      "id": 786892,
-      "title": "Furiosa: A Mad Max Saga",
-      "original_language": "en",
-      "original_title": "Furiosa: A Mad Max Saga",
-      "overview": "As the world falls, young Furiosa is snatched from the Green Place of Many Mothers into the hands of a great biker horde led by the warlord Dementus. Sweeping through the wasteland, they encounter the citadel presided over by Immortan Joe. The two tyrants wage war for dominance, and Furiosa must survive many trials as she puts together the means to find her way home.",
-      "popularity": 12.4705,
-      "poster_path": "/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
-      "release_date": "2024-05-22",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.454,
-      "vote_count": 4861
+      "vote_average": 6.785,
+      "vote_count": 1944
     },
     {
       "adult": false,
@@ -142,8 +143,8 @@
       "release_date": "2024-11-13",
       "softcore": false,
       "video": false,
-      "vote_average": 6.6,
-      "vote_count": 4419
+      "vote_average": 6.613,
+      "vote_count": 4421
     },
     {
       "adult": false,
@@ -162,8 +163,51 @@
       "release_date": "2024-12-25",
       "softcore": false,
       "video": false,
-      "vote_average": 5.699,
-      "vote_count": 1198
+      "vote_average": 5.7,
+      "vote_count": 1199
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg",
+      "genre_ids": [
+        28,
+        878,
+        12
+      ],
+      "id": 786892,
+      "title": "Furiosa: A Mad Max Saga",
+      "original_language": "en",
+      "original_title": "Furiosa: A Mad Max Saga",
+      "overview": "As the world falls, young Furiosa is snatched from the Green Place of Many Mothers into the hands of a great biker horde led by the warlord Dementus. Sweeping through the wasteland, they encounter the citadel presided over by Immortan Joe. The two tyrants wage war for dominance, and Furiosa must survive many trials as she puts together the means to find her way home.",
+      "popularity": 12.4705,
+      "poster_path": "/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
+      "release_date": "2024-05-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.453,
+      "vote_count": 4862
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/cMfokHWle5lfCreoV08cbmkKv6G.jpg",
+      "genre_ids": [
+        16,
+        878,
+        12,
+        10751
+      ],
+      "id": 698687,
+      "title": "Transformers One",
+      "original_language": "en",
+      "original_title": "Transformers One",
+      "overview": "The untold origin story of Optimus Prime and Megatron, better known as sworn enemies, but once were friends bonded like brothers who changed the fate of Cybertron forever.",
+      "popularity": 12.4126,
+      "poster_path": "/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg",
+      "release_date": "2024-09-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.965,
+      "vote_count": 1614
     },
     {
       "adult": false,
@@ -188,28 +232,6 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/cMfokHWle5lfCreoV08cbmkKv6G.jpg",
-      "genre_ids": [
-        16,
-        878,
-        12,
-        10751
-      ],
-      "id": 698687,
-      "title": "Transformers One",
-      "original_language": "en",
-      "original_title": "Transformers One",
-      "overview": "The untold origin story of Optimus Prime and Megatron, better known as sworn enemies, but once were friends bonded like brothers who changed the fate of Cybertron forever.",
-      "popularity": 12.4126,
-      "poster_path": "/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg",
-      "release_date": "2024-09-11",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.966,
-      "vote_count": 1613
-    },
-    {
-      "adult": false,
       "backdrop_path": "/kwGvFyRtGSSm8AFfnRNXoZTQmJj.jpg",
       "genre_ids": [
         80,
@@ -227,6 +249,49 @@
       "video": false,
       "vote_average": 6.677,
       "vote_count": 1138
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/H5HjE7Xb9N09rbWn1zBfxgI8uz.jpg",
+      "genre_ids": [
+        28,
+        35,
+        10749
+      ],
+      "id": 746036,
+      "title": "The Fall Guy",
+      "original_language": "en",
+      "original_title": "The Fall Guy",
+      "overview": "Fresh off an almost career-ending accident, stuntman Colt Seavers has to track down a missing movie star, solve a conspiracy and try to win back the love of his life while still doing his day job.",
+      "popularity": 11.9878,
+      "poster_path": "/e7olqFmzcIX5c23kX4zSmLPJi8c.jpg",
+      "release_date": "2024-04-24",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.96,
+      "vote_count": 3744
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/P82NAcEsLIYgQtrtn36tYsj41m.jpg",
+      "genre_ids": [
+        10751,
+        35,
+        12,
+        16
+      ],
+      "id": 748783,
+      "title": "The Garfield Movie",
+      "original_language": "en",
+      "original_title": "The Garfield Movie",
+      "overview": "Garfield, the world-famous, Monday-hating, lasagna-loving indoor cat, is about to have a wild outdoor adventure! After an unexpected reunion with his long-lost father \u2013 scruffy street cat Vic \u2013 Garfield and his canine friend Odie are forced from their perfectly pampered life into joining Vic in a hilarious, high-stakes heist.",
+      "popularity": 11.5662,
+      "poster_path": "/xYduFGuch9OwbCOEUiamml18ZoB.jpg",
+      "release_date": "2024-04-30",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.986,
+      "vote_count": 1438
     },
     {
       "adult": false,
@@ -251,128 +316,24 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/gprjiZWY43vxSKngMha1wfb5TGG.jpg",
+      "backdrop_path": "/bxT8jFcWNuWK5LmVo1oGhAm4dnZ.jpg",
       "genre_ids": [
-        27,
-        14
-      ],
-      "id": 426063,
-      "title": "Nosferatu",
-      "original_language": "en",
-      "original_title": "Nosferatu",
-      "overview": "A gothic tale of obsession between a haunted young woman and the terrifying vampire infatuated with her, causing untold horror in its wake.",
-      "popularity": 9.5569,
-      "poster_path": "/5qGIxdEO841C0tdY8vOdLoRVrr0.jpg",
-      "release_date": "2024-12-25",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.705,
-      "vote_count": 3643
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/hm21I7yc6oYBogTloET3eXsVPlq.jpg",
-      "genre_ids": [
+        12,
         28,
-        35,
-        10752
+        18
       ],
-      "id": 799583,
-      "title": "The Ministry of Ungentlemanly Warfare",
-      "original_language": "en",
-      "original_title": "The Ministry of Ungentlemanly Warfare",
-      "overview": "During World War II, the British Army assigns a group of competent soldiers to carry out a mission against the Nazi forces behind enemy lines... A true story about a secret British WWII organization \u2014 the Special Operations Executive. Founded by Winston Churchill, their irregular warfare against the Germans helped to change the course of the war, and gave birth to modern black operations.",
-      "popularity": 15.319,
-      "poster_path": "/8aF0iAKH9MJMYAZdi0Slg77RYa2.jpg",
-      "release_date": "2024-04-18",
+      "id": 1084736,
+      "title": "The Count of Monte Cristo",
+      "original_language": "fr",
+      "original_title": "Le Comte de Monte-Cristo",
+      "overview": "Edmond Dant\u00e8s becomes the target of a sinister plot and is arrested on his wedding day for a crime he did not commit. After 14 years in the island prison of Ch\u00e2teau d\u2019If, he manages a daring escape. Now rich beyond his dreams, he assumes the identity of the Count of Monte-Cristo and exacts his revenge on the three men who betrayed him.",
+      "popularity": 10.3433,
+      "poster_path": "/sAT1P3FGhtJ68anUyJScnMu8t1l.jpg",
+      "release_date": "2024-06-28",
       "softcore": false,
       "video": false,
-      "vote_average": 7.012,
-      "vote_count": 1876
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/H5HjE7Xb9N09rbWn1zBfxgI8uz.jpg",
-      "genre_ids": [
-        28,
-        35,
-        10749
-      ],
-      "id": 746036,
-      "title": "The Fall Guy",
-      "original_language": "en",
-      "original_title": "The Fall Guy",
-      "overview": "Fresh off an almost career-ending accident, stuntman Colt Seavers has to track down a missing movie star, solve a conspiracy and try to win back the love of his life while still doing his day job.",
-      "popularity": 11.9878,
-      "poster_path": "/e7olqFmzcIX5c23kX4zSmLPJi8c.jpg",
-      "release_date": "2024-04-24",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.96,
-      "vote_count": 3742
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/4CcUgdiGe83MeqJW1NyJVmZqRrF.jpg",
-      "genre_ids": [
-        18,
-        10749
-      ],
-      "id": 937287,
-      "title": "Challengers",
-      "original_language": "en",
-      "original_title": "Challengers",
-      "overview": "Tennis player turned coach Tashi has taken her husband, Art, and transformed him into a world-famous Major champion. To jolt him out of his recent losing streak, she signs him up for a \"Challenger\" event \u2014 close to the lowest level of pro tournament \u2014 where he finds himself standing across the net from his former best friend and Tashi's former boyfriend.",
-      "popularity": 9.6738,
-      "poster_path": "/H6vke7zGiuLsz4v4RPeReb9rsv.jpg",
-      "release_date": "2024-04-18",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.9,
-      "vote_count": 2680
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/6ToGkmqn0KG0UGGGUAC1Ww0e5CM.jpg",
-      "genre_ids": [
-        80,
-        27,
-        9648
-      ],
-      "id": 1226578,
-      "title": "Longlegs",
-      "original_language": "en",
-      "original_title": "Longlegs",
-      "overview": "FBI Agent Lee Harker is a gifted new recruit assigned to the unsolved case of an elusive serial killer. As the case takes complex turns, unearthing evidence of the occult, Harker discovers a personal connection to the merciless killer and must race against time to stop him before he claims the lives of another innocent family.",
-      "popularity": 9.2364,
-      "poster_path": "/1EwNyiiNFd863H4e8nWEzutnZD7.jpg",
-      "release_date": "2024-07-10",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.5,
-      "vote_count": 2645
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/iR79ciqhtaZ9BE7YFA1HpCHQgX4.jpg",
-      "genre_ids": [
-        27,
-        10402,
-        9648,
-        53
-      ],
-      "id": 1100782,
-      "title": "Smile 2",
-      "original_language": "en",
-      "original_title": "Smile 2",
-      "overview": "About to embark on a new world tour, global pop sensation Skye Riley begins experiencing increasingly terrifying and inexplicable events. Overwhelmed by the escalating horrors and the pressures of fame, Skye is forced to face her dark past to regain control of her life before it spirals out of control.",
-      "popularity": 9.686,
-      "poster_path": "/ht8Uv9QPv9y7K0RvUyJIaXOZTfd.jpg",
-      "release_date": "2024-10-16",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.585,
-      "vote_count": 2141
+      "vote_average": 7.91,
+      "vote_count": 2017
     },
     {
       "adult": false,
@@ -392,29 +353,69 @@
       "release_date": "2024-10-01",
       "softcore": false,
       "video": false,
-      "vote_average": 5.401,
-      "vote_count": 2911
+      "vote_average": 5.402,
+      "vote_count": 2912
     },
     {
       "adult": false,
-      "backdrop_path": "/en3GU5uGkKaYmSyetHV4csHHiH3.jpg",
+      "backdrop_path": "/2TPoqmatGDfBOiRxqNoL11ncCJe.jpg",
       "genre_ids": [
-        10752,
-        28,
-        18
+        27,
+        53
       ],
-      "id": 929590,
-      "title": "Civil War",
+      "id": 1111873,
+      "title": "Abigail",
       "original_language": "en",
-      "original_title": "Civil War",
-      "overview": "In the near future, a group of war journalists attempt to survive while reporting the truth as the United States stands on the brink of civil war.",
-      "popularity": 9.5427,
-      "poster_path": "/sh7Rg8Er3tFcN9BpKIPOMvALgZd.jpg",
-      "release_date": "2024-04-10",
+      "original_title": "Abigail",
+      "overview": "A group of criminals kidnap a teenage ballet dancer, the daughter of a notorious gang leader, in order to obtain a ransom of $50 million, but over time, they discover that she is not just an ordinary girl. After the kidnappers begin to diminish, one by one, they discover, to their increasing horror, that they are locked inside with no normal little girl.",
+      "popularity": 9.8759,
+      "poster_path": "/5gKKSoD3iezjoL7YqZONjmyAiRA.jpg",
+      "release_date": "2024-04-16",
       "softcore": false,
       "video": false,
-      "vote_average": 6.86,
-      "vote_count": 4317
+      "vote_average": 6.665,
+      "vote_count": 2064
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/eZzNdjNDvaSoyywy9ICg2UmFwul.jpg",
+      "genre_ids": [
+        18,
+        53
+      ],
+      "id": 974576,
+      "title": "Conclave",
+      "original_language": "en",
+      "original_title": "Conclave",
+      "overview": "After the unexpected death of the Pope, Cardinal Lawrence is tasked with managing the covert and ancient ritual of electing a new one. Sequestered in the Vatican with the Catholic Church\u2019s most powerful leaders until the process is complete, Lawrence finds himself at the center of a conspiracy that could lead to its downfall.",
+      "popularity": 9.8232,
+      "poster_path": "/vYEyxF1UT779RiEalpMjUT6kfdf.jpg",
+      "release_date": "2024-10-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.193,
+      "vote_count": 3385
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/nxxCPRGTzxUH8SFMrIsvMmdxHti.jpg",
+      "genre_ids": [
+        35,
+        14,
+        10751
+      ],
+      "id": 639720,
+      "title": "IF",
+      "original_language": "en",
+      "original_title": "IF",
+      "overview": "After discovering she can see everyone's imaginary friends, a girl embarks on a magical adventure to reconnect forgotten imaginary friends with their kids.",
+      "popularity": 9.707,
+      "poster_path": "/xbKFv4KF3sVYuWKllLlwWDmuZP7.jpg",
+      "release_date": "2024-05-08",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.967,
+      "vote_count": 1604
     }
   ],
   "total_pages": 9,

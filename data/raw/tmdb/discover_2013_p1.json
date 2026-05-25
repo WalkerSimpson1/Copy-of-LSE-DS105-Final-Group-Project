@@ -18,8 +18,8 @@
       "release_date": "2013-12-25",
       "softcore": false,
       "video": false,
-      "vote_average": 6.709,
-      "vote_count": 3156
+      "vote_average": 6.71,
+      "vote_count": 3157
     },
     {
       "adult": false,
@@ -40,8 +40,8 @@
       "release_date": "2013-06-19",
       "softcore": false,
       "video": false,
-      "vote_average": 6.8,
-      "vote_count": 16538
+      "vote_average": 6.831,
+      "vote_count": 16541
     },
     {
       "adult": false,
@@ -61,28 +61,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.538,
-      "vote_count": 12693
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/iVped1djsF0tvGkvnHbzsE3ZPTF.jpg",
-      "genre_ids": [
-        28,
-        12,
-        878
-      ],
-      "id": 68721,
-      "title": "Iron Man 3",
-      "original_language": "en",
-      "original_title": "Iron Man 3",
-      "overview": "When Tony Stark's world is torn apart by a formidable terrorist called the Mandarin, he starts an odyssey of rebuilding and retribution.",
-      "popularity": 23.5194,
-      "poster_path": "/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg",
-      "release_date": "2013-04-18",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.9,
-      "vote_count": 23404
+      "vote_count": 12696
     },
     {
       "adult": false,
@@ -105,6 +84,27 @@
     },
     {
       "adult": false,
+      "backdrop_path": "/iVped1djsF0tvGkvnHbzsE3ZPTF.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "id": 68721,
+      "title": "Iron Man 3",
+      "original_language": "en",
+      "original_title": "Iron Man 3",
+      "overview": "When Tony Stark's world is torn apart by a formidable terrorist called the Mandarin, he starts an odyssey of rebuilding and retribution.",
+      "popularity": 23.5194,
+      "poster_path": "/qhPtAc1TKbMPqNvcdXSOn9Bn7hZ.jpg",
+      "release_date": "2013-04-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.9,
+      "vote_count": 23407
+    },
+    {
+      "adult": false,
       "backdrop_path": "/7Nwnmyzrtd0FkcRyPqmdzTPppQa.jpg",
       "genre_ids": [
         80,
@@ -122,7 +122,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 8.028,
-      "vote_count": 25901
+      "vote_count": 25902
     },
     {
       "adult": false,
@@ -144,7 +144,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.248,
-      "vote_count": 17559
+      "vote_count": 17561
     },
     {
       "adult": false,
@@ -164,8 +164,8 @@
       "release_date": "2013-07-11",
       "softcore": false,
       "video": false,
-      "vote_average": 6.925,
-      "vote_count": 13360
+      "vote_average": 6.926,
+      "vote_count": 13362
     },
     {
       "adult": false,
@@ -188,27 +188,6 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/69EFgWWPFWbRNHmQgYdSnyJ94Ge.jpg",
-      "genre_ids": [
-        28,
-        12,
-        878
-      ],
-      "id": 49521,
-      "title": "Man of Steel",
-      "original_language": "en",
-      "original_title": "Man of Steel",
-      "overview": "A young boy learns that he has extraordinary powers and is not of this earth. As a young man, he journeys to discover where he came from and what he was sent here to do. But the hero in him must emerge if he is to save the world from annihilation and become the symbol of hope for all mankind.",
-      "popularity": 15.4739,
-      "poster_path": "/cB46TSg3kGjq2eVy5kVUhlpUa1H.jpg",
-      "release_date": "2013-06-12",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.647,
-      "vote_count": 16171
-    },
-    {
-      "adult": false,
       "backdrop_path": "/n1ItmvzsDV5yLgDodSCLZpFlsP6.jpg",
       "genre_ids": [
         18,
@@ -226,7 +205,48 @@
       "softcore": false,
       "video": false,
       "vote_average": 8.104,
-      "vote_count": 13051
+      "vote_count": 13052
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/69EFgWWPFWbRNHmQgYdSnyJ94Ge.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "id": 49521,
+      "title": "Man of Steel",
+      "original_language": "en",
+      "original_title": "Man of Steel",
+      "overview": "A young boy learns that he has extraordinary powers and is not of this earth. As a young man, he journeys to discover where he came from and what he was sent here to do. But the hero in him must emerge if he is to save the world from annihilation and become the symbol of hope for all mankind.",
+      "popularity": 15.4739,
+      "poster_path": "/cB46TSg3kGjq2eVy5kVUhlpUa1H.jpg",
+      "release_date": "2013-06-12",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.647,
+      "vote_count": 16174
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/xEY0MV2jSQBz9iOJfCFvLTiPGMA.jpg",
+      "genre_ids": [
+        53,
+        80
+      ],
+      "id": 75656,
+      "title": "Now You See Me",
+      "original_language": "en",
+      "original_title": "Now You See Me",
+      "overview": "An FBI agent and an Interpol detective track a team of illusionists who pull off bank heists during their performances and reward their audiences with the money.",
+      "popularity": 13.6142,
+      "poster_path": "/tWsNYbrqy1p1w6K9zRk0mSchztT.jpg",
+      "release_date": "2013-05-29",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.332,
+      "vote_count": 16761
     },
     {
       "adult": false,
@@ -247,26 +267,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.578,
-      "vote_count": 14179
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/7JhsJxNmdW0y4IyNrHy10cECrAz.jpg",
-      "genre_ids": [
-        35
-      ],
-      "id": 109418,
-      "title": "Grown Ups 2",
-      "original_language": "en",
-      "original_title": "Grown Ups 2",
-      "overview": "Lenny has relocated his family back to the small town where he and his friends grew up. This time around, the grown ups are the ones learning lessons from their kids on a day notoriously full of surprises\u2014the last day of school.",
-      "popularity": 12.8029,
-      "poster_path": "/hT6ijOtjtYrnyDhN7VA2QWyGFAm.jpg",
-      "release_date": "2013-07-11",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.156,
-      "vote_count": 4664
+      "vote_count": 14180
     },
     {
       "adult": false,
@@ -286,68 +287,27 @@
       "release_date": "2013-10-30",
       "softcore": false,
       "video": false,
-      "vote_average": 6.5,
-      "vote_count": 18313
+      "vote_average": 6.51,
+      "vote_count": 18315
     },
     {
       "adult": false,
-      "backdrop_path": "/uuAbE6pP6VF7LxeOTokMUeDPyPI.jpg",
+      "backdrop_path": "/7JhsJxNmdW0y4IyNrHy10cECrAz.jpg",
       "genre_ids": [
         35
       ],
-      "id": 173185,
-      "title": "It Boy",
-      "original_language": "fr",
-      "original_title": "20 Ans d'\u00e9cart",
-      "overview": "38-year-old Alice has everything to become the next editor-in-chief of Rebelle magazine except for her uptight image. But when the young and charming Balthazar, barely 20, crosses Alice's path, she realizes that he holds the key to her promotion.",
-      "popularity": 10.9993,
-      "poster_path": "/7PbiUzPjM6ZvD9sGppBtdLcDdwx.jpg",
-      "release_date": "2013-03-06",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.491,
-      "vote_count": 1587
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/uD267eSiACfWLxp47t3gYymOQRj.jpg",
-      "genre_ids": [
-        16,
-        35,
-        10751
-      ],
-      "id": 93456,
-      "title": "Despicable Me 2",
+      "id": 109418,
+      "title": "Grown Ups 2",
       "original_language": "en",
-      "original_title": "Despicable Me 2",
-      "overview": "Gru is recruited by the Anti-Villain League to help deal with a powerful new super criminal.",
-      "popularity": 11.5029,
-      "poster_path": "/5Fh4NdoEnCjCK9wLjdJ9DJNFl2b.jpg",
-      "release_date": "2013-06-26",
+      "original_title": "Grown Ups 2",
+      "overview": "Lenny has relocated his family back to the small town where he and his friends grew up. This time around, the grown ups are the ones learning lessons from their kids on a day notoriously full of surprises\u2014the last day of school.",
+      "popularity": 12.8029,
+      "poster_path": "/hT6ijOtjtYrnyDhN7VA2QWyGFAm.jpg",
+      "release_date": "2013-07-11",
       "softcore": false,
       "video": false,
-      "vote_average": 6.945,
-      "vote_count": 11986
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/259QYLcZEkTqwAZAWSC5GeSthaF.jpg",
-      "genre_ids": [
-        28,
-        53
-      ],
-      "id": 204082,
-      "title": "Homefront",
-      "original_language": "en",
-      "original_title": "Homefront",
-      "overview": "Phil Broker, a retired DEA agent, leads a quiet life with his daughter Maddy, until a school bullying incident draws them into a conflict with Morgan \u201cGator\u201d Bodine, a local crime boss.",
-      "popularity": 10.3667,
-      "poster_path": "/xcFLM44jgl015wLe7lWC1C1bEEM.jpg",
-      "release_date": "2013-11-12",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.937,
-      "vote_count": 3833
+      "vote_average": 6.156,
+      "vote_count": 4664
     },
     {
       "adult": false,
@@ -372,24 +332,24 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+      "backdrop_path": "/uD267eSiACfWLxp47t3gYymOQRj.jpg",
       "genre_ids": [
-        12,
-        28,
-        878
+        16,
+        35,
+        10751
       ],
-      "id": 101299,
-      "title": "The Hunger Games: Catching Fire",
+      "id": 93456,
+      "title": "Despicable Me 2",
       "original_language": "en",
-      "original_title": "The Hunger Games: Catching Fire",
-      "overview": "After surviving the Hunger Games, Katniss and Peeta struggle with the consequences of their victory as unrest spreads across Panem. Forced back into the spotlight, they become symbols of hope and resistance while the Capitol prepares a new and deadly challenge that will change the future of the nation forever.",
-      "popularity": 9.9546,
-      "poster_path": "/vrQHDXjVmbYzadOXQ0UaObunoy2.jpg",
-      "release_date": "2013-11-15",
+      "original_title": "Despicable Me 2",
+      "overview": "Gru is recruited by the Anti-Villain League to help deal with a powerful new super criminal.",
+      "popularity": 11.5029,
+      "poster_path": "/5Fh4NdoEnCjCK9wLjdJ9DJNFl2b.jpg",
+      "release_date": "2013-06-26",
       "softcore": false,
       "video": false,
-      "vote_average": 7.427,
-      "vote_count": 18433
+      "vote_average": 6.9,
+      "vote_count": 11986
     },
     {
       "adult": false,
@@ -410,8 +370,46 @@
       "release_date": "2013-12-18",
       "softcore": false,
       "video": false,
-      "vote_average": 7.223,
+      "vote_average": 7.2,
       "vote_count": 8245
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/uuAbE6pP6VF7LxeOTokMUeDPyPI.jpg",
+      "genre_ids": [
+        35
+      ],
+      "id": 173185,
+      "title": "It Boy",
+      "original_language": "fr",
+      "original_title": "20 Ans d'\u00e9cart",
+      "overview": "38-year-old Alice has everything to become the next editor-in-chief of Rebelle magazine except for her uptight image. But when the young and charming Balthazar, barely 20, crosses Alice's path, she realizes that he holds the key to her promotion.",
+      "popularity": 10.9993,
+      "poster_path": "/7PbiUzPjM6ZvD9sGppBtdLcDdwx.jpg",
+      "release_date": "2013-03-06",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.491,
+      "vote_count": 1587
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/2eW8VlLXjUq4OKk8SYf5KTr91Kv.jpg",
+      "genre_ids": [
+        35
+      ],
+      "id": 4258,
+      "title": "Scary Movie 5",
+      "original_language": "en",
+      "original_title": "Scary Movie 5",
+      "overview": "Home with their newly-formed family, happy parents Dan and Jody are haunted by sinister, paranormal activities. Determined to expel the insidious force, they install security cameras and discover their family is being stalked by an evil dead demon.",
+      "popularity": 10.4071,
+      "poster_path": "/vBqLLxE6GaAPhO6v9EFvFbLZ7Ap.jpg",
+      "release_date": "2013-04-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 4.787,
+      "vote_count": 3022
     }
   ],
   "total_pages": 15,

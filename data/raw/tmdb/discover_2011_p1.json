@@ -19,8 +19,29 @@
       "release_date": "2011-09-28",
       "softcore": false,
       "video": false,
-      "vote_average": 7.085,
-      "vote_count": 9121
+      "vote_average": 7.086,
+      "vote_count": 9125
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/kl3rMfydlxyLDsZidSUCEWm8K0M.jpg",
+      "genre_ids": [
+        12,
+        35,
+        878
+      ],
+      "id": 39513,
+      "title": "Paul",
+      "original_language": "en",
+      "original_title": "Paul",
+      "overview": "For the past 60 years, a space-traveling smart-ass named Paul has been locked up in a top-secret military base, advising world leaders about his kind. But when he worries he\u2019s outlived his usefulness and the dissection table is drawing uncomfortably close, Paul escapes on the first RV that passes by his compound in Area 51. Fortunately, it contains the two earthlings who are most likely to rescue and harbor an alien on the run.",
+      "popularity": 26.973,
+      "poster_path": "/dKhexH8nS08lVlSmwSs00cHFxbY.jpg",
+      "release_date": "2011-02-14",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.738,
+      "vote_count": 6263
     },
     {
       "adult": false,
@@ -60,7 +81,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 8.079,
-      "vote_count": 21961
+      "vote_count": 21962
     },
     {
       "adult": false,
@@ -102,28 +123,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 6.769,
-      "vote_count": 22324
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/kl3rMfydlxyLDsZidSUCEWm8K0M.jpg",
-      "genre_ids": [
-        12,
-        35,
-        878
-      ],
-      "id": 39513,
-      "title": "Paul",
-      "original_language": "en",
-      "original_title": "Paul",
-      "overview": "For the past 60 years, a space-traveling smart-ass named Paul has been locked up in a top-secret military base, advising world leaders about his kind. But when he worries he\u2019s outlived his usefulness and the dissection table is drawing uncomfortably close, Paul escapes on the first RV that passes by his compound in Area 51. Fortunately, it contains the two earthlings who are most likely to rescue and harbor an alien on the run.",
-      "popularity": 26.973,
-      "poster_path": "/dKhexH8nS08lVlSmwSs00cHFxbY.jpg",
-      "release_date": "2011-02-14",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.738,
-      "vote_count": 6262
+      "vote_count": 22327
     },
     {
       "adult": false,
@@ -145,7 +145,28 @@
       "softcore": false,
       "video": false,
       "vote_average": 6.179,
-      "vote_count": 8461
+      "vote_count": 8462
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/hBwDYiOPwXHuwiYGP82ekFNSeBr.jpg",
+      "genre_ids": [
+        12,
+        14,
+        10749
+      ],
+      "id": 50619,
+      "title": "The Twilight Saga: Breaking Dawn - Part 1",
+      "original_language": "en",
+      "original_title": "The Twilight Saga: Breaking Dawn - Part 1",
+      "overview": "Bella Swan and Edward Cullen's honeymoon phase is abruptly disrupted by betrayals and unforeseen tragedies that endanger their world.",
+      "popularity": 14.076,
+      "poster_path": "/qs8LsHKYlVRmJbFUiSUhhRAygwj.jpg",
+      "release_date": "2011-11-16",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.188,
+      "vote_count": 9258
     },
     {
       "adult": false,
@@ -172,48 +193,6 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/hBwDYiOPwXHuwiYGP82ekFNSeBr.jpg",
-      "genre_ids": [
-        12,
-        14,
-        10749
-      ],
-      "id": 50619,
-      "title": "The Twilight Saga: Breaking Dawn - Part 1",
-      "original_language": "en",
-      "original_title": "The Twilight Saga: Breaking Dawn - Part 1",
-      "overview": "Bella Swan and Edward Cullen's honeymoon phase is abruptly disrupted by betrayals and unforeseen tragedies that endanger their world.",
-      "popularity": 14.076,
-      "poster_path": "/qs8LsHKYlVRmJbFUiSUhhRAygwj.jpg",
-      "release_date": "2011-11-16",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.188,
-      "vote_count": 9258
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/bdmyvEdrmnj7J3RWaKXEOwYggRv.jpg",
-      "genre_ids": [
-        18,
-        53,
-        878
-      ],
-      "id": 39538,
-      "title": "Contagion",
-      "original_language": "en",
-      "original_title": "Contagion",
-      "overview": "As an epidemic of a lethal airborne virus - that kills within days - rapidly grows, the worldwide medical community races to find a cure and control the panic that spreads faster than the virus itself.",
-      "popularity": 9.0935,
-      "poster_path": "/qL0IooP0bjXy0KXl9KEyPo22ll0.jpg",
-      "release_date": "2011-09-08",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.6,
-      "vote_count": 6531
-    },
-    {
-      "adult": false,
       "backdrop_path": "/rSEfKLHDZKiMQWsyJIfKr9D0CaC.jpg",
       "genre_ids": [
         35,
@@ -231,45 +210,6 @@
       "video": false,
       "vote_average": 6.294,
       "vote_count": 4984
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/qe4Tp0hURXqiih5AV1kHimXIt3u.jpg",
-      "genre_ids": [
-        28,
-        80
-      ],
-      "id": 414419,
-      "title": "Kill Bill: The Whole Bloody Affair",
-      "original_language": "en",
-      "original_title": "Kill Bill: The Whole Bloody Affair",
-      "overview": "A former assassin, known simply as The Bride, wakes from a coma four years after her jealous ex-lover Bill attempts to murder her on her wedding day. Fueled by an insatiable desire for revenge, she vows to get even with every person who contributed to the loss of her unborn child, her entire wedding party, and four years of her life. After devising a hit list, The Bride sets off on her quest, enduring unspeakable injury and unscrupulous enemies.",
-      "popularity": 11.4578,
-      "poster_path": "/nSOJfWJCdVFZQwXQA7RXn7FIIiY.jpg",
-      "release_date": "2011-03-27",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.1,
-      "vote_count": 1238
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/wyvUmyzqGOBDyqLHRSukGDjI7bH.jpg",
-      "genre_ids": [
-        18
-      ],
-      "id": 50014,
-      "title": "The Help",
-      "original_language": "en",
-      "original_title": "The Help",
-      "overview": "Aibileen Clark is a middle-aged African-American maid who has spent her life raising white children and has recently lost her only son; Minny Jackson is an African-American maid who has often offended her employers despite her family's struggles with money and her desperate need for jobs; and Eugenia \"Skeeter\" Phelan is a young white woman who has recently moved back home after graduating college to find out her childhood maid has mysteriously disappeared. These three stories intertwine to explain how life in Jackson, Mississippi revolves around \"the help\"; yet they are always kept at a certain distance because of racial lines.",
-      "popularity": 11.0476,
-      "poster_path": "/3kmfoWWEc9Vtyuaf9v5VipRgdjx.jpg",
-      "release_date": "2011-08-09",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.2,
-      "vote_count": 9025
     },
     {
       "adult": false,
@@ -317,6 +257,46 @@
     },
     {
       "adult": false,
+      "backdrop_path": "/xoYEe7RvAHWC59Jbo1tdktB4v2a.jpg",
+      "genre_ids": [
+        35,
+        10749
+      ],
+      "id": 50546,
+      "title": "Just Go with It",
+      "original_language": "en",
+      "original_title": "Just Go with It",
+      "overview": "While romancing Palmer, a much younger schoolteacher, plastic surgeon Danny Maccabee enlists his loyal assistant Katherine to pretend to be his soon to be ex-wife, in order to cover up a careless lie. When more lies backfire, Katherine's kids become involved, and everyone heads off for a weekend in Hawaii that will change all their lives.",
+      "popularity": 11.5821,
+      "poster_path": "/3rz7bfGsPGcI6cfY002n9VrUgao.jpg",
+      "release_date": "2011-02-10",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.706,
+      "vote_count": 6110
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/qe4Tp0hURXqiih5AV1kHimXIt3u.jpg",
+      "genre_ids": [
+        28,
+        80
+      ],
+      "id": 414419,
+      "title": "Kill Bill: The Whole Bloody Affair",
+      "original_language": "en",
+      "original_title": "Kill Bill: The Whole Bloody Affair",
+      "overview": "A former assassin, known simply as The Bride, wakes from a coma four years after her jealous ex-lover Bill attempts to murder her on her wedding day. Fueled by an insatiable desire for revenge, she vows to get even with every person who contributed to the loss of her unborn child, her entire wedding party, and four years of her life. After devising a hit list, The Bride sets off on her quest, enduring unspeakable injury and unscrupulous enemies.",
+      "popularity": 11.4578,
+      "poster_path": "/nSOJfWJCdVFZQwXQA7RXn7FIIiY.jpg",
+      "release_date": "2011-03-27",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.057,
+      "vote_count": 1239
+    },
+    {
+      "adult": false,
       "backdrop_path": "/iymDDg4upZWgpbSeiE1JCjsSPBs.jpg",
       "genre_ids": [
         18,
@@ -334,7 +314,26 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.583,
-      "vote_count": 13610
+      "vote_count": 13614
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/wyvUmyzqGOBDyqLHRSukGDjI7bH.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 50014,
+      "title": "The Help",
+      "original_language": "en",
+      "original_title": "The Help",
+      "overview": "Aibileen Clark is a middle-aged African-American maid who has spent her life raising white children and has recently lost her only son; Minny Jackson is an African-American maid who has often offended her employers despite her family's struggles with money and her desperate need for jobs; and Eugenia \"Skeeter\" Phelan is a young white woman who has recently moved back home after graduating college to find out her childhood maid has mysteriously disappeared. These three stories intertwine to explain how life in Jackson, Mississippi revolves around \"the help\"; yet they are always kept at a certain distance because of racial lines.",
+      "popularity": 11.0476,
+      "poster_path": "/3kmfoWWEc9Vtyuaf9v5VipRgdjx.jpg",
+      "release_date": "2011-08-09",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.2,
+      "vote_count": 9025
     },
     {
       "adult": false,
@@ -374,28 +373,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.112,
-      "vote_count": 10753
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/vyrCniZsrXZAW08eECKIp1BMLPh.jpg",
-      "genre_ids": [
-        35,
-        18,
-        10749
-      ],
-      "id": 50646,
-      "title": "Crazy, Stupid, Love.",
-      "original_language": "en",
-      "original_title": "Crazy, Stupid, Love.",
-      "overview": "Cal Weaver is living the American dream. He has a good job, a beautiful house, great children and a beautiful wife, named Emily. Cal's seemingly perfect life unravels, however, when he learns that Emily has been unfaithful and wants a divorce. Over 40 and suddenly single, Cal is adrift in the fickle world of dating. Enter, Jacob Palmer, a self-styled player who takes Cal under his wing and teaches him how to be a hit with the ladies.",
-      "popularity": 9.7534,
-      "poster_path": "/p4RafgAPk558muOjnBMHhMArjS2.jpg",
-      "release_date": "2011-07-29",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.272,
-      "vote_count": 9274
+      "vote_count": 10754
     },
     {
       "adult": false,
@@ -417,6 +395,27 @@
       "video": false,
       "vote_average": 6.97,
       "vote_count": 12143
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/yFuKvT4Vm3sKHdFY4eG6I4ldAnn.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "id": 1771,
+      "title": "Captain America: The First Avenger",
+      "original_language": "en",
+      "original_title": "Captain America: The First Avenger",
+      "overview": "During World War II, Steve Rogers is a sickly man from Brooklyn who's transformed into super-soldier Captain America to aid in the war effort. Rogers must stop the Red Skull \u2013 Adolf Hitler's ruthless head of weaponry, and the leader of an organization that intends to use a mysterious device of untold powers for world domination.",
+      "popularity": 10.0228,
+      "poster_path": "/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
+      "release_date": "2011-07-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.006,
+      "vote_count": 22708
     }
   ],
   "total_pages": 13,

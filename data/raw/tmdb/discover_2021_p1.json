@@ -20,7 +20,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.028,
-      "vote_count": 6622
+      "vote_count": 6624
     },
     {
       "adult": false,
@@ -61,28 +61,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.934,
-      "vote_count": 21967
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/70AV2Xx5FQYj20labp0EGdbjI6E.jpg",
-      "genre_ids": [
-        53,
-        80,
-        18
-      ],
-      "id": 637649,
-      "title": "Wrath of Man",
-      "original_language": "en",
-      "original_title": "Wrath of Man",
-      "overview": "A cold and mysterious new security guard for a Los Angeles cash truck company surprises his co-workers when he unleashes precision skills during a heist. The crew is left wondering who he is and where he came from. Soon, the marksman's ultimate motive becomes clear as he takes dramatic and irrevocable steps to settle a score.",
-      "popularity": 25.8461,
-      "poster_path": "/M7SUK85sKjaStg4TKhlAVyGlz3.jpg",
-      "release_date": "2021-04-22",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.574,
-      "vote_count": 6084
+      "vote_count": 21969
     },
     {
       "adult": false,
@@ -102,69 +81,28 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.781,
-      "vote_count": 14875
+      "vote_count": 14878
     },
     {
       "adult": false,
-      "backdrop_path": "/1McO40rFBnUSz0EB2EwYQlUv9LV.jpg",
+      "backdrop_path": "/70AV2Xx5FQYj20labp0EGdbjI6E.jpg",
       "genre_ids": [
-        27,
-        53
+        53,
+        80,
+        18
       ],
-      "id": 776797,
-      "title": "The Sadness",
-      "original_language": "zh",
-      "original_title": "\u54ed\u60b2",
-      "overview": "A young couple is pushed to the limits of sanity as they attempt to be reunited amid the chaos of a pandemic outbreak. The streets erupt into violence and depravity, as those infected are driven to enact the most cruel and ghastly things imaginable.",
-      "popularity": 15.8428,
-      "poster_path": "/mi5lh2brPMzuWYddyUKuCtcnjt1.jpg",
-      "release_date": "2021-01-22",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.814,
-      "vote_count": 1111
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
-      "genre_ids": [
-        28,
-        12,
-        14
-      ],
-      "id": 566525,
-      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "id": 637649,
+      "title": "Wrath of Man",
       "original_language": "en",
-      "original_title": "Shang-Chi and the Legend of the Ten Rings",
-      "overview": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
-      "popularity": 16.3228,
-      "poster_path": "/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
-      "release_date": "2021-09-01",
+      "original_title": "Wrath of Man",
+      "overview": "A cold and mysterious new security guard for a Los Angeles cash truck company surprises his co-workers when he unleashes precision skills during a heist. The crew is left wondering who he is and where he came from. Soon, the marksman's ultimate motive becomes clear as he takes dramatic and irrevocable steps to settle a score.",
+      "popularity": 25.8461,
+      "poster_path": "/M7SUK85sKjaStg4TKhlAVyGlz3.jpg",
+      "release_date": "2021-04-22",
       "softcore": false,
       "video": false,
-      "vote_average": 7.494,
-      "vote_count": 10368
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/7WJjFviFBffEJvkAms4uWwbcVUk.jpg",
-      "genre_ids": [
-        14,
-        12,
-        28
-      ],
-      "id": 451048,
-      "title": "Jungle Cruise",
-      "original_language": "en",
-      "original_title": "Jungle Cruise",
-      "overview": "Dr. Lily Houghton enlists the aid of wisecracking skipper Frank Wolff to take her down the Amazon in his dilapidated boat. Together, they search for an ancient tree that holds the power to heal \u2013 a discovery that will change the future of medicine.",
-      "popularity": 15.6824,
-      "poster_path": "/yKy9ELL8CON5sqDg4yIvBb5LTZL.jpg",
-      "release_date": "2021-07-28",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.292,
-      "vote_count": 6161
+      "vote_average": 7.575,
+      "vote_count": 6085
     },
     {
       "adult": false,
@@ -189,45 +127,86 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/jlGmlFOcfo8n5tURmhC7YVd4Iyy.jpg",
-      "genre_ids": [
-        28,
-        35,
-        12
-      ],
-      "id": 436969,
-      "title": "The Suicide Squad",
-      "original_language": "en",
-      "original_title": "The Suicide Squad",
-      "overview": "Supervillains Harley Quinn, Bloodsport, Peacemaker and a collection of nutty cons at Belle Reve prison join the super-secret, super-shady Task Force X as they are dropped off at the remote, enemy-infused island of Corto Maltese.",
-      "popularity": 15.1332,
-      "poster_path": "/q61qEyssk2ku3okWICKArlAdhBn.jpg",
-      "release_date": "2021-07-28",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.461,
-      "vote_count": 9566
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/keIxh0wPr2Ymj0Btjh4gW7JJ89e.jpg",
+      "backdrop_path": "/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
       "genre_ids": [
         28,
         12,
-        878
+        14
       ],
-      "id": 497698,
-      "title": "Black Widow",
+      "id": 566525,
+      "title": "Shang-Chi and the Legend of the Ten Rings",
       "original_language": "en",
-      "original_title": "Black Widow",
-      "overview": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger.",
-      "popularity": 15.1588,
-      "poster_path": "/7JPpIjhD2V0sKyFvhB9khUMa30d.jpg",
-      "release_date": "2021-07-07",
+      "original_title": "Shang-Chi and the Legend of the Ten Rings",
+      "overview": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
+      "popularity": 16.3228,
+      "poster_path": "/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
+      "release_date": "2021-09-01",
       "softcore": false,
       "video": false,
-      "vote_average": 7.2,
-      "vote_count": 11229
+      "vote_average": 7.495,
+      "vote_count": 10369
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/13Nz8EchKRdCgJcKdEoJAnpiVn2.jpg",
+      "genre_ids": [
+        28,
+        12,
+        14
+      ],
+      "id": 791373,
+      "title": "Zack Snyder's Justice League",
+      "original_language": "en",
+      "original_title": "Zack Snyder's Justice League",
+      "overview": "Determined to ensure Superman's ultimate sacrifice was not in vain, Bruce Wayne aligns forces with Diana Prince with plans to recruit a team of metahumans to protect the world from an approaching threat of catastrophic proportions.",
+      "popularity": 16.0946,
+      "poster_path": "/tnAuB8q5vv7Ax9UAEje5Xi4BXik.jpg",
+      "release_date": "2021-03-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.09,
+      "vote_count": 10806
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/1McO40rFBnUSz0EB2EwYQlUv9LV.jpg",
+      "genre_ids": [
+        27,
+        53
+      ],
+      "id": 776797,
+      "title": "The Sadness",
+      "original_language": "zh",
+      "original_title": "\u54ed\u60b2",
+      "overview": "A young couple is pushed to the limits of sanity as they attempt to be reunited amid the chaos of a pandemic outbreak. The streets erupt into violence and depravity, as those infected are driven to enact the most cruel and ghastly things imaginable.",
+      "popularity": 15.8428,
+      "poster_path": "/mi5lh2brPMzuWYddyUKuCtcnjt1.jpg",
+      "release_date": "2021-01-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.814,
+      "vote_count": 1111
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/7WJjFviFBffEJvkAms4uWwbcVUk.jpg",
+      "genre_ids": [
+        14,
+        12,
+        35
+      ],
+      "id": 451048,
+      "title": "Jungle Cruise",
+      "original_language": "en",
+      "original_title": "Jungle Cruise",
+      "overview": "Dr. Lily Houghton enlists the aid of wisecracking skipper Frank Wolff to take her down the Amazon in his dilapidated boat. Together, they search for an ancient tree that holds the power to heal \u2013 a discovery that will change the future of medicine.",
+      "popularity": 15.6824,
+      "poster_path": "/yKy9ELL8CON5sqDg4yIvBb5LTZL.jpg",
+      "release_date": "2021-07-28",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.292,
+      "vote_count": 6161
     },
     {
       "adult": false,
@@ -252,6 +231,68 @@
     },
     {
       "adult": false,
+      "backdrop_path": "/61MrK5U4w4MVL1vfwoG12zYPJ8B.jpg",
+      "genre_ids": [
+        28,
+        53
+      ],
+      "id": 615457,
+      "title": "Nobody",
+      "original_language": "en",
+      "original_title": "Nobody",
+      "overview": "Hutch Mansell, a suburban dad, overlooked husband, nothing neighbor \u2014 a \"nobody.\" When two thieves break into his home one night, Hutch's unknown long-simmering rage is ignited and propels him on a brutal path that will uncover dark secrets he fought to leave behind.",
+      "popularity": 15.2046,
+      "poster_path": "/oBgWY00bEFeZ9N25wWVyuQddbAo.jpg",
+      "release_date": "2021-03-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.878,
+      "vote_count": 8327
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/keIxh0wPr2Ymj0Btjh4gW7JJ89e.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "id": 497698,
+      "title": "Black Widow",
+      "original_language": "en",
+      "original_title": "Black Widow",
+      "overview": "Natasha Romanoff, also known as Black Widow, confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger.",
+      "popularity": 15.1588,
+      "poster_path": "/7JPpIjhD2V0sKyFvhB9khUMa30d.jpg",
+      "release_date": "2021-07-07",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.2,
+      "vote_count": 11229
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/jlGmlFOcfo8n5tURmhC7YVd4Iyy.jpg",
+      "genre_ids": [
+        28,
+        35,
+        12
+      ],
+      "id": 436969,
+      "title": "The Suicide Squad",
+      "original_language": "en",
+      "original_title": "The Suicide Squad",
+      "overview": "Supervillains Harley Quinn, Bloodsport, Peacemaker and a collection of nutty cons at Belle Reve prison join the super-secret, super-shady Task Force X as they are dropped off at the remote, enemy-infused island of Corto Maltese.",
+      "popularity": 15.1332,
+      "poster_path": "/q61qEyssk2ku3okWICKArlAdhBn.jpg",
+      "release_date": "2021-07-28",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.46,
+      "vote_count": 9567
+    },
+    {
+      "adult": false,
       "backdrop_path": "/5KGrBXvE0cYDwqfEaymvNBVspkJ.jpg",
       "genre_ids": [
         53
@@ -266,8 +307,29 @@
       "release_date": "2021-08-25",
       "softcore": false,
       "video": false,
-      "vote_average": 6.526,
-      "vote_count": 1175
+      "vote_average": 6.525,
+      "vote_count": 1176
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/rcEDPOOOUTLFxLLQJggfLffbofe.jpg",
+      "genre_ids": [
+        16,
+        28,
+        14
+      ],
+      "id": 810693,
+      "title": "Jujutsu Kaisen 0",
+      "original_language": "ja",
+      "original_title": "\u5287\u5834\u7248 \u546a\u8853\u5efb\u6226 0",
+      "overview": "Yuta Okkotsu is a nervous high school student who is suffering from a serious problem\u2014his childhood friend Rika has turned into a curse and won't leave him alone. Since Rika is no ordinary curse, his plight is noticed by Satoru Gojo, a teacher at Jujutsu High, a school where fledgling exorcists learn how to combat curses. Gojo convinces Yuta to enroll, but can he learn enough in time to confront the curse that haunts him?",
+      "popularity": 14.736,
+      "poster_path": "/23oJaeBh0FDk2mQ2P240PU9Xxfh.jpg",
+      "release_date": "2021-12-24",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.097,
+      "vote_count": 1738
     },
     {
       "adult": false,
@@ -288,70 +350,8 @@
       "release_date": "2021-10-13",
       "softcore": false,
       "video": false,
-      "vote_average": 7.568,
-      "vote_count": 10192
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/13Nz8EchKRdCgJcKdEoJAnpiVn2.jpg",
-      "genre_ids": [
-        28,
-        12,
-        14
-      ],
-      "id": 791373,
-      "title": "Zack Snyder's Justice League",
-      "original_language": "en",
-      "original_title": "Zack Snyder's Justice League",
-      "overview": "Determined to ensure Superman's ultimate sacrifice was not in vain, Bruce Wayne aligns forces with Diana Prince with plans to recruit a team of metahumans to protect the world from an approaching threat of catastrophic proportions.",
-      "popularity": 16.0946,
-      "poster_path": "/tnAuB8q5vv7Ax9UAEje5Xi4BXik.jpg",
-      "release_date": "2021-03-18",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.09,
-      "vote_count": 10805
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/rcEDPOOOUTLFxLLQJggfLffbofe.jpg",
-      "genre_ids": [
-        16,
-        28,
-        14
-      ],
-      "id": 810693,
-      "title": "Jujutsu Kaisen 0",
-      "original_language": "ja",
-      "original_title": "\u5287\u5834\u7248 \u546a\u8853\u5efb\u6226 0",
-      "overview": "Yuta Okkotsu is a nervous high school student who is suffering from a serious problem\u2014his childhood friend Rika has turned into a curse and won't leave him alone. Since Rika is no ordinary curse, his plight is noticed by Satoru Gojo, a teacher at Jujutsu High, a school where fledgling exorcists learn how to combat curses. Gojo convinces Yuta to enroll, but can he learn enough in time to confront the curse that haunts him?",
-      "popularity": 14.736,
-      "poster_path": "/23oJaeBh0FDk2mQ2P240PU9Xxfh.jpg",
-      "release_date": "2021-12-24",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.098,
-      "vote_count": 1736
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/61MrK5U4w4MVL1vfwoG12zYPJ8B.jpg",
-      "genre_ids": [
-        28,
-        53
-      ],
-      "id": 615457,
-      "title": "Nobody",
-      "original_language": "en",
-      "original_title": "Nobody",
-      "overview": "Hutch Mansell, a suburban dad, overlooked husband, nothing neighbor \u2014 a \"nobody.\" When two thieves break into his home one night, Hutch's unknown long-simmering rage is ignited and propels him on a brutal path that will uncover dark secrets he fought to leave behind.",
-      "popularity": 15.2046,
-      "poster_path": "/oBgWY00bEFeZ9N25wWVyuQddbAo.jpg",
-      "release_date": "2021-03-18",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.878,
-      "vote_count": 8326
+      "vote_average": 7.569,
+      "vote_count": 10195
     },
     {
       "adult": false,
@@ -372,29 +372,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.45,
-      "vote_count": 9802
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/ztiFxuG0gC6wQ8y7JZFYbCQyN4Y.jpg",
-      "genre_ids": [
-        16,
-        35,
-        10751,
-        10402
-      ],
-      "id": 438695,
-      "title": "Sing 2",
-      "original_language": "en",
-      "original_title": "Sing 2",
-      "overview": "Buster and his new cast now have their sights set on debuting a new show at the Crystal Tower Theater in glamorous Redshore City. But with no connections, he and his singers must sneak into the Crystal Entertainment offices, run by the ruthless wolf mogul Jimmy Crystal, where the gang pitches the ridiculous idea of casting the lion rock legend Clay Calloway in their show. Buster must embark on a quest to find the now-isolated Clay and persuade him to return to the stage.",
-      "popularity": 12.3781,
-      "poster_path": "/aWeKITRFbbwY8txG5uCj4rMCfSP.jpg",
-      "release_date": "2021-12-01",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.833,
-      "vote_count": 4762
+      "vote_count": 9803
     },
     {
       "adult": false,
@@ -416,6 +394,28 @@
       "video": false,
       "vote_average": 7.536,
       "vote_count": 10621
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/ztiFxuG0gC6wQ8y7JZFYbCQyN4Y.jpg",
+      "genre_ids": [
+        16,
+        35,
+        10751,
+        10402
+      ],
+      "id": 438695,
+      "title": "Sing 2",
+      "original_language": "en",
+      "original_title": "Sing 2",
+      "overview": "Buster and his new cast now have their sights set on debuting a new show at the Crystal Tower Theater in glamorous Redshore City. But with no connections, he and his singers must sneak into the Crystal Entertainment offices, run by the ruthless wolf mogul Jimmy Crystal, where the gang pitches the ridiculous idea of casting the lion rock legend Clay Calloway in their show. Buster must embark on a quest to find the now-isolated Clay and persuade him to return to the stage.",
+      "popularity": 12.3781,
+      "poster_path": "/aWeKITRFbbwY8txG5uCj4rMCfSP.jpg",
+      "release_date": "2021-12-01",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.834,
+      "vote_count": 4763
     }
   ],
   "total_pages": 13,

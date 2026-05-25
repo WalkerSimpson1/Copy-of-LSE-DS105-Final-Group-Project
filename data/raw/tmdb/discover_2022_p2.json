@@ -3,26 +3,23 @@
   "results": [
     {
       "adult": false,
-      "backdrop_path": "/qBLEWvJNVsehJkEJqIigPsWyBse.jpg",
+      "backdrop_path": "/u3MWQCdHyCK7IADtat4sVmBXd9U.jpg",
       "genre_ids": [
-        16,
-        35,
-        10751,
-        12,
-        14
+        99,
+        10402
       ],
-      "id": 585083,
-      "title": "Hotel Transylvania: Transformania",
+      "id": 1022256,
+      "title": "Selena Gomez: My Mind & Me",
       "original_language": "en",
-      "original_title": "Hotel Transylvania: Transformania",
-      "overview": "When Van Helsing's mysterious invention, the \"Monsterfication Ray,\" goes haywire, Drac and his monster pals are all transformed into humans, and Johnny becomes a monster. In their new mismatched bodies, Drac and Johnny must team up and race across the globe to find a cure before it's too late, and before they drive each other crazy.",
-      "popularity": 9.1994,
-      "poster_path": "/teCy1egGQa0y8ULJvlrDHQKnxBL.jpg",
-      "release_date": "2022-01-31",
+      "original_title": "Selena Gomez: My Mind & Me",
+      "overview": "After years in the limelight, Selena Gomez achieves unimaginable stardom. But just as she reaches a new peak, an unexpected turn pulls her into darkness. This uniquely raw and intimate documentary spans her six-year journey into a new light.",
+      "popularity": 12.0013,
+      "poster_path": "/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+      "release_date": "2022-11-04",
       "softcore": false,
       "video": false,
-      "vote_average": 7.037,
-      "vote_count": 3017
+      "vote_average": 8.496,
+      "vote_count": 592
     },
     {
       "adult": false,
@@ -46,24 +43,25 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
+      "backdrop_path": "/7ZP8HtgOIDaBs12krXgUIygqEsy.jpg",
       "genre_ids": [
+        878,
         28,
-        35,
-        53
+        14,
+        12
       ],
-      "id": 718930,
-      "title": "Bullet Train",
-      "original_language": "en",
-      "original_title": "Bullet Train",
-      "overview": "Unlucky assassin Ladybug is determined to do his job peacefully after one too many gigs gone off the rails. Fate, however, may have other plans, as Ladybug's latest mission puts him on a collision course with lethal adversaries from around the globe\u2014all with connected, yet conflicting, objectives\u2014on the world's fastest train.",
-      "popularity": 12.119,
-      "poster_path": "/j8szC8OgrejDQjjMKSVXyaAjw3V.jpg",
-      "release_date": "2022-08-03",
+      "id": 601796,
+      "title": "Alienoid",
+      "original_language": "ko",
+      "original_title": "\uc678\uacc4+\uc778 1\ubd80",
+      "overview": "Gurus in the late Goryeo dynasty try to obtain a fabled, holy sword, and humans in 2022 hunt down an alien prisoner that is locked in a human's body. The two parties cross paths when a time-traveling portal opens up.",
+      "popularity": 11.7377,
+      "poster_path": "/8QVDXDiOGHRcAD4oM6MXjE0osSj.jpg",
+      "release_date": "2022-07-20",
       "softcore": false,
       "video": false,
-      "vote_average": 7.412,
-      "vote_count": 7507
+      "vote_average": 6.774,
+      "vote_count": 522
     },
     {
       "adult": false,
@@ -110,46 +108,24 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/37y53Jt8K6MvN6s4zJVFa61luO2.jpg",
-      "genre_ids": [
-        10749,
-        18
-      ],
-      "id": 851644,
-      "title": "20th Century Girl",
-      "original_language": "ko",
-      "original_title": "20\uc138\uae30 \uc18c\ub140",
-      "overview": "In 1999, a teen girl keeps close tabs on a boy in school on behalf of her deeply smitten best friend \u2013 then she gets swept up in a love story of her own.",
-      "popularity": 11.2318,
-      "poster_path": "/od22ftNnyag0TTxcnJhlsu3aLoU.jpg",
-      "release_date": "2022-10-06",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.152,
-      "vote_count": 813
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/oXx1QZzeF5V3HMQ11q6WCkA2pQh.jpg",
+      "backdrop_path": "/pBdQ4iorzRV2G38mdS6rzrmUfMA.jpg",
       "genre_ids": [
         28,
-        16,
-        35,
-        80,
-        10751
+        10752,
+        53
       ],
-      "id": 629542,
-      "title": "The Bad Guys",
-      "original_language": "en",
-      "original_title": "The Bad Guys",
-      "overview": "When the Bad Guys, a crew of criminal animals, are finally caught after years of heists and being the world\u2019s most-wanted villains, Mr. Wolf brokers a deal to save them all from prison.",
-      "popularity": 9.9954,
-      "poster_path": "/7qop80YfuO0BwJa1uXk1DXUUEwv.jpg",
-      "release_date": "2022-03-17",
+      "id": 840326,
+      "title": "Sisu",
+      "original_language": "fi",
+      "original_title": "Sisu",
+      "overview": "When an ex-soldier who discovers gold in the Lapland wilderness tries to take the loot into the city, German soldiers led by a brutal SS officer battle him.",
+      "popularity": 11.3555,
+      "poster_path": "/xgb30M1wL4nibyFvlHh3w4XlDYq.jpg",
+      "release_date": "2022-09-09",
       "softcore": false,
       "video": false,
-      "vote_average": 7.531,
-      "vote_count": 2551
+      "vote_average": 7.407,
+      "vote_count": 2822
     },
     {
       "adult": false,
@@ -174,67 +150,43 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/pBdQ4iorzRV2G38mdS6rzrmUfMA.jpg",
+      "backdrop_path": "/37y53Jt8K6MvN6s4zJVFa61luO2.jpg",
       "genre_ids": [
-        28,
-        10752,
-        53
-      ],
-      "id": 840326,
-      "title": "Sisu",
-      "original_language": "fi",
-      "original_title": "Sisu",
-      "overview": "When an ex-soldier who discovers gold in the Lapland wilderness tries to take the loot into the city, German soldiers led by a brutal SS officer battle him.",
-      "popularity": 11.3555,
-      "poster_path": "/xgb30M1wL4nibyFvlHh3w4XlDYq.jpg",
-      "release_date": "2022-09-09",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.407,
-      "vote_count": 2821
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/i0Y0wP8H6SRgjr6QmuwbtQbS24D.jpg",
-      "genre_ids": [
-        28,
-        12,
+        10749,
         18
       ],
-      "id": 579974,
-      "title": "RRR",
-      "original_language": "te",
-      "original_title": "\u0c30\u0c4c\u0c26\u0c4d\u0c30\u0c02 \u0c30\u0c23\u0c02 \u0c30\u0c41\u0c27\u0c3f\u0c30\u0c02",
-      "overview": "A fictional history of two legendary revolutionaries' journey away from home before they began fighting for their country in the 1920s.",
-      "popularity": 9.2597,
-      "poster_path": "/u0XUBNQWlOvrh0Gd97ARGpIkL0.jpg",
-      "release_date": "2022-03-24",
+      "id": 851644,
+      "title": "20th Century Girl",
+      "original_language": "ko",
+      "original_title": "20\uc138\uae30 \uc18c\ub140",
+      "overview": "In 1999, a teen girl keeps close tabs on a boy in school on behalf of her deeply smitten best friend \u2013 then she gets swept up in a love story of her own.",
+      "popularity": 11.2318,
+      "poster_path": "/od22ftNnyag0TTxcnJhlsu3aLoU.jpg",
+      "release_date": "2022-10-06",
       "softcore": false,
       "video": false,
-      "vote_average": 7.711,
-      "vote_count": 1593
+      "vote_average": 8.152,
+      "vote_count": 813
     },
     {
       "adult": false,
-      "backdrop_path": "/4tdV5AeojEdbvn6VpeQrbuDlmzs.jpg",
+      "backdrop_path": "/yRutvYkM3OP8N9oqqfjSK1VC7fs.jpg",
       "genre_ids": [
-        16,
-        18,
-        12,
-        14
+        27,
+        878
       ],
-      "id": 916224,
-      "title": "Suzume",
-      "original_language": "ja",
-      "original_title": "\u3059\u305a\u3081\u306e\u6238\u7de0\u307e\u308a",
-      "overview": "Suzume, 17, lost her mother as a little girl. On her way to school, she meets a mysterious young man. But her curiosity unleashes a calamity that endangers the entire population of Japan, and so Suzume embarks on a journey to set things right.",
-      "popularity": 9.6508,
-      "poster_path": "/yStW1TXF5s7Tbtu9KjIZEaWl6HL.jpg",
-      "release_date": "2022-11-11",
+      "id": 762504,
+      "title": "Nope",
+      "original_language": "en",
+      "original_title": "Nope",
+      "overview": "Residents in a lonely gulch of inland California bear witness to an uncanny, chilling discovery.",
+      "popularity": 10.8671,
+      "poster_path": "/AcKVlWaNVVVFQwro3nLXqPljcYA.jpg",
+      "release_date": "2022-07-20",
       "softcore": false,
       "video": false,
-      "vote_average": 7.9,
-      "vote_count": 1733
+      "vote_average": 6.823,
+      "vote_count": 4871
     },
     {
       "adult": false,
@@ -254,125 +206,30 @@
       "softcore": false,
       "video": false,
       "vote_average": 6.686,
-      "vote_count": 3860
+      "vote_count": 3861
     },
     {
       "adult": false,
-      "backdrop_path": "/AfvIjhDu9p64jKcmohS4hsPG95Q.jpg",
+      "backdrop_path": "/oXx1QZzeF5V3HMQ11q6WCkA2pQh.jpg",
       "genre_ids": [
-        27,
-        53
-      ],
-      "id": 756999,
-      "title": "The Black Phone",
-      "original_language": "en",
-      "original_title": "The Black Phone",
-      "overview": "Finney Blake, a shy but clever 13-year-old boy, is abducted by a sadistic killer and trapped in a soundproof basement where screaming is of little use. When a disconnected phone on the wall begins to ring, Finney discovers that he can hear the voices of the killer\u2019s previous victims. And they are dead set on making sure that what happened to them doesn\u2019t happen to Finney.",
-      "popularity": 9.7846,
-      "poster_path": "/p9ZUzCyy9wRTDuuQexkQ78R2BgF.jpg",
-      "release_date": "2022-06-16",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.522,
-      "vote_count": 5822
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/4QJtcL4D3abqdX6Snrk8ciRkroa.jpg",
-      "genre_ids": [
-        27
-      ],
-      "id": 663712,
-      "title": "Terrifier 2",
-      "original_language": "en",
-      "original_title": "Terrifier 2",
-      "overview": "A year after the Miles County massacre, Art the Clown is resurrected by a sinister entity. Art returns home, where he must hunt down and destroy teenage Sienna and her younger brother Jonathan on Halloween. As the body count rises, the siblings fight to stay alive while uncovering the true nature of Art's evil intent.",
-      "popularity": 8.8666,
-      "poster_path": "/qEAlwXbYk6IHA4ztoS2XFFaa7Xo.jpg",
-      "release_date": "2022-10-06",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.667,
-      "vote_count": 2484
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/zGLHX92Gk96O1DJvLil7ObJTbaL.jpg",
-      "genre_ids": [
-        14,
-        12
-      ],
-      "id": 338953,
-      "title": "Fantastic Beasts: The Secrets of Dumbledore",
-      "original_language": "en",
-      "original_title": "Fantastic Beasts: The Secrets of Dumbledore",
-      "overview": "Professor Albus Dumbledore knows the powerful, dark wizard Gellert Grindelwald is moving to seize control of the wizarding world. Unable to stop him alone, he entrusts magizoologist Newt Scamander to lead an intrepid team of wizards and witches. They soon encounter an array of old and new beasts as they clash with Grindelwald's growing legion of followers.",
-      "popularity": 9.3288,
-      "poster_path": "/3c5GNLB4yRSLBby0trHoA1DSQxQ.jpg",
-      "release_date": "2022-04-06",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.627,
-      "vote_count": 5080
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/4vSBj7BYsyuKCx96EJzGyp20WfY.jpg",
-      "genre_ids": [
+        28,
+        16,
         35,
-        27
+        80,
+        10751
       ],
-      "id": 593643,
-      "title": "The Menu",
+      "id": 629542,
+      "title": "The Bad Guys",
       "original_language": "en",
-      "original_title": "The Menu",
-      "overview": "A young couple travels to a remote island to eat at an exclusive restaurant where the chef has prepared a lavish menu, with some shocking surprises.",
-      "popularity": 9.7182,
-      "poster_path": "/fPtUgMcLIboqlTlPrq0bQpKK8eq.jpg",
-      "release_date": "2022-11-17",
+      "original_title": "The Bad Guys",
+      "overview": "When the Bad Guys, a crew of criminal animals, are finally caught after years of heists and being the world\u2019s most-wanted villains, Mr. Wolf brokers a deal to save them all from prison.",
+      "popularity": 9.9954,
+      "poster_path": "/7qop80YfuO0BwJa1uXk1DXUUEwv.jpg",
+      "release_date": "2022-03-17",
       "softcore": false,
       "video": false,
-      "vote_average": 7.173,
-      "vote_count": 6181
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/yRutvYkM3OP8N9oqqfjSK1VC7fs.jpg",
-      "genre_ids": [
-        27,
-        878
-      ],
-      "id": 762504,
-      "title": "Nope",
-      "original_language": "en",
-      "original_title": "Nope",
-      "overview": "Residents in a lonely gulch of inland California bear witness to an uncanny, chilling discovery.",
-      "popularity": 10.8671,
-      "poster_path": "/AcKVlWaNVVVFQwro3nLXqPljcYA.jpg",
-      "release_date": "2022-07-20",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.824,
-      "vote_count": 4869
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/46FRuCeAn6TrS4F1P4F9zhyCpyo.jpg",
-      "genre_ids": [
-        18
-      ],
-      "id": 785084,
-      "title": "The Whale",
-      "original_language": "en",
-      "original_title": "The Whale",
-      "overview": "A reclusive English teacher suffering from severe obesity attempts to reconnect with his estranged teenage daughter for one last chance at redemption.",
-      "popularity": 8.2263,
-      "poster_path": "/jQ0gylJMxWSL490sy0RrPj1Lj7e.jpg",
-      "release_date": "2022-12-09",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.771,
-      "vote_count": 4668
+      "vote_average": 7.532,
+      "vote_count": 2552
     },
     {
       "adult": false,
@@ -399,6 +256,132 @@
     },
     {
       "adult": false,
+      "backdrop_path": "/AfvIjhDu9p64jKcmohS4hsPG95Q.jpg",
+      "genre_ids": [
+        27,
+        53
+      ],
+      "id": 756999,
+      "title": "The Black Phone",
+      "original_language": "en",
+      "original_title": "The Black Phone",
+      "overview": "Finney Blake, a shy but clever 13-year-old boy, is abducted by a sadistic killer and trapped in a soundproof basement where screaming is of little use. When a disconnected phone on the wall begins to ring, Finney discovers that he can hear the voices of the killer\u2019s previous victims. And they are dead set on making sure that what happened to them doesn\u2019t happen to Finney.",
+      "popularity": 9.7846,
+      "poster_path": "/p9ZUzCyy9wRTDuuQexkQ78R2BgF.jpg",
+      "release_date": "2022-06-16",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.522,
+      "vote_count": 5824
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/4vSBj7BYsyuKCx96EJzGyp20WfY.jpg",
+      "genre_ids": [
+        35,
+        27
+      ],
+      "id": 593643,
+      "title": "The Menu",
+      "original_language": "en",
+      "original_title": "The Menu",
+      "overview": "A young couple travels to a remote island to eat at an exclusive restaurant where the chef has prepared a lavish menu, with some shocking surprises.",
+      "popularity": 9.7182,
+      "poster_path": "/fPtUgMcLIboqlTlPrq0bQpKK8eq.jpg",
+      "release_date": "2022-11-17",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.173,
+      "vote_count": 6182
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/4tdV5AeojEdbvn6VpeQrbuDlmzs.jpg",
+      "genre_ids": [
+        16,
+        18,
+        12,
+        14
+      ],
+      "id": 916224,
+      "title": "Suzume",
+      "original_language": "ja",
+      "original_title": "\u3059\u305a\u3081\u306e\u6238\u7de0\u307e\u308a",
+      "overview": "Suzume, 17, lost her mother as a little girl. On her way to school, she meets a mysterious young man. But her curiosity unleashes a calamity that endangers the entire population of Japan, and so Suzume embarks on a journey to set things right.",
+      "popularity": 9.6508,
+      "poster_path": "/yStW1TXF5s7Tbtu9KjIZEaWl6HL.jpg",
+      "release_date": "2022-11-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.9,
+      "vote_count": 1733
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/zGLHX92Gk96O1DJvLil7ObJTbaL.jpg",
+      "genre_ids": [
+        14,
+        12
+      ],
+      "id": 338953,
+      "title": "Fantastic Beasts: The Secrets of Dumbledore",
+      "original_language": "en",
+      "original_title": "Fantastic Beasts: The Secrets of Dumbledore",
+      "overview": "Professor Albus Dumbledore knows the powerful, dark wizard Gellert Grindelwald is moving to seize control of the wizarding world. Unable to stop him alone, he entrusts magizoologist Newt Scamander to lead an intrepid team of wizards and witches. They soon encounter an array of old and new beasts as they clash with Grindelwald's growing legion of followers.",
+      "popularity": 9.3288,
+      "poster_path": "/3c5GNLB4yRSLBby0trHoA1DSQxQ.jpg",
+      "release_date": "2022-04-06",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.627,
+      "vote_count": 5080
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/i0Y0wP8H6SRgjr6QmuwbtQbS24D.jpg",
+      "genre_ids": [
+        28,
+        12,
+        18
+      ],
+      "id": 579974,
+      "title": "RRR",
+      "original_language": "te",
+      "original_title": "\u0c30\u0c4c\u0c26\u0c4d\u0c30\u0c02 \u0c30\u0c23\u0c02 \u0c30\u0c41\u0c27\u0c3f\u0c30\u0c02",
+      "overview": "A fictional history of two legendary revolutionaries' journey away from home before they began fighting for their country in the 1920s.",
+      "popularity": 9.2597,
+      "poster_path": "/u0XUBNQWlOvrh0Gd97ARGpIkL0.jpg",
+      "release_date": "2022-03-24",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.7,
+      "vote_count": 1593
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/qBLEWvJNVsehJkEJqIigPsWyBse.jpg",
+      "genre_ids": [
+        16,
+        35,
+        10751,
+        12,
+        14
+      ],
+      "id": 585083,
+      "title": "Hotel Transylvania: Transformania",
+      "original_language": "en",
+      "original_title": "Hotel Transylvania: Transformania",
+      "overview": "When Van Helsing's mysterious invention, the \"Monsterfication Ray,\" goes haywire, Drac and his monster pals are all transformed into humans, and Johnny becomes a monster. In their new mismatched bodies, Drac and Johnny must team up and race across the globe to find a cure before it's too late, and before they drive each other crazy.",
+      "popularity": 9.1994,
+      "poster_path": "/teCy1egGQa0y8ULJvlrDHQKnxBL.jpg",
+      "release_date": "2022-01-31",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.037,
+      "vote_count": 3017
+    },
+    {
+      "adult": false,
       "backdrop_path": "/27Mj3rFYP3xqFy7lnz17vEd8Ms.jpg",
       "genre_ids": [
         28,
@@ -414,8 +397,27 @@
       "release_date": "2022-07-13",
       "softcore": false,
       "video": false,
-      "vote_average": 6.9,
-      "vote_count": 4218
+      "vote_average": 6.899,
+      "vote_count": 4219
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/4QJtcL4D3abqdX6Snrk8ciRkroa.jpg",
+      "genre_ids": [
+        27
+      ],
+      "id": 663712,
+      "title": "Terrifier 2",
+      "original_language": "en",
+      "original_title": "Terrifier 2",
+      "overview": "A year after the Miles County massacre, Art the Clown is resurrected by a sinister entity. Art returns home, where he must hunt down and destroy teenage Sienna and her younger brother Jonathan on Halloween. As the body count rises, the siblings fight to stay alive while uncovering the true nature of Art's evil intent.",
+      "popularity": 8.8666,
+      "poster_path": "/qEAlwXbYk6IHA4ztoS2XFFaa7Xo.jpg",
+      "release_date": "2022-10-06",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.667,
+      "vote_count": 2484
     }
   ],
   "total_pages": 11,

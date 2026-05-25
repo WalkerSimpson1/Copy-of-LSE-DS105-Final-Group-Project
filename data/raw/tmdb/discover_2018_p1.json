@@ -20,7 +20,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 8.235,
-      "vote_count": 31969
+      "vote_count": 31973
     },
     {
       "adult": false,
@@ -62,7 +62,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 8.393,
-      "vote_count": 17204
+      "vote_count": 17205
     },
     {
       "adult": false,
@@ -83,49 +83,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.363,
-      "vote_count": 23468
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/5a7lMDn3nAj2ByO0X1fg6BhUphR.jpg",
-      "genre_ids": [
-        12,
-        28,
-        878
-      ],
-      "id": 333339,
-      "title": "Ready Player One",
-      "original_language": "en",
-      "original_title": "Ready Player One",
-      "overview": "When the creator of a popular video game system dies, a virtual contest is created to compete for his fortune.",
-      "popularity": 14.8268,
-      "poster_path": "/pU1ULUq8D3iRxl1fdX2lZIzdHuI.jpg",
-      "release_date": "2018-03-28",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.585,
-      "vote_count": 16889
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/gJbTXKNTL6O7r7PzF6ZRkJGBlPp.jpg",
-      "genre_ids": [
-        27,
-        9648,
-        53
-      ],
-      "id": 493922,
-      "title": "Hereditary",
-      "original_language": "en",
-      "original_title": "Hereditary",
-      "overview": "Following the death of the Leigh family matriarch, Annie and her children uncover disturbing secrets about their heritage. Their daily lives are not only impacted, but they also become entangled in a chilling fate from which they cannot escape, driving them to the brink of madness.",
-      "popularity": 15.0892,
-      "poster_path": "/hjlZSXM86wJrfCv5VKfR5DI2VeU.jpg",
-      "release_date": "2018-06-07",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.291,
-      "vote_count": 8562
+      "vote_count": 23469
     },
     {
       "adult": false,
@@ -150,84 +108,45 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/nHRUtBwFNnNN70vcQ7lAsjc2T6S.jpg",
+      "backdrop_path": "/gJbTXKNTL6O7r7PzF6ZRkJGBlPp.jpg",
       "genre_ids": [
         27,
-        18,
+        9648,
+        53
+      ],
+      "id": 493922,
+      "title": "Hereditary",
+      "original_language": "en",
+      "original_title": "Hereditary",
+      "overview": "Following the death of the Leigh family matriarch, Annie and her children uncover disturbing secrets about their heritage. Their daily lives are not only impacted, but they also become entangled in a chilling fate from which they cannot escape, driving them to the brink of madness.",
+      "popularity": 15.0892,
+      "poster_path": "/hjlZSXM86wJrfCv5VKfR5DI2VeU.jpg",
+      "release_date": "2018-06-07",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.291,
+      "vote_count": 8563
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/5a7lMDn3nAj2ByO0X1fg6BhUphR.jpg",
+      "genre_ids": [
+        12,
+        28,
         878
       ],
-      "id": 447332,
-      "title": "A Quiet Place",
+      "id": 333339,
+      "title": "Ready Player One",
       "original_language": "en",
-      "original_title": "A Quiet Place",
-      "overview": "A family is forced to live in silence while hiding from creatures that hunt by sound.",
-      "popularity": 12.9532,
-      "poster_path": "/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
-      "release_date": "2018-04-03",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.4,
-      "vote_count": 15322
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/cMnVmutb5mVgIBeiMOncAbwNjvG.jpg",
-      "genre_ids": [
-        27
-      ],
-      "id": 439079,
-      "title": "The Nun",
-      "original_language": "en",
-      "original_title": "The Nun",
-      "overview": "A priest with a dark past and a novice nearing her final vows are sent by the Vatican to Romania to investigate a nun's death and face a demonic force.",
-      "popularity": 12.4881,
-      "poster_path": "/sFC1ElvoKGdHJIWRpNB3xWJ9lJA.jpg",
-      "release_date": "2018-09-05",
-      "softcore": false,
-      "video": false,
-      "vote_average": 5.905,
-      "vote_count": 7163
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/5En0fmDagt3Pk8d7P3uTwfeQceg.jpg",
-      "genre_ids": [
-        18,
-        35,
-        36
-      ],
-      "id": 490132,
-      "title": "Green Book",
-      "original_language": "en",
-      "original_title": "Green Book",
-      "overview": "Tony Lip, a bouncer in 1962, is hired to drive pianist Don Shirley on a tour through the Deep South in the days when African Americans, forced to find alternate accommodations and services due to segregation laws below the Mason-Dixon Line, relied on a guide called The Negro Motorist Green Book.",
-      "popularity": 12.0042,
-      "poster_path": "/7BsvSuDQuoqhWmU2fL7W2GOcZHU.jpg",
-      "release_date": "2018-11-16",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.224,
-      "vote_count": 12845
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/x1j5VVU4ypEx1hM0PDYGwCJvwtS.jpg",
-      "genre_ids": [
-        27,
-        9648
-      ],
-      "id": 508642,
-      "title": "Gonjiam: Haunted Asylum",
-      "original_language": "ko",
-      "original_title": "\uace4\uc9c0\uc554",
-      "overview": "The crew of a horror web series travels to an abandoned asylum for a live broadcast, but they encounter much more than expected as they move deeper inside the nightmarish old building.",
-      "popularity": 12.0035,
-      "poster_path": "/fNqlsmu2tiI1bXcpU31yjHPkiJz.jpg",
+      "original_title": "Ready Player One",
+      "overview": "When the creator of a popular video game system dies, a virtual contest is created to compete for his fortune.",
+      "popularity": 14.8268,
+      "poster_path": "/pU1ULUq8D3iRxl1fdX2lZIzdHuI.jpg",
       "release_date": "2018-03-28",
       "softcore": false,
       "video": false,
-      "vote_average": 7.28,
-      "vote_count": 922
+      "vote_average": 7.586,
+      "vote_count": 16895
     },
     {
       "adult": false,
@@ -252,44 +171,24 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/6WA9stUMbIkEPxn3D5SWlA8FIi7.jpg",
+      "backdrop_path": "/nHRUtBwFNnNN70vcQ7lAsjc2T6S.jpg",
       "genre_ids": [
-        12,
-        878,
-        53
+        27,
+        18,
+        878
       ],
-      "id": 351286,
-      "title": "Jurassic World: Fallen Kingdom",
+      "id": 447332,
+      "title": "A Quiet Place",
       "original_language": "en",
-      "original_title": "Jurassic World: Fallen Kingdom",
-      "overview": "Three years after Jurassic World was destroyed, Isla Nublar now sits abandoned. When the island's dormant volcano begins roaring to life, Owen and Claire mount a campaign to rescue the remaining dinosaurs from this extinction-level event.",
-      "popularity": 12.21,
-      "poster_path": "/x2Us3jR6ToMJjbcPbLimYoxf6xr.jpg",
-      "release_date": "2018-06-06",
+      "original_title": "A Quiet Place",
+      "overview": "A family is forced to live in silence while hiding from creatures that hunt by sound.",
+      "popularity": 12.9532,
+      "poster_path": "/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
+      "release_date": "2018-04-03",
       "softcore": false,
       "video": false,
-      "vote_average": 6.531,
-      "vote_count": 12746
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/5jnoAA74Qwb5w6B9FMvnc20n6Ie.jpg",
-      "genre_ids": [
-        28,
-        12
-      ],
-      "id": 353081,
-      "title": "Mission: Impossible - Fallout",
-      "original_language": "en",
-      "original_title": "Mission: Impossible - Fallout",
-      "overview": "When an IMF mission ends badly, the world is faced with dire consequences. As Ethan Hunt takes it upon himself to fulfill his original briefing, the CIA begin to question his loyalty and his motives. The IMF team find themselves in a race against time, hunted by assassins while trying to prevent a global catastrophe.",
-      "popularity": 11.3427,
-      "poster_path": "/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
-      "release_date": "2018-07-25",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.449,
-      "vote_count": 9120
+      "vote_average": 7.4,
+      "vote_count": 15322
     },
     {
       "adult": false,
@@ -309,7 +208,88 @@
       "softcore": false,
       "video": false,
       "vote_average": 6.826,
-      "vote_count": 17213
+      "vote_count": 17215
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/cMnVmutb5mVgIBeiMOncAbwNjvG.jpg",
+      "genre_ids": [
+        27
+      ],
+      "id": 439079,
+      "title": "The Nun",
+      "original_language": "en",
+      "original_title": "The Nun",
+      "overview": "A priest with a dark past and a novice nearing her final vows are sent by the Vatican to Romania to investigate a nun's death and face a demonic force.",
+      "popularity": 12.4881,
+      "poster_path": "/sFC1ElvoKGdHJIWRpNB3xWJ9lJA.jpg",
+      "release_date": "2018-09-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.905,
+      "vote_count": 7163
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6WA9stUMbIkEPxn3D5SWlA8FIi7.jpg",
+      "genre_ids": [
+        12,
+        878,
+        53
+      ],
+      "id": 351286,
+      "title": "Jurassic World: Fallen Kingdom",
+      "original_language": "en",
+      "original_title": "Jurassic World: Fallen Kingdom",
+      "overview": "Three years after Jurassic World was destroyed, Isla Nublar now sits abandoned. When the island's dormant volcano begins roaring to life, Owen and Claire mount a campaign to rescue the remaining dinosaurs from this extinction-level event.",
+      "popularity": 12.21,
+      "poster_path": "/x2Us3jR6ToMJjbcPbLimYoxf6xr.jpg",
+      "release_date": "2018-06-06",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.531,
+      "vote_count": 12747
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/5En0fmDagt3Pk8d7P3uTwfeQceg.jpg",
+      "genre_ids": [
+        18,
+        35,
+        36
+      ],
+      "id": 490132,
+      "title": "Green Book",
+      "original_language": "en",
+      "original_title": "Green Book",
+      "overview": "Tony Lip, a bouncer in 1962, is hired to drive pianist Don Shirley on a tour through the Deep South in the days when African Americans, forced to find alternate accommodations and services due to segregation laws below the Mason-Dixon Line, relied on a guide called The Negro Motorist Green Book.",
+      "popularity": 12.0042,
+      "poster_path": "/7BsvSuDQuoqhWmU2fL7W2GOcZHU.jpg",
+      "release_date": "2018-11-16",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.224,
+      "vote_count": 12848
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/x1j5VVU4ypEx1hM0PDYGwCJvwtS.jpg",
+      "genre_ids": [
+        27,
+        9648
+      ],
+      "id": 508642,
+      "title": "Gonjiam: Haunted Asylum",
+      "original_language": "ko",
+      "original_title": "\uace4\uc9c0\uc554",
+      "overview": "The crew of a horror web series travels to an abandoned asylum for a live broadcast, but they encounter much more than expected as they move deeper inside the nightmarish old building.",
+      "popularity": 12.0035,
+      "poster_path": "/fNqlsmu2tiI1bXcpU31yjHPkiJz.jpg",
+      "release_date": "2018-03-28",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.28,
+      "vote_count": 922
     },
     {
       "adult": false,
@@ -329,30 +309,28 @@
       "release_date": "2018-07-04",
       "softcore": false,
       "video": false,
-      "vote_average": 6.9,
-      "vote_count": 14176
+      "vote_average": 6.903,
+      "vote_count": 14177
     },
     {
       "adult": false,
-      "backdrop_path": "/mabuNsGJgRuCTuGqjFkWe1xdu19.jpg",
+      "backdrop_path": "/5jnoAA74Qwb5w6B9FMvnc20n6Ie.jpg",
       "genre_ids": [
         28,
-        12,
-        16,
-        10751
+        12
       ],
-      "id": 260513,
-      "title": "Incredibles 2",
+      "id": 353081,
+      "title": "Mission: Impossible - Fallout",
       "original_language": "en",
-      "original_title": "Incredibles 2",
-      "overview": "Elastigirl springs into action to save the day, while Mr. Incredible faces his greatest challenge yet \u2013 taking care of the problems of his three children.",
-      "popularity": 10.7681,
-      "poster_path": "/9lFKBtaVIhP7E2Pk0IY1CwTKTMZ.jpg",
-      "release_date": "2018-06-14",
+      "original_title": "Mission: Impossible - Fallout",
+      "overview": "When an IMF mission ends badly, the world is faced with dire consequences. As Ethan Hunt takes it upon himself to fulfill his original briefing, the CIA begin to question his loyalty and his motives. The IMF team find themselves in a race against time, hunted by assassins while trying to prevent a global catastrophe.",
+      "popularity": 11.3427,
+      "poster_path": "/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
+      "release_date": "2018-07-25",
       "softcore": false,
       "video": false,
-      "vote_average": 7.451,
-      "vote_count": 13661
+      "vote_average": 7.449,
+      "vote_count": 9121
     },
     {
       "adult": false,
@@ -377,44 +355,66 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/f8ng3EDMLkuTMupe4TjgiJS1r0S.jpg",
-      "genre_ids": [
-        28,
-        878
-      ],
-      "id": 530254,
-      "title": "The Witch: Part 1. The Subversion",
-      "original_language": "ko",
-      "original_title": "\ub9c8\ub140",
-      "overview": "Ja-yoon is a high school student who struggles with memory loss after she endured some unknown trauma during her childhood. While trying to uncover the truth, she is unwittingly dragged into a world of crime and finds herself on a journey that will awaken many secrets hidden deep within.",
-      "popularity": 9.8087,
-      "poster_path": "/4i2wo2ja5g2PmUxWa1a2eYIboZf.jpg",
-      "release_date": "2018-06-27",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.917,
-      "vote_count": 738
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/9QusGjxcYvfPD1THg6oW3RLeNn7.jpg",
+      "backdrop_path": "/mabuNsGJgRuCTuGqjFkWe1xdu19.jpg",
       "genre_ids": [
         28,
         12,
-        14
+        16,
+        10751
       ],
-      "id": 297802,
-      "title": "Aquaman",
+      "id": 260513,
+      "title": "Incredibles 2",
       "original_language": "en",
-      "original_title": "Aquaman",
-      "overview": "Half-human, half-Atlantean Arthur Curry is taken on the journey of his lifetime to discover if he is worth of being a king.",
-      "popularity": 10.0057,
-      "poster_path": "/ufl63EFcc5XpByEV2Ecdw6WJZAI.jpg",
-      "release_date": "2018-12-07",
+      "original_title": "Incredibles 2",
+      "overview": "Elastigirl springs into action to save the day, while Mr. Incredible faces his greatest challenge yet \u2013 taking care of the problems of his three children.",
+      "popularity": 10.7681,
+      "poster_path": "/9lFKBtaVIhP7E2Pk0IY1CwTKTMZ.jpg",
+      "release_date": "2018-06-14",
       "softcore": false,
       "video": false,
-      "vote_average": 6.867,
-      "vote_count": 14891
+      "vote_average": 7.451,
+      "vote_count": 13664
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/dcvbs8z0GEXslC1kCT77x19XDeR.jpg",
+      "genre_ids": [
+        10402,
+        18
+      ],
+      "id": 424694,
+      "title": "Bohemian Rhapsody",
+      "original_language": "en",
+      "original_title": "Bohemian Rhapsody",
+      "overview": "Singer Freddie Mercury, guitarist Brian May, drummer Roger Taylor and bass guitarist John Deacon take the music world by storm when they form the rock 'n' roll band Queen in 1970. Hit songs become instant classics. When Mercury's increasingly wild lifestyle starts to spiral out of control, Queen soon faces its greatest challenge yet \u2013 finding a way to keep the band together amid the success and excess.",
+      "popularity": 10.7325,
+      "poster_path": "/lHu1wtNaczFPGFDTrjCSzeLPTKN.jpg",
+      "release_date": "2018-10-24",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.957,
+      "vote_count": 17761
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/13VjjUeJ6mcDUB36XRu4YFpYNSm.jpg",
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "id": 400535,
+      "title": "Sicario: Day of the Soldado",
+      "original_language": "en",
+      "original_title": "Sicario: Day of the Soldado",
+      "overview": "Agent Matt Graver teams up with operative Alejandro Gillick to prevent Mexican drug cartels from smuggling terrorists across the United States border.",
+      "popularity": 10.067,
+      "poster_path": "/qcLYofEhNh51Sk1jUWjmKHLzkqw.jpg",
+      "release_date": "2018-06-27",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.941,
+      "vote_count": 4035
     }
   ],
   "total_pages": 17,

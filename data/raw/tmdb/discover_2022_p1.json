@@ -18,8 +18,8 @@
       "release_date": "2022-05-21",
       "softcore": false,
       "video": false,
-      "vote_average": 8.158,
-      "vote_count": 10950
+      "vote_average": 8.157,
+      "vote_count": 10954
     },
     {
       "adult": false,
@@ -59,8 +59,29 @@
       "release_date": "2022-03-01",
       "softcore": false,
       "video": false,
-      "vote_average": 7.7,
-      "vote_count": 11912
+      "vote_average": 7.661,
+      "vote_count": 11915
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/kJsPVzdyBrYHLomuNv5SJDXUQ2f.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "id": 76600,
+      "title": "Avatar: The Way of Water",
+      "original_language": "en",
+      "original_title": "Avatar: The Way of Water",
+      "overview": "Set more than a decade after the events of the first film, learn the story of the Sully family (Jake, Neytiri, and their kids), the trouble that follows them, the lengths they go to keep each other safe, the battles they fight to stay alive, and the tragedies they endure.",
+      "popularity": 24.6374,
+      "poster_path": "/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
+      "release_date": "2022-12-14",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.593,
+      "vote_count": 14110
     },
     {
       "adult": false,
@@ -84,27 +105,6 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/kJsPVzdyBrYHLomuNv5SJDXUQ2f.jpg",
-      "genre_ids": [
-        28,
-        12,
-        878
-      ],
-      "id": 76600,
-      "title": "Avatar: The Way of Water",
-      "original_language": "en",
-      "original_title": "Avatar: The Way of Water",
-      "overview": "Set more than a decade after the events of the first film, learn the story of the Sully family (Jake, Neytiri, and their kids), the trouble that follows them, the lengths they go to keep each other safe, the battles they fight to stay alive, and the tragedies they endure.",
-      "popularity": 24.6374,
-      "poster_path": "/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg",
-      "release_date": "2022-12-14",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.593,
-      "vote_count": 14108
-    },
-    {
-      "adult": false,
       "backdrop_path": "/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
       "genre_ids": [
         14,
@@ -121,8 +121,52 @@
       "release_date": "2022-05-04",
       "softcore": false,
       "video": false,
-      "vote_average": 7.228,
-      "vote_count": 10306
+      "vote_average": 7.229,
+      "vote_count": 10308
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/fOy2Jurz9k6RnJnMUMRDAgBwru2.jpg",
+      "genre_ids": [
+        16,
+        10751,
+        35,
+        14
+      ],
+      "id": 508947,
+      "title": "Turning Red",
+      "original_language": "en",
+      "original_title": "Turning Red",
+      "overview": "Thirteen-year-old Mei is experiencing the awkwardness of being a teenager with a twist \u2013 when she gets too excited, she transforms into a giant red panda.",
+      "popularity": 18.768,
+      "poster_path": "/qsdjk9oAKSQMWs0Vt5Pyfh6O4GZ.jpg",
+      "release_date": "2022-03-10",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.329,
+      "vote_count": 5830
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/jjXnYpRQMqzylAmYqKL7VFa3l9w.jpg",
+      "genre_ids": [
+        80,
+        18,
+        53,
+        9648
+      ],
+      "id": 799876,
+      "title": "The Outfit",
+      "original_language": "en",
+      "original_title": "The Outfit",
+      "overview": "Leonard is an English tailor who used to craft suits on London\u2019s world-famous Savile Row. After a personal tragedy, he\u2019s ended up in Chicago, operating a small tailor shop in a rough part of town where he makes beautiful clothes for the only people around who can afford them: a family of vicious gangsters.",
+      "popularity": 18.6617,
+      "poster_path": "/lZa5EB6PVJBT5mxhgZS5ftqdAm6.jpg",
+      "release_date": "2022-02-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.078,
+      "vote_count": 1351
     },
     {
       "adult": false,
@@ -149,28 +193,6 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/fOy2Jurz9k6RnJnMUMRDAgBwru2.jpg",
-      "genre_ids": [
-        16,
-        10751,
-        35,
-        14
-      ],
-      "id": 508947,
-      "title": "Turning Red",
-      "original_language": "en",
-      "original_title": "Turning Red",
-      "overview": "Thirteen-year-old Mei is experiencing the awkwardness of being a teenager with a twist \u2013 when she gets too excited, she transforms into a giant red panda.",
-      "popularity": 18.768,
-      "poster_path": "/qsdjk9oAKSQMWs0Vt5Pyfh6O4GZ.jpg",
-      "release_date": "2022-03-10",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.328,
-      "vote_count": 5829
-    },
-    {
-      "adult": false,
       "backdrop_path": "/hT3OqvzMqCQuJsUjZnQwA5NuxgK.jpg",
       "genre_ids": [
         53
@@ -186,7 +208,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.131,
-      "vote_count": 4578
+      "vote_count": 4579
     },
     {
       "adult": false,
@@ -207,7 +229,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.005,
-      "vote_count": 7454
+      "vote_count": 7455
     },
     {
       "adult": false,
@@ -228,7 +250,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.719,
-      "vote_count": 7932
+      "vote_count": 7933
     },
     {
       "adult": false,
@@ -253,49 +275,6 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/jjXnYpRQMqzylAmYqKL7VFa3l9w.jpg",
-      "genre_ids": [
-        80,
-        18,
-        53,
-        9648
-      ],
-      "id": 799876,
-      "title": "The Outfit",
-      "original_language": "en",
-      "original_title": "The Outfit",
-      "overview": "Leonard is an English tailor who used to craft suits on London\u2019s world-famous Savile Row. After a personal tragedy, he\u2019s ended up in Chicago, operating a small tailor shop in a rough part of town where he makes beautiful clothes for the only people around who can afford them: a family of vicious gangsters.",
-      "popularity": 18.6617,
-      "poster_path": "/lZa5EB6PVJBT5mxhgZS5ftqdAm6.jpg",
-      "release_date": "2022-02-25",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.078,
-      "vote_count": 1351
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/sNhzcUw5cg4JwICjnHZ5XhTKNrU.jpg",
-      "genre_ids": [
-        53,
-        28,
-        878
-      ],
-      "id": 766507,
-      "title": "Prey",
-      "original_language": "en",
-      "original_title": "Prey",
-      "overview": "When danger threatens her camp, the fierce and highly skilled Comanche warrior Naru sets out to protect her people. But the prey she stalks turns out to be a highly evolved alien predator with a technically advanced arsenal.",
-      "popularity": 12.9344,
-      "poster_path": "/2FKjLRt7oK1bRRIrxgWmthbBdFh.jpg",
-      "release_date": "2022-08-02",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.658,
-      "vote_count": 7710
-    },
-    {
-      "adult": false,
       "backdrop_path": "/jsoz1HlxczSuTx0mDl2h0lxy36l.jpg",
       "genre_ids": [
         14,
@@ -313,7 +292,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 6.369,
-      "vote_count": 8549
+      "vote_count": 8550
     },
     {
       "adult": false,
@@ -338,49 +317,6 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/lcITbesmy0IBO6TXTAgQHJE6Asx.jpg",
-      "genre_ids": [
-        18,
-        9648,
-        53
-      ],
-      "id": 619979,
-      "title": "Deep Water",
-      "original_language": "en",
-      "original_title": "Deep Water",
-      "overview": "A well-to-do husband who allows his wife to have affairs in order to avoid a divorce becomes a prime suspect in the disappearance of her lovers.",
-      "popularity": 12.2087,
-      "poster_path": "/6yRMyWwjuhKg6IU66uiZIGhaSc8.jpg",
-      "release_date": "2022-03-17",
-      "softcore": false,
-      "video": false,
-      "vote_average": 5.82,
-      "vote_count": 1639
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/xuLA0pii2IMJW2puT7EvJtgpg0H.jpg",
-      "genre_ids": [
-        28,
-        12,
-        10751,
-        35
-      ],
-      "id": 675353,
-      "title": "Sonic the Hedgehog 2",
-      "original_language": "en",
-      "original_title": "Sonic the Hedgehog 2",
-      "overview": "After settling in Green Hills, Sonic is eager to prove he has what it takes to be a true hero. His test comes when Dr. Robotnik returns, this time with a new partner, Knuckles, in search for an emerald that has the power to destroy civilizations. Sonic teams up with his own sidekick, Tails, and together they embark on a globe-trotting journey to find the emerald before it falls into the wrong hands.",
-      "popularity": 12.5817,
-      "poster_path": "/6DrHO1jr3qVrViUO6s6kFiAGM7.jpg",
-      "release_date": "2022-03-30",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.429,
-      "vote_count": 5863
-    },
-    {
-      "adult": false,
       "backdrop_path": "/4rsomWxlqnHt3muGYK06auhOib6.jpg",
       "genre_ids": [
         10749,
@@ -402,23 +338,88 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/u3MWQCdHyCK7IADtat4sVmBXd9U.jpg",
+      "backdrop_path": "/sNhzcUw5cg4JwICjnHZ5XhTKNrU.jpg",
       "genre_ids": [
-        99,
-        10402
+        53,
+        28,
+        878
       ],
-      "id": 1022256,
-      "title": "Selena Gomez: My Mind & Me",
+      "id": 766507,
+      "title": "Prey",
       "original_language": "en",
-      "original_title": "Selena Gomez: My Mind & Me",
-      "overview": "After years in the limelight, Selena Gomez achieves unimaginable stardom. But just as she reaches a new peak, an unexpected turn pulls her into darkness. This uniquely raw and intimate documentary spans her six-year journey into a new light.",
-      "popularity": 12.0013,
-      "poster_path": "/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
-      "release_date": "2022-11-04",
+      "original_title": "Prey",
+      "overview": "When danger threatens her camp, the fierce and highly skilled Comanche warrior Naru sets out to protect her people. But the prey she stalks turns out to be a highly evolved alien predator with a technically advanced arsenal.",
+      "popularity": 12.9344,
+      "poster_path": "/2FKjLRt7oK1bRRIrxgWmthbBdFh.jpg",
+      "release_date": "2022-08-02",
       "softcore": false,
       "video": false,
-      "vote_average": 8.496,
-      "vote_count": 592
+      "vote_average": 7.658,
+      "vote_count": 7711
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/xuLA0pii2IMJW2puT7EvJtgpg0H.jpg",
+      "genre_ids": [
+        28,
+        12,
+        10751,
+        35
+      ],
+      "id": 675353,
+      "title": "Sonic the Hedgehog 2",
+      "original_language": "en",
+      "original_title": "Sonic the Hedgehog 2",
+      "overview": "After settling in Green Hills, Sonic is eager to prove he has what it takes to be a true hero. His test comes when Dr. Robotnik returns, this time with a new partner, Knuckles, in search for an emerald that has the power to destroy civilizations. Sonic teams up with his own sidekick, Tails, and together they embark on a globe-trotting journey to find the emerald before it falls into the wrong hands.",
+      "popularity": 12.5817,
+      "poster_path": "/6DrHO1jr3qVrViUO6s6kFiAGM7.jpg",
+      "release_date": "2022-03-30",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.429,
+      "vote_count": 5864
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/lcITbesmy0IBO6TXTAgQHJE6Asx.jpg",
+      "genre_ids": [
+        18,
+        9648,
+        53
+      ],
+      "id": 619979,
+      "title": "Deep Water",
+      "original_language": "en",
+      "original_title": "Deep Water",
+      "overview": "A well-to-do husband who allows his wife to have affairs in order to avoid a divorce becomes a prime suspect in the disappearance of her lovers.",
+      "popularity": 12.2087,
+      "poster_path": "/6yRMyWwjuhKg6IU66uiZIGhaSc8.jpg",
+      "release_date": "2022-03-17",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.82,
+      "vote_count": 1639
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
+      "genre_ids": [
+        28,
+        35,
+        53
+      ],
+      "id": 718930,
+      "title": "Bullet Train",
+      "original_language": "en",
+      "original_title": "Bullet Train",
+      "overview": "Unlucky assassin Ladybug is determined to do his job peacefully after one too many gigs gone off the rails. Fate, however, may have other plans, as Ladybug's latest mission puts him on a collision course with lethal adversaries from around the globe\u2014all with connected, yet conflicting, objectives\u2014on the world's fastest train.",
+      "popularity": 12.119,
+      "poster_path": "/j8szC8OgrejDQjjMKSVXyaAjw3V.jpg",
+      "release_date": "2022-08-03",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.412,
+      "vote_count": 7507
     }
   ],
   "total_pages": 11,

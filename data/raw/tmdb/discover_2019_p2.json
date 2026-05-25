@@ -3,6 +3,27 @@
   "results": [
     {
       "adult": false,
+      "backdrop_path": "/pYgj8e2Y6RufnSyOA6OnzmxFXxZ.jpg",
+      "genre_ids": [
+        27,
+        18,
+        9648
+      ],
+      "id": 530385,
+      "title": "Midsommar",
+      "original_language": "en",
+      "original_title": "Midsommar",
+      "overview": "Several friends travel to Sweden to study as anthropologists a summer festival that is held every ninety years in the remote hometown of one of them. What begins as a dream vacation in a place where the sun never sets, gradually turns into a dark nightmare as the mysterious inhabitants invite them to participate in their disturbing festive activities.",
+      "popularity": 12.6825,
+      "poster_path": "/7LEI8ulZzO5gy9Ww2NVCrKmHeDZ.jpg",
+      "release_date": "2019-07-03",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.151,
+      "vote_count": 8059
+    },
+    {
+      "adult": false,
       "backdrop_path": "/qAzYK4YPSWDc7aa4R43LcwRIAyb.jpg",
       "genre_ids": [
         28,
@@ -19,112 +40,8 @@
       "release_date": "2019-03-06",
       "softcore": false,
       "video": false,
-      "vote_average": 6.8,
-      "vote_count": 16730
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/h3KN24PrOheHVYs9ypuOIdFBEpX.jpg",
-      "genre_ids": [
-        16,
-        10751,
-        12
-      ],
-      "id": 166428,
-      "title": "How to Train Your Dragon: The Hidden World",
-      "original_language": "en",
-      "original_title": "How to Train Your Dragon: The Hidden World",
-      "overview": "As Hiccup fulfills his dream of creating a peaceful dragon utopia, Toothless\u2019 discovery of an untamed, elusive mate draws the Night Fury away. When danger mounts at home and Hiccup\u2019s reign as village chief is tested, both dragon and rider must make impossible decisions to save their kind.",
-      "popularity": 10.8438,
-      "poster_path": "/xvx4Yhf0DVH8G4LzNISpMfFBDy2.jpg",
-      "release_date": "2019-01-03",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.751,
-      "vote_count": 7089
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/jJJQ1PPXUEchqyZ9YyWzgSNU39Z.jpg",
-      "genre_ids": [
-        28,
-        80,
-        53
-      ],
-      "id": 581528,
-      "title": "The Gangster, the Cop, the Devil",
-      "original_language": "ko",
-      "original_title": "\uc545\uc778\uc804",
-      "overview": "After barely surviving a brutal attack by a sadistic serial killer, crime boss Jang Dong-su is left humiliated. Determined to catch the killer known as K, he forms an uneasy alliance with Jung Tae-seok, a relentless and incorruptible detective who often disrupts his illegal business. However, while Jang Dong-su wants K dead, Jung Tae-suk is determined to bring him to justice. With a deal in place\u2014whoever finds K first will decide his fate\u2014the hunt begins, blurring the lines between crime and law.",
-      "popularity": 15.0959,
-      "poster_path": "/oHlM4abRm6BzrRcz9Nup1uidw9H.jpg",
-      "release_date": "2019-05-15",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.853,
-      "vote_count": 1459
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
-      "genre_ids": [
-        18,
-        28,
-        36
-      ],
-      "id": 359724,
-      "title": "Ford v Ferrari",
-      "original_language": "en",
-      "original_title": "Ford v Ferrari",
-      "overview": "American car designer Carroll Shelby and the British-born driver Ken Miles work together to battle corporate interference, the laws of physics, and their own personal demons to build a revolutionary race car for Ford Motor Company and take on the dominating race cars of Enzo Ferrari at the 24 Hours of Le Mans in France in 1966.",
-      "popularity": 10.415,
-      "poster_path": "/dR1Ju50iudrOh3YgfwkAU1g2HZe.jpg",
-      "release_date": "2019-11-13",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.006,
-      "vote_count": 8960
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/qgch2rFskIxDMgwrD5lWTaB4nBl.jpg",
-      "genre_ids": [
-        12,
-        35,
-        14
-      ],
-      "id": 512200,
-      "title": "Jumanji: The Next Level",
-      "original_language": "en",
-      "original_title": "Jumanji: The Next Level",
-      "overview": "As the gang return to Jumanji to rescue one of their own, they discover that nothing is as they expect. The players will have to brave parts unknown and unexplored in order to escape the world\u2019s most dangerous game.",
-      "popularity": 10.9676,
-      "poster_path": "/jyw8VKYEiM1UDzPB7NsisUgBeJ8.jpg",
-      "release_date": "2019-12-04",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.874,
-      "vote_count": 9348
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/foFq1RZWQIgFuCQ0nyYccywjFyX.jpg",
-      "genre_ids": [
-        18,
-        10749
-      ],
-      "id": 531428,
-      "title": "Portrait of a Lady on Fire",
-      "original_language": "fr",
-      "original_title": "Portrait de la jeune fille en feu",
-      "overview": "On an isolated island in Brittany at the end of the eighteenth century, a female painter is obliged to paint a wedding portrait of a young woman.",
-      "popularity": 10.7534,
-      "poster_path": "/2LquGwEhbg3soxSCs9VNyh5VJd9.jpg",
-      "release_date": "2019-09-06",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.095,
-      "vote_count": 2923
+      "vote_average": 6.782,
+      "vote_count": 16731
     },
     {
       "adult": false,
@@ -149,24 +66,86 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/skvI4rYFrKXS73BJxWGH54Omlvv.jpg",
+      "backdrop_path": "/qgch2rFskIxDMgwrD5lWTaB4nBl.jpg",
       "genre_ids": [
-        10751,
-        14,
-        12
+        12,
+        35,
+        14
       ],
-      "id": 420809,
-      "title": "Maleficent: Mistress of Evil",
+      "id": 512200,
+      "title": "Jumanji: The Next Level",
       "original_language": "en",
-      "original_title": "Maleficent: Mistress of Evil",
-      "overview": "Maleficent and her goddaughter Aurora begin to question the complex family ties that bind them as they are pulled in different directions by impending nuptials, unexpected allies, and dark new forces at play.",
-      "popularity": 9.7761,
-      "poster_path": "/vloNTScJ3w7jwNwtNGoG8DbTThv.jpg",
-      "release_date": "2019-10-16",
+      "original_title": "Jumanji: The Next Level",
+      "overview": "As the gang return to Jumanji to rescue one of their own, they discover that nothing is as they expect. The players will have to brave parts unknown and unexplored in order to escape the world\u2019s most dangerous game.",
+      "popularity": 10.9676,
+      "poster_path": "/jyw8VKYEiM1UDzPB7NsisUgBeJ8.jpg",
+      "release_date": "2019-12-04",
       "softcore": false,
       "video": false,
-      "vote_average": 7.295,
-      "vote_count": 6480
+      "vote_average": 6.874,
+      "vote_count": 9349
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/h3KN24PrOheHVYs9ypuOIdFBEpX.jpg",
+      "genre_ids": [
+        16,
+        10751,
+        12
+      ],
+      "id": 166428,
+      "title": "How to Train Your Dragon: The Hidden World",
+      "original_language": "en",
+      "original_title": "How to Train Your Dragon: The Hidden World",
+      "overview": "As Hiccup fulfills his dream of creating a peaceful dragon utopia, Toothless\u2019 discovery of an untamed, elusive mate draws the Night Fury away. When danger mounts at home and Hiccup\u2019s reign as village chief is tested, both dragon and rider must make impossible decisions to save their kind.",
+      "popularity": 10.8438,
+      "poster_path": "/xvx4Yhf0DVH8G4LzNISpMfFBDy2.jpg",
+      "release_date": "2019-01-03",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.8,
+      "vote_count": 7090
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/foFq1RZWQIgFuCQ0nyYccywjFyX.jpg",
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "id": 531428,
+      "title": "Portrait of a Lady on Fire",
+      "original_language": "fr",
+      "original_title": "Portrait de la jeune fille en feu",
+      "overview": "On an isolated island in Brittany at the end of the eighteenth century, a female painter is obliged to paint a wedding portrait of a young woman.",
+      "popularity": 10.7534,
+      "poster_path": "/2LquGwEhbg3soxSCs9VNyh5VJd9.jpg",
+      "release_date": "2019-09-06",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.1,
+      "vote_count": 2923
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
+      "genre_ids": [
+        18,
+        28,
+        36
+      ],
+      "id": 359724,
+      "title": "Ford v Ferrari",
+      "original_language": "en",
+      "original_title": "Ford v Ferrari",
+      "overview": "American car designer Carroll Shelby and the British-born driver Ken Miles work together to battle corporate interference, the laws of physics, and their own personal demons to build a revolutionary race car for Ford Motor Company and take on the dominating race cars of Enzo Ferrari at the 24 Hours of Le Mans in France in 1966.",
+      "popularity": 10.415,
+      "poster_path": "/dR1Ju50iudrOh3YgfwkAU1g2HZe.jpg",
+      "release_date": "2019-11-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.006,
+      "vote_count": 8960
     },
     {
       "adult": false,
@@ -188,7 +167,28 @@
       "softcore": false,
       "video": false,
       "vote_average": 6.419,
-      "vote_count": 5659
+      "vote_count": 5660
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/skvI4rYFrKXS73BJxWGH54Omlvv.jpg",
+      "genre_ids": [
+        10751,
+        14,
+        12
+      ],
+      "id": 420809,
+      "title": "Maleficent: Mistress of Evil",
+      "original_language": "en",
+      "original_title": "Maleficent: Mistress of Evil",
+      "overview": "Maleficent and her goddaughter Aurora begin to question the complex family ties that bind them as they are pulled in different directions by impending nuptials, unexpected allies, and dark new forces at play.",
+      "popularity": 9.7761,
+      "poster_path": "/vloNTScJ3w7jwNwtNGoG8DbTThv.jpg",
+      "release_date": "2019-10-16",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.296,
+      "vote_count": 6482
     },
     {
       "adult": false,
@@ -209,7 +209,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 6.837,
-      "vote_count": 9597
+      "vote_count": 9598
     },
     {
       "adult": false,
@@ -235,25 +235,23 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/ize3ZieqSy0TCWljmVoEiy8fSFS.jpg",
+      "backdrop_path": "/sGqqnvOqJg2HDHrjtCPIlCwF4Mu.jpg",
       "genre_ids": [
-        16,
-        18,
-        14,
-        10749
+        28,
+        53
       ],
-      "id": 568160,
-      "title": "Weathering with You",
-      "original_language": "ja",
-      "original_title": "\u5929\u6c17\u306e\u5b50",
-      "overview": "The summer of his high school freshman year, Hodaka runs away from his remote island home to Tokyo, and quickly finds himself pushed to his financial and personal limits. The weather is unusually gloomy and rainy every day, as if taking its cue from his life. After many days of solitude, he finally finds work as a freelance writer for a mysterious occult magazine. Then, one day, Hodaka meets Hina on a busy street corner. This bright and strong-willed girl possesses a strange and wonderful ability: the power to stop the rain and clear the sky.",
-      "popularity": 8.6839,
-      "poster_path": "/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg",
-      "release_date": "2019-07-19",
+      "id": 423204,
+      "title": "Angel Has Fallen",
+      "original_language": "en",
+      "original_title": "Angel Has Fallen",
+      "overview": "After a treacherous attack, Secret Service agent Mike Banning is charged with attempting to assassinate President Trumbull. Chased by his own colleagues and the FBI, Banning begins a race against the clock to clear his name.",
+      "popularity": 9.179,
+      "poster_path": "/fapXd3v9qTcNBTm39ZC4KUVQDNf.jpg",
+      "release_date": "2019-08-21",
       "softcore": false,
       "video": false,
-      "vote_average": 7.978,
-      "vote_count": 2626
+      "vote_average": 6.604,
+      "vote_count": 3878
     },
     {
       "adult": false,
@@ -276,107 +274,25 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/o7JVhqMmrex1TPbmuxl8YXVlcfl.jpg",
-      "genre_ids": [
-        28,
-        35,
-        14
-      ],
-      "id": 287947,
-      "title": "Shazam!",
-      "original_language": "en",
-      "original_title": "Shazam!",
-      "overview": "A boy is given the ability to become an adult superhero in times of need with a single magic word.",
-      "popularity": 7.6954,
-      "poster_path": "/xnopI5Xtky18MPhK40cZAGAOVeV.jpg",
-      "release_date": "2019-03-29",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.977,
-      "vote_count": 10182
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/j3w3lT3ABvJsVE3byNOMCYmnGMB.jpg",
-      "genre_ids": [
-        27,
-        878
-      ],
-      "id": 531309,
-      "title": "Brightburn",
-      "original_language": "en",
-      "original_title": "Brightburn",
-      "overview": "What if a child from another world crash-landed on Earth, but instead of becoming a hero to mankind, he proved to be something far more sinister?",
-      "popularity": 8.2963,
-      "poster_path": "/sJWwkYc9ajwnPRSkqj8Aue5JbKz.jpg",
-      "release_date": "2019-05-09",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.15,
-      "vote_count": 3458
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/lTyikzfGgRX5ZqIfVeT26APYfRL.jpg",
-      "genre_ids": [
-        35,
-        10752,
-        18
-      ],
-      "id": 515001,
-      "title": "Jojo Rabbit",
-      "original_language": "en",
-      "original_title": "Jojo Rabbit",
-      "overview": "Jojo, a lonely German boy during World War II has his world shaken when he learns that his single mother is hiding a Jewish girl in their home. Influenced by a buffoonish imaginary version of Adolf Hitler, he begins to question his beliefs and confront the conflict between propaganda and his own humanity.",
-      "popularity": 8.3392,
-      "poster_path": "/7GsM4mtM0worCtIVeiQt28HieeN.jpg",
-      "release_date": "2019-10-18",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.986,
-      "vote_count": 10400
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/sGqqnvOqJg2HDHrjtCPIlCwF4Mu.jpg",
-      "genre_ids": [
-        28,
-        53
-      ],
-      "id": 423204,
-      "title": "Angel Has Fallen",
-      "original_language": "en",
-      "original_title": "Angel Has Fallen",
-      "overview": "After a treacherous attack, Secret Service agent Mike Banning is charged with attempting to assassinate President Trumbull. Chased by his own colleagues and the FBI, Banning begins a race against the clock to clear his name.",
-      "popularity": 9.179,
-      "poster_path": "/fapXd3v9qTcNBTm39ZC4KUVQDNf.jpg",
-      "release_date": "2019-08-21",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.604,
-      "vote_count": 3878
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/k7sE3loFwuU2mqf7FbZBeE3rjBa.jpg",
+      "backdrop_path": "/ize3ZieqSy0TCWljmVoEiy8fSFS.jpg",
       "genre_ids": [
         16,
-        12,
-        35,
-        10751
+        18,
+        14,
+        10749
       ],
-      "id": 454640,
-      "title": "The Angry Birds Movie 2",
-      "original_language": "en",
-      "original_title": "The Angry Birds Movie 2",
-      "overview": "Red, Chuck, Bomb and the rest of their feathered friends are surprised when a green pig suggests that they put aside their differences and unite to fight a common threat. Aggressive birds from an island covered in ice are planning to use an elaborate weapon to destroy the fowl and swine.",
-      "popularity": 7.5522,
-      "poster_path": "/fKk4bfnouKEY5iPzYDMcVmtgDEy.jpg",
-      "release_date": "2019-08-02",
+      "id": 568160,
+      "title": "Weathering with You",
+      "original_language": "ja",
+      "original_title": "\u5929\u6c17\u306e\u5b50",
+      "overview": "The summer of his high school freshman year, Hodaka runs away from his remote island home to Tokyo, and quickly finds himself pushed to his financial and personal limits. The weather is unusually gloomy and rainy every day, as if taking its cue from his life. After many days of solitude, he finally finds work as a freelance writer for a mysterious occult magazine. Then, one day, Hodaka meets Hina on a busy street corner. This bright and strong-willed girl possesses a strange and wonderful ability: the power to stop the rain and clear the sky.",
+      "popularity": 8.6839,
+      "poster_path": "/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg",
+      "release_date": "2019-07-19",
       "softcore": false,
       "video": false,
-      "vote_average": 7.05,
-      "vote_count": 1878
+      "vote_average": 7.978,
+      "vote_count": 2626
     },
     {
       "adult": false,
@@ -401,24 +317,107 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/xavGKawUyXPWAa6JTUkFzaRXMPF.jpg",
+      "backdrop_path": "/lTyikzfGgRX5ZqIfVeT26APYfRL.jpg",
+      "genre_ids": [
+        35,
+        10752,
+        18
+      ],
+      "id": 515001,
+      "title": "Jojo Rabbit",
+      "original_language": "en",
+      "original_title": "Jojo Rabbit",
+      "overview": "Jojo, a lonely German boy during World War II has his world shaken when he learns that his single mother is hiding a Jewish girl in their home. Influenced by a buffoonish imaginary version of Adolf Hitler, he begins to question his beliefs and confront the conflict between propaganda and his own humanity.",
+      "popularity": 8.3392,
+      "poster_path": "/7GsM4mtM0worCtIVeiQt28HieeN.jpg",
+      "release_date": "2019-10-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.0,
+      "vote_count": 10400
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/j3w3lT3ABvJsVE3byNOMCYmnGMB.jpg",
+      "genre_ids": [
+        27,
+        878
+      ],
+      "id": 531309,
+      "title": "Brightburn",
+      "original_language": "en",
+      "original_title": "Brightburn",
+      "overview": "What if a child from another world crash-landed on Earth, but instead of becoming a hero to mankind, he proved to be something far more sinister?",
+      "popularity": 8.2963,
+      "poster_path": "/sJWwkYc9ajwnPRSkqj8Aue5JbKz.jpg",
+      "release_date": "2019-05-09",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.15,
+      "vote_count": 3458
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/cjRUhKyt2Jo3V1KNzc5tpPNfccG.jpg",
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "id": 320288,
+      "title": "Dark Phoenix",
+      "original_language": "en",
+      "original_title": "Dark Phoenix",
+      "overview": "The X-Men face their most formidable and powerful foe when one of their own, Jean Grey, starts to spiral out of control. During a rescue mission in outer space, Jean is nearly killed when she's hit by a mysterious cosmic force. Once she returns home, this force not only makes her infinitely more powerful, but far more unstable. The X-Men must now band together to save her soul and battle aliens that want to use Grey's new abilities to rule the galaxy.",
+      "popularity": 8.0839,
+      "poster_path": "/cCTJPelKGLhALq3r51A9uMonxKj.jpg",
+      "release_date": "2019-06-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.965,
+      "vote_count": 7063
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/yXybBEC45p84D0Ky7GmQQYrclVr.jpg",
       "genre_ids": [
         28,
         12,
-        53
+        14
       ],
-      "id": 484641,
-      "title": "Anna",
+      "id": 447404,
+      "title": "Pok\u00e9mon Detective Pikachu",
       "original_language": "en",
-      "original_title": "Anna",
-      "overview": "Beneath Anna Poliatova's striking beauty lies a secret that will unleash her indelible strength and skill to become one of the world's most feared government assassins.",
-      "popularity": 7.5589,
-      "poster_path": "/2U0oAVAE0lDRhNmJPPYhDW9kQ8t.jpg",
-      "release_date": "2019-06-19",
+      "original_title": "Pok\u00e9mon Detective Pikachu",
+      "overview": "In a world where people collect pocket-size monsters (Pok\u00e9mon) to do battle, a boy comes across an intelligent monster who seeks to be a detective.",
+      "popularity": 7.9399,
+      "poster_path": "/uhWvnFgg3BNlcUz0Re1HfQqIcCD.jpg",
+      "release_date": "2019-05-03",
       "softcore": false,
       "video": false,
-      "vote_average": 6.715,
-      "vote_count": 2995
+      "vote_average": 6.905,
+      "vote_count": 7345
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/3PjpT6wBsfXawa1PPTEkYGHRaYs.jpg",
+      "genre_ids": [
+        878,
+        28,
+        18
+      ],
+      "id": 535167,
+      "title": "The Wandering Earth",
+      "original_language": "zh",
+      "original_title": "\u6d41\u6d6a\u5730\u7403",
+      "overview": "When the Sun begins to expand in such a way that it will inevitably engulf and destroy the Earth in a hundred years, united mankind finds a way to avoid extinction by propelling the planet out of the Solar System using gigantic engines, moving it to a new home located four light years away, an epic journey that will last thousands of years.",
+      "popularity": 7.7944,
+      "poster_path": "/z3MXFdFjrYmoxOEFgE1wuphwo2a.jpg",
+      "release_date": "2019-02-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.651,
+      "vote_count": 1148
     }
   ],
   "total_pages": 15,

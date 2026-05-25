@@ -3,6 +3,27 @@
   "results": [
     {
       "adult": false,
+      "backdrop_path": "/ufpeVEM64uZHPpzzeiDNIAdaeOD.jpg",
+      "genre_ids": [
+        28,
+        35,
+        878
+      ],
+      "id": 533535,
+      "title": "Deadpool & Wolverine",
+      "original_language": "en",
+      "original_title": "Deadpool & Wolverine",
+      "overview": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
+      "popularity": 36.7719,
+      "poster_path": "/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+      "release_date": "2024-07-24",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.566,
+      "vote_count": 8646
+    },
+    {
+      "adult": false,
       "backdrop_path": "/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
       "genre_ids": [
         16,
@@ -21,28 +42,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.546,
-      "vote_count": 6677
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/ufpeVEM64uZHPpzzeiDNIAdaeOD.jpg",
-      "genre_ids": [
-        28,
-        35,
-        878
-      ],
-      "id": 533535,
-      "title": "Deadpool & Wolverine",
-      "original_language": "en",
-      "original_title": "Deadpool & Wolverine",
-      "overview": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
-      "popularity": 36.7719,
-      "poster_path": "/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
-      "release_date": "2024-07-24",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.565,
-      "vote_count": 8644
+      "vote_count": 6679
     },
     {
       "adult": false,
@@ -65,7 +65,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.0,
-      "vote_count": 3065
+      "vote_count": 3066
     },
     {
       "adult": false,
@@ -86,28 +86,8 @@
       "release_date": "2024-09-12",
       "softcore": false,
       "video": false,
-      "vote_average": 8.308,
-      "vote_count": 6069
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
-      "genre_ids": [
-        878,
-        12
-      ],
-      "id": 693134,
-      "title": "Dune: Part Two",
-      "original_language": "en",
-      "original_title": "Dune: Part Two",
-      "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-      "popularity": 24.5184,
-      "poster_path": "/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg",
-      "release_date": "2024-02-27",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.127,
-      "vote_count": 7949
+      "vote_average": 8.309,
+      "vote_count": 6075
     },
     {
       "adult": false,
@@ -129,7 +109,28 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.618,
-      "vote_count": 3275
+      "vote_count": 3276
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/4MCKNAc6AbWjEsM2h9Xc29owo4z.jpg",
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "id": 866398,
+      "title": "The Beekeeper",
+      "original_language": "en",
+      "original_title": "The Beekeeper",
+      "overview": "One man's campaign for vengeance takes on national stakes after he is revealed to be a former operative of a powerful and clandestine organization known as Beekeepers.",
+      "popularity": 26.465,
+      "poster_path": "/A7EByudX0eOzlkQ2FIbogzyazm2.jpg",
+      "release_date": "2024-01-08",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.25,
+      "vote_count": 4214
     },
     {
       "adult": false,
@@ -157,47 +158,23 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/4MCKNAc6AbWjEsM2h9Xc29owo4z.jpg",
+      "backdrop_path": "/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
       "genre_ids": [
-        28,
-        80,
-        53
+        878,
+        12
       ],
-      "id": 866398,
-      "title": "The Beekeeper",
+      "id": 693134,
+      "title": "Dune: Part Two",
       "original_language": "en",
-      "original_title": "The Beekeeper",
-      "overview": "One man's campaign for vengeance takes on national stakes after he is revealed to be a former operative of a powerful and clandestine organization known as Beekeepers.",
-      "popularity": 26.465,
-      "poster_path": "/A7EByudX0eOzlkQ2FIbogzyazm2.jpg",
-      "release_date": "2024-01-08",
+      "original_title": "Dune: Part Two",
+      "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "popularity": 24.5184,
+      "poster_path": "/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg",
+      "release_date": "2024-02-27",
       "softcore": false,
       "video": false,
-      "vote_average": 7.25,
-      "vote_count": 4210
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
-      "genre_ids": [
-        28,
-        16,
-        35,
-        10751,
-        878
-      ],
-      "id": 519182,
-      "title": "Despicable Me 4",
-      "original_language": "en",
-      "original_title": "Despicable Me 4",
-      "overview": "Gru and Lucy and their girls\u2014Margo, Edith and Agnes\u2014welcome a new member to the Gru family, Gru Jr., who is intent on tormenting his dad. Gru also faces a new nemesis in Maxime Le Mal and his femme fatale girlfriend Valentina, forcing the family to go on the run.",
-      "popularity": 23.3502,
-      "poster_path": "/wWba3TaojhK7NdycRhoQpsG0FaH.jpg",
-      "release_date": "2024-06-20",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.0,
-      "vote_count": 3195
+      "vote_average": 8.1,
+      "vote_count": 7950
     },
     {
       "adult": false,
@@ -217,8 +194,8 @@
       "release_date": "2024-03-27",
       "softcore": false,
       "video": false,
-      "vote_average": 7.052,
-      "vote_count": 4667
+      "vote_average": 7.051,
+      "vote_count": 4668
     },
     {
       "adult": false,
@@ -242,24 +219,26 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/8ODNt5olCeIqBYTP3GgXEQYTfeX.jpg",
+      "backdrop_path": "/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
       "genre_ids": [
-        27,
-        878,
-        53
+        28,
+        16,
+        35,
+        10751,
+        878
       ],
-      "id": 933260,
-      "title": "The Substance",
+      "id": 519182,
+      "title": "Despicable Me 4",
       "original_language": "en",
-      "original_title": "The Substance",
-      "overview": "A fading celebrity decides to use a black market drug, a cell-replicating substance that temporarily creates a younger, better version of herself.",
-      "popularity": 19.4335,
-      "poster_path": "/lqoMzCcZYEFK729d6qzt349fB4o.jpg",
-      "release_date": "2024-09-07",
+      "original_title": "Despicable Me 4",
+      "overview": "Gru and Lucy and their girls\u2014Margo, Edith and Agnes\u2014welcome a new member to the Gru family, Gru Jr., who is intent on tormenting his dad. Gru also faces a new nemesis in Maxime Le Mal and his femme fatale girlfriend Valentina, forcing the family to go on the run.",
+      "popularity": 23.3502,
+      "poster_path": "/wWba3TaojhK7NdycRhoQpsG0FaH.jpg",
+      "release_date": "2024-06-20",
       "softcore": false,
       "video": false,
-      "vote_average": 7.133,
-      "vote_count": 5992
+      "vote_average": 7.0,
+      "vote_count": 3196
     },
     {
       "adult": false,
@@ -284,6 +263,68 @@
     },
     {
       "adult": false,
+      "backdrop_path": "/nSVwus6Vcnw06zqKAa1ioacrpUF.jpg",
+      "genre_ids": [
+        80,
+        35
+      ],
+      "id": 877817,
+      "title": "Wolfs",
+      "original_language": "en",
+      "original_title": "Wolfs",
+      "overview": "Hired to cover up a high-profile crime, a fixer soon finds his night spiralling out of control when he's forced to work with an unexpected counterpart.",
+      "popularity": 19.5892,
+      "poster_path": "/vOX1Zng472PC2KnS0B9nRfM8aaZ.jpg",
+      "release_date": "2024-09-20",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.528,
+      "vote_count": 1433
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/3V4kLQg0kSqPLctI5ziYWabAZYF.jpg",
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "id": 912649,
+      "title": "Venom: The Last Dance",
+      "original_language": "en",
+      "original_title": "Venom: The Last Dance",
+      "overview": "Eddie and Venom are on the run. Hunted by both of their worlds and with the net closing in, the duo are forced into a devastating decision that will bring the curtains down on Venom and Eddie's last dance.",
+      "popularity": 19.4776,
+      "poster_path": "/vGXptEdgZIhPg3cGlc7e8sNPC2e.jpg",
+      "release_date": "2024-10-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.667,
+      "vote_count": 4211
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/8ODNt5olCeIqBYTP3GgXEQYTfeX.jpg",
+      "genre_ids": [
+        27,
+        878,
+        53
+      ],
+      "id": 933260,
+      "title": "The Substance",
+      "original_language": "en",
+      "original_title": "The Substance",
+      "overview": "A fading celebrity decides to use a black market drug, a cell-replicating substance that temporarily creates a younger, better version of herself.",
+      "popularity": 19.4335,
+      "poster_path": "/lqoMzCcZYEFK729d6qzt349fB4o.jpg",
+      "release_date": "2024-09-07",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.133,
+      "vote_count": 5993
+    },
+    {
+      "adult": false,
       "backdrop_path": "/uVlUu174iiKhsUGqnOSy46eIIMU.jpg",
       "genre_ids": [
         18,
@@ -301,27 +342,28 @@
       "softcore": false,
       "video": false,
       "vote_average": 6.909,
-      "vote_count": 3024
+      "vote_count": 3025
     },
     {
       "adult": false,
-      "backdrop_path": "/nSVwus6Vcnw06zqKAa1ioacrpUF.jpg",
+      "backdrop_path": "/qvyOfwTC3qdbzkqdXWSSEMHtjBZ.jpg",
       "genre_ids": [
-        80,
-        35
+        18,
+        35,
+        10749
       ],
-      "id": 877817,
-      "title": "Wolfs",
+      "id": 1064213,
+      "title": "Anora",
       "original_language": "en",
-      "original_title": "Wolfs",
-      "overview": "Hired to cover up a high-profile crime, a fixer soon finds his night spiralling out of control when he's forced to work with an unexpected counterpart.",
-      "popularity": 19.5892,
-      "poster_path": "/vOX1Zng472PC2KnS0B9nRfM8aaZ.jpg",
-      "release_date": "2024-09-20",
+      "original_title": "Anora",
+      "overview": "A young sex worker from Brooklyn gets her chance at a Cinderella story when she meets and impulsively marries the son of an oligarch. Once the news reaches Russia, her fairytale is threatened as his parents set out to get the marriage annulled.",
+      "popularity": 18.5253,
+      "poster_path": "/oN0o3owobFjePDc5vMdLRAd0jkd.jpg",
+      "release_date": "2024-10-14",
       "softcore": false,
       "video": false,
-      "vote_average": 6.531,
-      "vote_count": 1432
+      "vote_average": 7.071,
+      "vote_count": 3149
     },
     {
       "adult": false,
@@ -347,24 +389,24 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/3V4kLQg0kSqPLctI5ziYWabAZYF.jpg",
+      "backdrop_path": "/bGGjyPqtNc8hhGkPo8W8D8t90bW.jpg",
       "genre_ids": [
-        878,
         28,
-        12
+        12,
+        53
       ],
-      "id": 912649,
-      "title": "Venom: The Last Dance",
+      "id": 539972,
+      "title": "Kraven the Hunter",
       "original_language": "en",
-      "original_title": "Venom: The Last Dance",
-      "overview": "Eddie and Venom are on the run. Hunted by both of their worlds and with the net closing in, the duo are forced into a devastating decision that will bring the curtains down on Venom and Eddie's last dance.",
-      "popularity": 19.4776,
-      "poster_path": "/vGXptEdgZIhPg3cGlc7e8sNPC2e.jpg",
-      "release_date": "2024-10-22",
+      "original_title": "Kraven the Hunter",
+      "overview": "Kraven Kravinoff's complex relationship with his ruthless gangster father, Nikolai, starts him down a path of vengeance with brutal consequences, motivating him to become not only the greatest hunter in the world, but also one of its most feared.",
+      "popularity": 17.4096,
+      "poster_path": "/1GvBhRxY6MELDfxFrete6BNhBB5.jpg",
+      "release_date": "2024-12-11",
       "softcore": false,
       "video": false,
-      "vote_average": 6.667,
-      "vote_count": 4209
+      "vote_average": 6.441,
+      "vote_count": 2328
     },
     {
       "adult": false,
@@ -385,50 +427,7 @@
       "softcore": false,
       "video": false,
       "vote_average": 7.325,
-      "vote_count": 3324
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/qvyOfwTC3qdbzkqdXWSSEMHtjBZ.jpg",
-      "genre_ids": [
-        18,
-        35,
-        10749
-      ],
-      "id": 1064213,
-      "title": "Anora",
-      "original_language": "en",
-      "original_title": "Anora",
-      "overview": "A young sex worker from Brooklyn gets her chance at a Cinderella story when she meets and impulsively marries the son of an oligarch. Once the news reaches Russia, her fairytale is threatened as his parents set out to get the marriage annulled.",
-      "popularity": 18.5253,
-      "poster_path": "/oN0o3owobFjePDc5vMdLRAd0jkd.jpg",
-      "release_date": "2024-10-14",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.069,
-      "vote_count": 3146
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/4XPNNt0zfZKBqxxVWaQALd57UHl.jpg",
-      "genre_ids": [
-        12,
-        16,
-        10751,
-        14
-      ],
-      "id": 823219,
-      "title": "Flow",
-      "original_language": "lv",
-      "original_title": "Straume",
-      "overview": "A solitary cat, displaced by a great flood, finds refuge on a boat with various species and must navigate the challenges of adapting to a transformed world together.",
-      "popularity": 16.8388,
-      "poster_path": "/zME0Ul0w48MKkYBnFRn40M5qgLh.jpg",
-      "release_date": "2024-08-29",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.086,
-      "vote_count": 2810
+      "vote_count": 3326
     }
   ],
   "total_pages": 9,

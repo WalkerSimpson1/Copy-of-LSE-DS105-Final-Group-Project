@@ -1,5 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
+
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,6 +13,7 @@
 
    <link rel="stylesheet" href="style.css">
 </head>
+
 
 <body>
     <div class="content">
@@ -36,5 +39,39 @@
       Nathan Wilson, Oscar Barron, Ishan Aiyer, Walker Simpson
     </p>
   </div>
+
+
+  <canvas id="film-grain"></canvas>
+        <script>
+  const canvas = document.getElementById("film-grain");
+  const ctx = canvas.getContext("2d");
+
+  function resize() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+
+  function drawGrain() {
+    const imageData = ctx.createImageData(canvas.width, canvas.height);
+    const data = imageData.data;
+
+    for (let i = 0; i < data.length; i += 4) {
+      const value = Math.random() * 255;
+      data[i] = value;       /* red */
+      data[i + 1] = value;   /* green */
+      data[i + 2] = value;   /* blue */
+      data[i + 3] = 255;     /* alpha */
+    }
+
+    ctx.putImageData(imageData, 0, 0);
+    requestAnimationFrame(drawGrain);
+  }
+
+  window.addEventListener("resize", resize);
+  resize();
+  drawGrain();
+        </script>
+
+        
 </body>
 </html>

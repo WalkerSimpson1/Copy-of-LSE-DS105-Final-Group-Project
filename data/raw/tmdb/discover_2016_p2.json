@@ -3,91 +3,6 @@
   "results": [
     {
       "adult": false,
-      "backdrop_path": "/l9jEItb8GRyhZfny92QeqpCeOu.jpg",
-      "genre_ids": [
-        16,
-        12,
-        35,
-        10751
-      ],
-      "id": 153518,
-      "title": "The Angry Birds Movie",
-      "original_language": "en",
-      "original_title": "The Angry Birds Movie",
-      "overview": "An island populated entirely by happy, flightless birds or almost entirely. In this paradise, Red, a bird with a temper problem, speedy Chuck, and the volatile Bomb have always been outsiders. But when the island is visited by mysterious green piggies, it\u2019s up to these unlikely outcasts to figure out what the pigs are up to.",
-      "popularity": 10.7438,
-      "poster_path": "/iOH0fEFtV9z9rZp9zmBFGGeWicv.jpg",
-      "release_date": "2016-05-11",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.269,
-      "vote_count": 3987
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/riaO9lEYnzlmkILiLG3Y6HtJaM3.jpg",
-      "genre_ids": [
-        28,
-        12,
-        14
-      ],
-      "id": 68735,
-      "title": "Warcraft",
-      "original_language": "en",
-      "original_title": "Warcraft",
-      "overview": "The peaceful realm of Azeroth stands on the brink of war as its civilization faces a fearsome race of invaders: orc warriors fleeing their dying home to colonize another. As a portal opens to connect the two worlds, one army faces destruction and the other faces extinction. From opposing sides, two heroes are set on a collision course that will decide the fate of their family, their people, and their home.",
-      "popularity": 10.5463,
-      "poster_path": "/eGi5aoxaZveqNLtE7BZJCuWwR3G.jpg",
-      "release_date": "2016-05-25",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.403,
-      "vote_count": 7248
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/oFQilRMEq6yQbtMPxIYWpXeQ5ZN.jpg",
-      "genre_ids": [
-        80,
-        53
-      ],
-      "id": 291805,
-      "title": "Now You See Me 2",
-      "original_language": "en",
-      "original_title": "Now You See Me 2",
-      "overview": "One year after outwitting the FBI and winning the public\u2019s adulation with their mind-bending spectacles, the Four Horsemen resurface only to find themselves face to face with a new enemy who enlists them to pull off their most dangerous heist yet.",
-      "popularity": 10.486,
-      "poster_path": "/A81kDB6a1K86YLlcOtZB27jriJh.jpg",
-      "release_date": "2016-06-02",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.828,
-      "vote_count": 11554
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/z9ft5HYHzWcasR6SGcgeluxTznB.jpg",
-      "genre_ids": [
-        16,
-        10402,
-        35,
-        10751
-      ],
-      "id": 335797,
-      "title": "Sing",
-      "original_language": "en",
-      "original_title": "Sing",
-      "overview": "A koala named Buster recruits his best friend to help him drum up business for his theater by hosting a singing competition.",
-      "popularity": 10.3262,
-      "poster_path": "/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
-      "release_date": "2016-11-23",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.1,
-      "vote_count": 8419
-    },
-    {
-      "adult": false,
       "backdrop_path": "/rfkIeCaIHhN3K5wjJJqKmfUjYp8.jpg",
       "genre_ids": [
         18,
@@ -98,13 +13,34 @@
       "original_language": "en",
       "original_title": "Hidden Figures",
       "overview": "The untold story of Katherine G. Johnson, Dorothy Vaughan and Mary Jackson \u2013 brilliant African-American women working at NASA and serving as the brains behind one of the greatest operations in history \u2013 the launch of astronaut John Glenn into orbit. The visionary trio crossed all gender and race lines to inspire generations to dream big.",
-      "popularity": 10.2762,
+      "popularity": 11.0883,
       "poster_path": "/9lfz2W2uGjyow3am00rsPJ8iOyq.jpg",
       "release_date": "2016-12-10",
       "softcore": false,
       "video": false,
-      "vote_average": 8.042,
-      "vote_count": 10415
+      "vote_average": 8.043,
+      "vote_count": 10417
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6t8ES1d12OzWyCGxBeDYLHoaDrT.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "id": 330459,
+      "title": "Rogue One: A Star Wars Story",
+      "original_language": "en",
+      "original_title": "Rogue One: A Star Wars Story",
+      "overview": "A rogue band of resistance fighters unite for a mission to steal the Death Star plans and bring a new hope to the galaxy.",
+      "popularity": 11.6709,
+      "poster_path": "/i0yw1mFbB7sNGHCs7EXZPzFkdA1.jpg",
+      "release_date": "2016-12-14",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.506,
+      "vote_count": 16387
     },
     {
       "adult": false,
@@ -120,13 +56,56 @@
       "original_language": "en",
       "original_title": "Boyka: Undisputed IV",
       "overview": "In the fourth installment of the fighting franchise, Boyka is shooting for the big leagues when an accidental death in the ring makes him question everything he stands for. When he finds out the wife of the man he accidentally killed is in trouble, Boyka offers to fight in a series of impossible battles to free her from a life of servitude.",
-      "popularity": 10.084,
+      "popularity": 11.5968,
       "poster_path": "/7QGdIJWWTkPhVjpQ0zA6z69khod.jpg",
       "release_date": "2016-08-01",
       "softcore": false,
       "video": false,
-      "vote_average": 7.177,
-      "vote_count": 1451
+      "vote_average": 7.179,
+      "vote_count": 1452
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/riaO9lEYnzlmkILiLG3Y6HtJaM3.jpg",
+      "genre_ids": [
+        28,
+        12,
+        14
+      ],
+      "id": 68735,
+      "title": "Warcraft",
+      "original_language": "en",
+      "original_title": "Warcraft",
+      "overview": "The peaceful realm of Azeroth stands on the brink of war as its civilization faces a fearsome race of invaders: orc warriors fleeing their dying home to colonize another. As a portal opens to connect the two worlds, one army faces destruction and the other faces extinction. From opposing sides, two heroes are set on a collision course that will decide the fate of their family, their people, and their home.",
+      "popularity": 10.3045,
+      "poster_path": "/eGi5aoxaZveqNLtE7BZJCuWwR3G.jpg",
+      "release_date": "2016-05-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.403,
+      "vote_count": 7254
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/z9ft5HYHzWcasR6SGcgeluxTznB.jpg",
+      "genre_ids": [
+        16,
+        35,
+        10751,
+        10402
+      ],
+      "id": 335797,
+      "title": "Sing",
+      "original_language": "en",
+      "original_title": "Sing",
+      "overview": "A koala named Buster recruits his best friend to help him drum up business for his theater by hosting a singing competition.",
+      "popularity": 10.0838,
+      "poster_path": "/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
+      "release_date": "2016-11-23",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.123,
+      "vote_count": 8421
     },
     {
       "adult": false,
@@ -140,13 +119,35 @@
       "original_language": "en",
       "original_title": "The Autopsy of Jane Doe",
       "overview": "Father and son coroners receive a mysterious unidentified corpse with no apparent cause of death. As they attempt to examine the \"Jane Doe,\" they discover increasingly bizarre clues that hold the key to her terrifying secrets.",
-      "popularity": 9.3752,
+      "popularity": 10.6418,
       "poster_path": "/6K0wjP8kPCiPYy9PtXBGuypyt5I.jpg",
       "release_date": "2016-12-21",
       "softcore": false,
       "video": false,
-      "vote_average": 6.834,
-      "vote_count": 4706
+      "vote_average": 6.833,
+      "vote_count": 4716
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/l9jEItb8GRyhZfny92QeqpCeOu.jpg",
+      "genre_ids": [
+        16,
+        12,
+        35,
+        10751
+      ],
+      "id": 153518,
+      "title": "The Angry Birds Movie",
+      "original_language": "en",
+      "original_title": "The Angry Birds Movie",
+      "overview": "An island populated entirely by happy, flightless birds or almost entirely. In this paradise, Red, a bird with a temper problem, speedy Chuck, and the volatile Bomb have always been outsiders. But when the island is visited by mysterious green piggies, it\u2019s up to these unlikely outcasts to figure out what the pigs are up to.",
+      "popularity": 9.1091,
+      "poster_path": "/iOH0fEFtV9z9rZp9zmBFGGeWicv.jpg",
+      "release_date": "2016-05-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.27,
+      "vote_count": 3991
     },
     {
       "adult": false,
@@ -161,55 +162,13 @@
       "original_language": "ja",
       "original_title": "\u30b7\u30f3\u30fb\u30b4\u30b8\u30e9",
       "overview": "When a massive, gilled monster emerges from the deep and tears through the city, the government scrambles to save its citizens.  A rag-tag team of volunteers cuts through a web of red tape to uncover the monster's weakness and its mysterious ties to a foreign superpower.  But time is not on their side - the greatest catastrophe to ever befall the world is about to evolve right before their very eyes.",
-      "popularity": 9.3565,
+      "popularity": 9.25,
       "poster_path": "/jPNShaWZMpVF0iQ7j1dvTuZLD20.jpg",
       "release_date": "2016-07-29",
       "softcore": false,
       "video": false,
-      "vote_average": 7.225,
+      "vote_average": 7.2,
       "vote_count": 1562
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/yxYUN3fBPJdTNdXC1l8L24XFPhX.jpg",
-      "genre_ids": [
-        35,
-        80,
-        28
-      ],
-      "id": 290250,
-      "title": "The Nice Guys",
-      "original_language": "en",
-      "original_title": "The Nice Guys",
-      "overview": "A private eye investigates the apparent suicide of a fading porn star in 1970s Los Angeles and uncovers a conspiracy.",
-      "popularity": 9.2612,
-      "poster_path": "/clq4So9spa9cXk3MZy2iMdqkxP2.jpg",
-      "release_date": "2016-05-15",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.129,
-      "vote_count": 8631
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/A6d09KtZKdVGSg0gzsldjDwwvhD.jpg",
-      "genre_ids": [
-        12,
-        10751,
-        14
-      ],
-      "id": 241259,
-      "title": "Alice Through the Looking Glass",
-      "original_language": "en",
-      "original_title": "Alice Through the Looking Glass",
-      "overview": "Alice Kingsleigh returns to Underland and faces a new adventure in saving the Mad Hatter.",
-      "popularity": 9.2079,
-      "poster_path": "/kbGamUkYfgKIYIrU8kW5oc0NatZ.jpg",
-      "release_date": "2016-05-25",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.564,
-      "vote_count": 6773
     },
     {
       "adult": false,
@@ -224,74 +183,34 @@
       "original_language": "en",
       "original_title": "The Accountant",
       "overview": "As a math savant uncooks the books for a new client, the Treasury Department closes in on his activities and the body count starts to rise.",
-      "popularity": 9.1884,
+      "popularity": 9.5638,
       "poster_path": "/fceheXB5fC4WrLVuWJ6OZv9FXYr.jpg",
       "release_date": "2016-10-13",
       "softcore": false,
       "video": false,
       "vote_average": 7.136,
-      "vote_count": 7334
+      "vote_count": 7342
     },
     {
       "adult": false,
-      "backdrop_path": "/1WwJu68OPWR32ny7gDg85XETDGO.jpg",
+      "backdrop_path": "/A6d09KtZKdVGSg0gzsldjDwwvhD.jpg",
       "genre_ids": [
+        12,
         10751,
-        12,
         14
       ],
-      "id": 278927,
-      "title": "The Jungle Book",
+      "id": 241259,
+      "title": "Alice Through the Looking Glass",
       "original_language": "en",
-      "original_title": "The Jungle Book",
-      "overview": "After a threat from the tiger Shere Khan, Mowgli, a man-cub fostered by wolves, is forced to flee the jungle, and he embarks on a journey of self-discovery with the help of the panther, Bagheera, and the free-spirited bear, Baloo.",
-      "popularity": 8.5992,
-      "poster_path": "/2Epx7F9X7DrFptn4seqn4mzBVks.jpg",
-      "release_date": "2016-04-07",
+      "original_title": "Alice Through the Looking Glass",
+      "overview": "Alice Kingsleigh returns to Underland and faces a new adventure in saving the Mad Hatter.",
+      "popularity": 9.5625,
+      "poster_path": "/kbGamUkYfgKIYIrU8kW5oc0NatZ.jpg",
+      "release_date": "2016-05-25",
       "softcore": false,
       "video": false,
-      "vote_average": 6.871,
-      "vote_count": 8484
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/zi2oYYNSSv7t44iSt5YrxHX9PYs.jpg",
-      "genre_ids": [
-        27
-      ],
-      "id": 310131,
-      "title": "The Witch",
-      "original_language": "en",
-      "original_title": "The Witch",
-      "overview": "In 1630, a farmer relocates his family to a remote plot of land on the edge of a forest where strange, unsettling things happen. With suspicion and paranoia mounting, each family member's faith, loyalty and love are tested in shocking ways.",
-      "popularity": 8.2865,
-      "poster_path": "/zap5hpFCWSvdWSuPGAQyjUv2wAC.jpg",
-      "release_date": "2016-02-19",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.0,
-      "vote_count": 7624
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/wAk0yKrhAmvsoMvlKs4QImhvK5X.jpg",
-      "genre_ids": [
-        28,
-        12,
-        14
-      ],
-      "id": 297761,
-      "title": "Suicide Squad",
-      "original_language": "en",
-      "original_title": "Suicide Squad",
-      "overview": "From DC Comics comes the Suicide Squad, an antihero team of incarcerated supervillains who act as deniable assets for the United States government, undertaking high-risk black ops missions in exchange for commuted prison sentences.",
-      "popularity": 8.266,
-      "poster_path": "/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg",
-      "release_date": "2016-08-03",
-      "softcore": false,
-      "video": false,
-      "vote_average": 5.917,
-      "vote_count": 22070
+      "vote_average": 6.564,
+      "vote_count": 6778
     },
     {
       "adult": false,
@@ -308,13 +227,55 @@
       "original_language": "en",
       "original_title": "Ice Age: Collision Course",
       "overview": "Set after the events of Continental Drift, Scrat's epic pursuit of his elusive acorn catapults him outside of Earth, where he accidentally sets off a series of cosmic events that transform and threaten the planet. To save themselves from peril, Manny, Sid, Diego, and the rest of the herd leave their home and embark on a quest full of thrills and spills, highs and lows, laughter and adventure while traveling to exotic new lands and locations.",
-      "popularity": 8.2214,
+      "popularity": 8.9435,
       "poster_path": "/okF78W1AcXAenlYFE3vna9Uuqjp.jpg",
       "release_date": "2016-06-23",
       "softcore": false,
       "video": false,
-      "vote_average": 6.112,
-      "vote_count": 4863
+      "vote_average": 6.113,
+      "vote_count": 4864
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/yxYUN3fBPJdTNdXC1l8L24XFPhX.jpg",
+      "genre_ids": [
+        35,
+        80,
+        28
+      ],
+      "id": 290250,
+      "title": "The Nice Guys",
+      "original_language": "en",
+      "original_title": "The Nice Guys",
+      "overview": "A private eye investigates the apparent suicide of a fading porn star in 1970s Los Angeles and uncovers a conspiracy.",
+      "popularity": 9.05,
+      "poster_path": "/clq4So9spa9cXk3MZy2iMdqkxP2.jpg",
+      "release_date": "2016-05-15",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.13,
+      "vote_count": 8641
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/wAk0yKrhAmvsoMvlKs4QImhvK5X.jpg",
+      "genre_ids": [
+        28,
+        12,
+        14
+      ],
+      "id": 297761,
+      "title": "Suicide Squad",
+      "original_language": "en",
+      "original_title": "Suicide Squad",
+      "overview": "From DC Comics comes the Suicide Squad, an antihero team of incarcerated supervillains who act as deniable assets for the United States government, undertaking high-risk black ops missions in exchange for commuted prison sentences.",
+      "popularity": 9.2198,
+      "poster_path": "/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg",
+      "release_date": "2016-08-03",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.917,
+      "vote_count": 22077
     },
     {
       "adult": false,
@@ -331,78 +292,32 @@
       "original_language": "en",
       "original_title": "Miss Peregrine's Home for Peculiar Children",
       "overview": "A teenager finds himself transported to an island where he must help protect a group of orphans with special powers from creatures intent on destroying them.",
-      "popularity": 8.026,
+      "popularity": 8.0998,
       "poster_path": "/CIlbMFOfYDj0MP23hsIYhFGrL6.jpg",
       "release_date": "2016-09-28",
       "softcore": false,
       "video": false,
       "vote_average": 6.837,
-      "vote_count": 10468
+      "vote_count": 10470
     },
     {
       "adult": false,
-      "backdrop_path": "/r2ZBqkOCWSEp3z7gmpjSJ8k3kCK.jpg",
+      "backdrop_path": "/zi2oYYNSSv7t44iSt5YrxHX9PYs.jpg",
       "genre_ids": [
-        28,
-        12,
-        878
+        27
       ],
-      "id": 188927,
-      "title": "Star Trek Beyond",
+      "id": 310131,
+      "title": "The Witch",
       "original_language": "en",
-      "original_title": "Star Trek Beyond",
-      "overview": "The USS Enterprise crew explores the furthest reaches of uncharted space, where they encounter a mysterious new enemy who puts them and everything the Federation stands for to the test.",
-      "popularity": 7.8832,
-      "poster_path": "/m7SHlvcGfCkbzk2xP7XHDOI6o93.jpg",
-      "release_date": "2016-07-07",
+      "original_title": "The Witch",
+      "overview": "In 1630, a farmer relocates his family to a remote plot of land on the edge of a forest where strange, unsettling things happen. With suspicion and paranoia mounting, each family member's faith, loyalty and love are tested in shocking ways.",
+      "popularity": 8.3356,
+      "poster_path": "/zap5hpFCWSvdWSuPGAQyjUv2wAC.jpg",
+      "release_date": "2016-02-19",
       "softcore": false,
       "video": false,
-      "vote_average": 6.786,
-      "vote_count": 7080
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/ayDMYGUNVvXS76wQgFwTiUIDNb5.jpg",
-      "genre_ids": [
-        10752,
-        28,
-        36,
-        18,
-        53
-      ],
-      "id": 300671,
-      "title": "13 Hours: The Secret Soldiers of Benghazi",
-      "original_language": "en",
-      "original_title": "13 Hours: The Secret Soldiers of Benghazi",
-      "overview": "An American Ambassador is killed during an attack at a U.S. compound in Libya as a security team struggles to make sense out of the chaos.",
-      "popularity": 7.8545,
-      "poster_path": "/fZlAxZMo6BId1SiqyjLmkd7oUB7.jpg",
-      "release_date": "2016-01-14",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.3,
-      "vote_count": 3934
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/wijltj1toRcicHlCn8Cpsp4yPXe.jpg",
-      "genre_ids": [
-        12,
-        16,
-        10751
-      ],
-      "id": 127380,
-      "title": "Finding Dory",
-      "original_language": "en",
-      "original_title": "Finding Dory",
-      "overview": "Dory is reunited with her friends Nemo and Marlin in the search for answers about her past. What can she remember? Who are her parents? And where did she learn to speak Whale?",
-      "popularity": 7.8136,
-      "poster_path": "/3UVe8NL1E2ZdUZ9EDlKGJY5UzE.jpg",
-      "release_date": "2016-06-16",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.04,
-      "vote_count": 12639
+      "vote_average": 7.001,
+      "vote_count": 7627
     },
     {
       "adult": false,
@@ -417,15 +332,97 @@
       "original_language": "en",
       "original_title": "The Great Wall",
       "overview": "European mercenaries searching for black powder become embroiled in the defense of the Great Wall of China against a horde of monstrous creatures.",
-      "popularity": 7.7594,
+      "popularity": 8.7619,
       "poster_path": "/p70dq1YxabemdZDm5K6Q8G10wSn.jpg",
       "release_date": "2016-12-16",
       "softcore": false,
       "video": false,
-      "vote_average": 6.029,
-      "vote_count": 5519
+      "vote_average": 6.028,
+      "vote_count": 5523
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/7mHeyU0a538bgguOeF57I8ZroSk.jpg",
+      "genre_ids": [
+        28,
+        12,
+        53
+      ],
+      "id": 324668,
+      "title": "Jason Bourne",
+      "original_language": "en",
+      "original_title": "Jason Bourne",
+      "overview": "The most dangerous former operative of the CIA is drawn out of hiding to uncover hidden truths about his past.",
+      "popularity": 7.6586,
+      "poster_path": "/xA7N41glw17MBQtcWSm2eBlBRuG.jpg",
+      "release_date": "2016-07-27",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.379,
+      "vote_count": 6201
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/oNoprEND25zXR6Fns8cIZUkuoMc.jpg",
+      "genre_ids": [
+        35,
+        80,
+        18
+      ],
+      "id": 308266,
+      "title": "War Dogs",
+      "original_language": "en",
+      "original_title": "War Dogs",
+      "overview": "Based on the true story of two young men, David Packouz and Efraim Diveroli, who won a $300 million contract from the Pentagon to arm America's allies in Afghanistan.",
+      "popularity": 7.5848,
+      "poster_path": "/mDcPRjZC1bb6LavFU3gwsWdVfCM.jpg",
+      "release_date": "2016-08-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.942,
+      "vote_count": 5478
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/fjk4eE8Ypke4YLv5A3ArDH4GzYH.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 334541,
+      "title": "Manchester by the Sea",
+      "original_language": "en",
+      "original_title": "Manchester by the Sea",
+      "overview": "After his older brother passes away, Lee Chandler is forced to return home to care for his 16-year-old nephew. There he is compelled to deal with a tragic past that separated him from his family and the community where he was born and raised.",
+      "popularity": 8.0656,
+      "poster_path": "/o9VXYOuaJxCEKOxbA86xqtwmqYn.jpg",
+      "release_date": "2016-11-17",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.553,
+      "vote_count": 6406
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/l0fNAHLOFReQJsxCOmGWvJDnimn.jpg",
+      "genre_ids": [
+        18,
+        10751,
+        35
+      ],
+      "id": 360814,
+      "title": "Dangal",
+      "original_language": "hi",
+      "original_title": "\u0926\u0902\u0917\u0932",
+      "overview": "Dangal is an extraordinary true story based on the life of Mahavir Singh and his two daughters, Geeta and Babita Phogat. The film traces the inspirational journey of a father who trains his daughters to become world class wrestlers.",
+      "popularity": 9.3212,
+      "poster_path": "/jLiA1WW3kL1K9lYfYmVj57RD74N.jpg",
+      "release_date": "2016-12-21",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.876,
+      "vote_count": 1153
     }
   ],
   "total_pages": 15,
-  "total_results": 299
+  "total_results": 298
 }

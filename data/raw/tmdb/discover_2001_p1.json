@@ -14,34 +14,13 @@
       "original_language": "en",
       "original_title": "The Mummy Returns",
       "overview": "Rick and Evelyn O\u2019Connell, along with their 8-year-old son Alex, discover the key to the legendary Scorpion King\u2019s might: the fabled Bracelet of Anubis. Unfortunately, a newly resurrected Imhotep has designs on the bracelet as well, and isn\u2019t above kidnapping its new bearer, Alex, to gain control of Anubis\u2019s otherworldly army.",
-      "popularity": 73.5503,
+      "popularity": 67.371,
       "poster_path": "/kdJsW7hcy1lrj7tdMPycTAQPAiR.jpg",
       "release_date": "2001-05-04",
       "softcore": false,
       "video": false,
-      "vote_average": 6.402,
-      "vote_count": 7655
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
-      "genre_ids": [
-        16,
-        10751,
-        14
-      ],
-      "id": 129,
-      "title": "Spirited Away",
-      "original_language": "ja",
-      "original_title": "\u5343\u3068\u5343\u5c0b\u306e\u795e\u96a0\u3057",
-      "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
-      "popularity": 32.9287,
-      "poster_path": "/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
-      "release_date": "2001-07-20",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.534,
-      "vote_count": 18296
+      "vote_average": 6.404,
+      "vote_count": 7664
     },
     {
       "adult": false,
@@ -56,13 +35,13 @@
       "original_language": "en",
       "original_title": "The Lord of the Rings: The Fellowship of the Ring",
       "overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
-      "popularity": 31.7209,
+      "popularity": 40.4062,
       "poster_path": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
       "release_date": "2001-12-18",
       "softcore": false,
       "video": false,
       "vote_average": 8.434,
-      "vote_count": 27509
+      "vote_count": 27526
     },
     {
       "adult": false,
@@ -76,13 +55,34 @@
       "original_language": "en",
       "original_title": "Harry Potter and the Philosopher's Stone",
       "overview": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard\u2014with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths\u2014and about the villain who's to blame.",
-      "popularity": 31.2803,
+      "popularity": 36.5979,
       "poster_path": "/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
       "release_date": "2001-11-16",
       "softcore": false,
       "video": false,
-      "vote_average": 7.898,
-      "vote_count": 29527
+      "vote_average": 7.899,
+      "vote_count": 29548
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
+      "genre_ids": [
+        16,
+        10751,
+        14
+      ],
+      "id": 129,
+      "title": "Spirited Away",
+      "original_language": "ja",
+      "original_title": "\u5343\u3068\u5343\u5c0b\u306e\u795e\u96a0\u3057",
+      "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
+      "popularity": 32.8423,
+      "poster_path": "/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+      "release_date": "2001-07-20",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.534,
+      "vote_count": 18307
     },
     {
       "adult": false,
@@ -99,13 +99,35 @@
       "original_language": "en",
       "original_title": "Shrek",
       "overview": "It ain't easy bein' green -- especially if you're a likable (albeit smelly) ogre named Shrek. On a mission to retrieve a gorgeous princess from the clutches of a fire-breathing dragon, Shrek teams up with an unlikely compatriot -- a wisecracking donkey.",
-      "popularity": 30.7404,
+      "popularity": 32.2645,
       "poster_path": "/iB64vpL3dIObOtMZgX3RqdVdQDc.jpg",
       "release_date": "2001-05-18",
       "softcore": false,
       "video": false,
-      "vote_average": 7.761,
-      "vote_count": 18725
+      "vote_average": 7.762,
+      "vote_count": 18733
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/sDTnMOJ3H5wI38OxObmCtK7wfd5.jpg",
+      "genre_ids": [
+        16,
+        35,
+        10751,
+        14
+      ],
+      "id": 585,
+      "title": "Monsters, Inc.",
+      "original_language": "en",
+      "original_title": "Monsters, Inc.",
+      "overview": "Lovable Sulley and his wisecracking sidekick Mike Wazowski are the top scare team at Monsters, Inc., the scream-processing factory in Monstropolis. When a little girl named Boo wanders into their world, it's the monsters who are scared silly, and it's up to Sulley and Mike to keep her out of sight and get her back home.",
+      "popularity": 21.0036,
+      "poster_path": "/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+      "release_date": "2001-11-01",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.849,
+      "vote_count": 19741
     },
     {
       "adult": false,
@@ -121,34 +143,13 @@
       "original_language": "fr",
       "original_title": "Le Pacte des loups",
       "overview": "In 18th century France, the Chevalier de Fronsac and his Native American friend Mani are sent by the King to the Gevaudan province to investigate the killings of hundreds by a mysterious beast.",
-      "popularity": 26.3275,
+      "popularity": 22.0544,
       "poster_path": "/Ahd4F7azhjsxgXYjVyFmVzJu9LB.jpg",
       "release_date": "2001-01-31",
       "softcore": false,
       "video": false,
-      "vote_average": 6.735,
-      "vote_count": 1716
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/sDTnMOJ3H5wI38OxObmCtK7wfd5.jpg",
-      "genre_ids": [
-        16,
-        35,
-        10751
-      ],
-      "id": 585,
-      "title": "Monsters, Inc.",
-      "original_language": "en",
-      "original_title": "Monsters, Inc.",
-      "overview": "Lovable Sulley and his wisecracking sidekick Mike Wazowski are the top scare team at Monsters, Inc., the scream-processing factory in Monstropolis. When a little girl named Boo wanders into their world, it's the monsters who are scared silly, and it's up to Sulley and Mike to keep her out of sight and get her back home.",
-      "popularity": 21.2176,
-      "poster_path": "/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
-      "release_date": "2001-11-01",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.848,
-      "vote_count": 19732
+      "vote_average": 6.736,
+      "vote_count": 1718
     },
     {
       "adult": false,
@@ -163,13 +164,13 @@
       "original_language": "en",
       "original_title": "Black Hawk Down",
       "overview": "When U.S. Rangers and an elite Delta Force team attempt to kidnap two underlings of a Somali warlord, their Black Hawk helicopters are shot down, and the Americans suffer heavy casualties, facing intense fighting from the militia on the ground.",
-      "popularity": 18.3403,
+      "popularity": 22.7269,
       "poster_path": "/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg",
       "release_date": "2001-12-28",
       "softcore": false,
       "video": false,
-      "vote_average": 7.4,
-      "vote_count": 6344
+      "vote_average": 7.393,
+      "vote_count": 6348
     },
     {
       "adult": false,
@@ -183,53 +184,13 @@
       "original_language": "cn",
       "original_title": "\u5c11\u6797\u8db3\u7403",
       "overview": "A young Shaolin follower reunites with his discouraged brothers to form a soccer team using their martial art skills to their advantage.",
-      "popularity": 16.8227,
+      "popularity": 14.3907,
       "poster_path": "/z6ZQqwoxWy9muIxwUP4K2zWw7BU.jpg",
       "release_date": "2001-07-05",
       "softcore": false,
       "video": false,
-      "vote_average": 7.161,
-      "vote_count": 2520
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
-      "genre_ids": [
-        35,
-        10749
-      ],
-      "id": 194,
-      "title": "Am\u00e9lie",
-      "original_language": "fr",
-      "original_title": "Le Fabuleux Destin d'Am\u00e9lie Poulain",
-      "overview": "At a tiny Parisian caf\u00e9, the adorable yet painfully shy Am\u00e9lie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But when she bumps into a handsome stranger, will she find the courage to become the star of her very own love story?",
-      "popularity": 12.0538,
-      "poster_path": "/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg",
-      "release_date": "2001-04-25",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.92,
-      "vote_count": 12379
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/ncoqdHs1poUaBqyKic9YI8ai7MP.jpg",
-      "genre_ids": [
-        53,
-        80
-      ],
-      "id": 161,
-      "title": "Ocean's Eleven",
-      "original_language": "en",
-      "original_title": "Ocean's Eleven",
-      "overview": "Less than 24 hours into his parole, charismatic thief Danny Ocean is already rolling out his next plan: In one night, Danny's hand-picked crew of specialists will attempt to steal more than $150 million from three Las Vegas casinos. But to score the cash, Danny risks his chances of reconciling with ex-wife, Tess.",
-      "popularity": 11.5194,
-      "poster_path": "/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg",
-      "release_date": "2001-12-07",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.459,
-      "vote_count": 12523
+      "vote_average": 7.163,
+      "vote_count": 2522
     },
     {
       "adult": false,
@@ -244,13 +205,13 @@
       "original_language": "en",
       "original_title": "Mulholland Drive",
       "overview": "Blonde Betty Elms has only just arrived in Hollywood to become a movie star when she meets an enigmatic brunette with amnesia. Meanwhile, as the two set off to solve the second woman's identity, filmmaker Adam Kesher runs into ominous trouble while casting his latest project.",
-      "popularity": 11.2333,
+      "popularity": 10.8024,
       "poster_path": "/x7A59t6ySylr1L7aubOQEA480vM.jpg",
       "release_date": "2001-06-06",
       "softcore": false,
       "video": false,
-      "vote_average": 7.802,
-      "vote_count": 7015
+      "vote_average": 7.8,
+      "vote_count": 7016
     },
     {
       "adult": false,
@@ -263,95 +224,33 @@
       "original_language": "en",
       "original_title": "Scary Movie 2",
       "overview": "While the original parodied slasher flicks like Scream, Keenen Ivory Wayans's sequel to Scary Movie takes comedic aim at haunted house movies. A group of students visit a mansion called \"Hell House,\" and murderous high jinks ensue.",
-      "popularity": 10.3214,
+      "popularity": 11.0005,
       "poster_path": "/7Eb1JWK0Cb0rbfsYjwfc9g0PbQH.jpg",
       "release_date": "2001-07-04",
       "softcore": false,
       "video": false,
-      "vote_average": 5.816,
-      "vote_count": 5133
+      "vote_average": 5.817,
+      "vote_count": 5140
     },
     {
       "adult": false,
-      "backdrop_path": "/viU23X3BIycUFf6TOlm9c7TxLgM.jpg",
+      "backdrop_path": "/ncoqdHs1poUaBqyKic9YI8ai7MP.jpg",
       "genre_ids": [
-        35
-      ],
-      "id": 8835,
-      "title": "Legally Blonde",
-      "original_language": "en",
-      "original_title": "Legally Blonde",
-      "overview": "Fashionable sorority queen Elle Woods has it all, but, she wants nothing more than to be Mrs. Warner Huntington III. But he dumps her before heading to Harvard Law School. Elle rallies all of her resources and gets into Harvard, determined to win him back. While there, she figures out that there is more to herself than just good looks.",
-      "popularity": 10.2457,
-      "poster_path": "/9ohlMrJHQqKhfUKh7Zr3JQqHNLZ.jpg",
-      "release_date": "2001-07-13",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.809,
-      "vote_count": 4529
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/vPJwn9pp5f58CqdaXU3eOSLoJkl.jpg",
-      "genre_ids": [
-        28,
-        35,
+        53,
         80
       ],
-      "id": 5175,
-      "title": "Rush Hour 2",
+      "id": 161,
+      "title": "Ocean's Eleven",
       "original_language": "en",
-      "original_title": "Rush Hour 2",
-      "overview": "It's vacation time for Carter as he finds himself alongside Lee in Hong Kong wishing for more excitement. While Carter wants to party and meet the ladies, Lee is out to track down a Triad gang lord who may be responsible for killing two men at the American Embassy. Things get complicated as the pair stumble onto a counterfeiting plot. The boys are soon up to their necks in fist fights and life-threatening situations. A trip back to the U.S. may provide the answers about the bombing, the counterfeiting, and the true allegiance of sexy customs agent Isabella.",
-      "popularity": 9.745,
-      "poster_path": "/aBQf2vMiCINeVC9v6BGVYKXurTh.jpg",
-      "release_date": "2001-08-03",
+      "original_title": "Ocean's Eleven",
+      "overview": "Less than 24 hours into his parole, charismatic thief Danny Ocean is already rolling out his next plan: In one night, Danny's hand-picked crew of specialists will attempt to steal more than $150 million from three Las Vegas casinos. But to score the cash, Danny risks his chances of reconciling with ex-wife, Tess.",
+      "popularity": 12.7308,
+      "poster_path": "/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg",
+      "release_date": "2001-12-07",
       "softcore": false,
       "video": false,
-      "vote_average": 6.762,
-      "vote_count": 4582
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/msCHK5Kh1YbdZ0zPJ2nzPUhhSN9.jpg",
-      "genre_ids": [
-        14,
-        18,
-        9648
-      ],
-      "id": 141,
-      "title": "Donnie Darko",
-      "original_language": "en",
-      "original_title": "Donnie Darko",
-      "overview": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
-      "popularity": 9.0601,
-      "poster_path": "/sv7D4vlfIH25lNjQYoXzoOFCYaz.jpg",
-      "release_date": "2001-01-19",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.8,
-      "vote_count": 13388
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/d44RH1S9h1iQfhwsX9IX4zxhzjQ.jpg",
-      "genre_ids": [
-        35,
-        10751,
-        10749
-      ],
-      "id": 9880,
-      "title": "The Princess Diaries",
-      "original_language": "en",
-      "original_title": "The Princess Diaries",
-      "overview": "A socially awkward but very bright 15-year-old girl being raised by a single mom discovers that she is the princess of a small European country because of the recent death of her long-absent father, who, unknown to her, was the crown prince of Genovia. She must make a choice between continuing the life of a San Francisco teen or stepping up to the throne.",
-      "popularity": 9.0222,
-      "poster_path": "/qSw4lzhDGeM5MjQc86BLzJALhBs.jpg",
-      "release_date": "2001-08-03",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.962,
-      "vote_count": 5263
+      "vote_average": 7.459,
+      "vote_count": 12527
     },
     {
       "adult": false,
@@ -366,33 +265,73 @@
       "original_language": "en",
       "original_title": "The Others",
       "overview": "Grace is a woman who lives in an old house kept dark because her two children, Anne and Nicholas, have a rare sensitivity to light. When the family begins to suspect the house is haunted, Grace fights to protect her children at any cost in the face of strange events and disturbing visions.",
-      "popularity": 8.8312,
+      "popularity": 10.1944,
       "poster_path": "/p8g1vlTvpM6nr2hMMiZ1fUlKF0D.jpg",
       "release_date": "2001-08-02",
       "softcore": false,
       "video": false,
-      "vote_average": 7.617,
-      "vote_count": 7158
+      "vote_average": 7.6,
+      "vote_count": 7164
     },
     {
       "adult": false,
-      "backdrop_path": "/vVBcIN68kFq681b4lObiNJhEVro.jpg",
+      "backdrop_path": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
       "genre_ids": [
-        18,
+        35,
         10749
       ],
-      "id": 453,
-      "title": "A Beautiful Mind",
-      "original_language": "en",
-      "original_title": "A Beautiful Mind",
-      "overview": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all. As a brilliant but socially awkward mathematician, he made a groundbreaking discovery early in his career and stands on the brink of international acclaim. But as the handsome and arrogant Nash accepts secret work in cryptography, he becomes entangled in a mysterious conspiracy. His life takes a nightmarish turn and he soon finds himself on a painful and harrowing journey of self-discovery.",
-      "popularity": 8.7709,
-      "poster_path": "/rEIg5yJdNOt9fmX4P8gU9LeNoTQ.jpg",
-      "release_date": "2001-12-14",
+      "id": 194,
+      "title": "Am\u00e9lie",
+      "original_language": "fr",
+      "original_title": "Le Fabuleux Destin d'Am\u00e9lie Poulain",
+      "overview": "At a tiny Parisian caf\u00e9, the adorable yet painfully shy Am\u00e9lie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But when she bumps into a handsome stranger, will she find the courage to become the star of her very own love story?",
+      "popularity": 11.4196,
+      "poster_path": "/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg",
+      "release_date": "2001-04-25",
       "softcore": false,
       "video": false,
-      "vote_average": 7.854,
-      "vote_count": 11061
+      "vote_average": 7.92,
+      "vote_count": 12382
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/viU23X3BIycUFf6TOlm9c7TxLgM.jpg",
+      "genre_ids": [
+        35
+      ],
+      "id": 8835,
+      "title": "Legally Blonde",
+      "original_language": "en",
+      "original_title": "Legally Blonde",
+      "overview": "Fashionable sorority queen Elle Woods has it all, but, she wants nothing more than to be Mrs. Warner Huntington III. But he dumps her before heading to Harvard Law School. Elle rallies all of her resources and gets into Harvard, determined to win him back. While there, she figures out that there is more to herself than just good looks.",
+      "popularity": 10.5962,
+      "poster_path": "/9ohlMrJHQqKhfUKh7Zr3JQqHNLZ.jpg",
+      "release_date": "2001-07-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.81,
+      "vote_count": 4535
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/vPJwn9pp5f58CqdaXU3eOSLoJkl.jpg",
+      "genre_ids": [
+        28,
+        35,
+        80
+      ],
+      "id": 5175,
+      "title": "Rush Hour 2",
+      "original_language": "en",
+      "original_title": "Rush Hour 2",
+      "overview": "It's vacation time for Carter as he finds himself alongside Lee in Hong Kong wishing for more excitement. While Carter wants to party and meet the ladies, Lee is out to track down a Triad gang lord who may be responsible for killing two men at the American Embassy. Things get complicated as the pair stumble onto a counterfeiting plot. The boys are soon up to their necks in fist fights and life-threatening situations. A trip back to the U.S. may provide the answers about the bombing, the counterfeiting, and the true allegiance of sexy customs agent Isabella.",
+      "popularity": 9.6486,
+      "poster_path": "/aBQf2vMiCINeVC9v6BGVYKXurTh.jpg",
+      "release_date": "2001-08-03",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.8,
+      "vote_count": 4584
     },
     {
       "adult": false,
@@ -406,13 +345,76 @@
       "original_language": "en",
       "original_title": "Enemy at the Gates",
       "overview": "A Russian and a German sniper play a game of cat-and-mouse during the Battle of Stalingrad in WWII.",
-      "popularity": 8.7178,
+      "popularity": 9.9064,
       "poster_path": "/cHRAbVdsCWFaQrswRsBP7Bn255W.jpg",
       "release_date": "2001-02-28",
       "softcore": false,
       "video": false,
-      "vote_average": 7.416,
-      "vote_count": 4024
+      "vote_average": 7.4,
+      "vote_count": 4031
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/d44RH1S9h1iQfhwsX9IX4zxhzjQ.jpg",
+      "genre_ids": [
+        35,
+        10751,
+        10749
+      ],
+      "id": 9880,
+      "title": "The Princess Diaries",
+      "original_language": "en",
+      "original_title": "The Princess Diaries",
+      "overview": "A socially awkward but very bright 15-year-old girl being raised by a single mom discovers that she is the princess of a small European country because of the recent death of her long-absent father, who, unknown to her, was the crown prince of Genovia. She must make a choice between continuing the life of a San Francisco teen or stepping up to the throne.",
+      "popularity": 9.8874,
+      "poster_path": "/qSw4lzhDGeM5MjQc86BLzJALhBs.jpg",
+      "release_date": "2001-08-03",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.0,
+      "vote_count": 5264
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/vVBcIN68kFq681b4lObiNJhEVro.jpg",
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "id": 453,
+      "title": "A Beautiful Mind",
+      "original_language": "en",
+      "original_title": "A Beautiful Mind",
+      "overview": "From the heights of notoriety to the depths of depravity, John Forbes Nash Jr. experiences it all. As a brilliant but socially awkward mathematician, he made a groundbreaking discovery early in his career and stands on the brink of international acclaim. But as the handsome and arrogant Nash accepts secret work in cryptography, he becomes entangled in a mysterious conspiracy. His life takes a nightmarish turn and he soon finds himself on a painful and harrowing journey of self-discovery.",
+      "popularity": 8.8786,
+      "poster_path": "/rEIg5yJdNOt9fmX4P8gU9LeNoTQ.jpg",
+      "release_date": "2001-12-14",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.854,
+      "vote_count": 11065
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/zv1xOEQzebKyku349qDZ085FZlO.jpg",
+      "genre_ids": [
+        10752,
+        10749,
+        36,
+        28
+      ],
+      "id": 676,
+      "title": "Pearl Harbor",
+      "original_language": "en",
+      "original_title": "Pearl Harbor",
+      "overview": "The lifelong friendship between Rafe McCawley and Danny Walker is put to the ultimate test when the two ace fighter pilots become entangled in a love triangle with beautiful Naval nurse Evelyn Johnson. But the rivalry between the friends-turned-foes is immediately put on hold when they find themselves at the center of Japan's devastating attack on Pearl Harbor on Dec. 7, 1941.",
+      "popularity": 9.3401,
+      "poster_path": "/y8A0Cvp8WQmZ3bjbnsL53lY0dsC.jpg",
+      "release_date": "2001-05-21",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.935,
+      "vote_count": 6988
     }
   ],
   "total_pages": 8,

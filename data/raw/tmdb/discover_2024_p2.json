@@ -3,6 +3,27 @@
   "results": [
     {
       "adult": false,
+      "backdrop_path": "/fypydCipcWDKDTTCoPucBsdGYXW.jpg",
+      "genre_ids": [
+        878,
+        12,
+        28
+      ],
+      "id": 653346,
+      "title": "Kingdom of the Planet of the Apes",
+      "original_language": "en",
+      "original_title": "Kingdom of the Planet of the Apes",
+      "overview": "Several generations following Caesar's reign, apes \u2013 now the dominant species \u2013 live harmoniously while humans have been reduced to living in the shadows. As a new tyrannical ape leader builds his empire, one young ape undertakes a harrowing journey that will cause him to question all he's known about the past and to make choices that will define a future for apes and humans alike.",
+      "popularity": 15.8359,
+      "poster_path": "/gKkl37BQuKTanygYQG1pyYgLVgf.jpg",
+      "release_date": "2024-05-08",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.054,
+      "vote_count": 4242
+    },
+    {
+      "adult": false,
       "backdrop_path": "/iYqSQaWDttQIQzsxg9xHyg0bttG.jpg",
       "genre_ids": [
         27,
@@ -13,55 +34,13 @@
       "original_language": "en",
       "original_title": "Alien: Romulus",
       "overview": "While scavenging the deep ends of a derelict space station, a group of young space colonizers come face to face with the most terrifying life form in the universe.",
-      "popularity": 15.2051,
+      "popularity": 16.2026,
       "poster_path": "/2uSWRTtCG336nuBiG8jOTEUKSy8.jpg",
       "release_date": "2024-08-13",
       "softcore": false,
       "video": false,
-      "vote_average": 7.164,
-      "vote_count": 4522
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/tOqIwliWMovSIZ9DyvHcHI7p2im.jpg",
-      "genre_ids": [
-        28,
-        12,
-        18
-      ],
-      "id": 558449,
-      "title": "Gladiator II",
-      "original_language": "en",
-      "original_title": "Gladiator II",
-      "overview": "Years after witnessing the death of the revered hero Maximus at the hands of his uncle, Lucius is forced to enter the Colosseum after his home is conquered by the tyrannical Emperors who now lead Rome with an iron fist. With rage in his heart and the future of the Empire at stake, Lucius must look to his past to find strength and honor to return the glory of Rome to its people.",
-      "popularity": 14.9357,
-      "poster_path": "/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg",
-      "release_date": "2024-11-13",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.6,
-      "vote_count": 4409
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/3q01ACG0MWm0DekhvkPFCXyPZSu.jpg",
-      "genre_ids": [
-        28,
-        35,
-        80
-      ],
-      "id": 573435,
-      "title": "Bad Boys: Ride or Die",
-      "original_language": "en",
-      "original_title": "Bad Boys: Ride or Die",
-      "overview": "After their late former Captain is framed, Lowrey and Burnett try to clear his name, only to end up on the run themselves.",
-      "popularity": 14.5498,
-      "poster_path": "/oGythE98MYleE6mZlGs5oBGkux1.jpg",
-      "release_date": "2024-06-05",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.327,
-      "vote_count": 3319
+      "vote_average": 7.162,
+      "vote_count": 4530
     },
     {
       "adult": false,
@@ -76,34 +55,13 @@
       "original_language": "en",
       "original_title": "Road House",
       "overview": "Ex-UFC fighter Dalton takes a job as a bouncer at a Florida Keys roadhouse, only to discover that this paradise is not all it seems.",
-      "popularity": 14.1495,
+      "popularity": 15.2287,
       "poster_path": "/fDEdtS4P0gJsxHDIt8dG8TR5dx1.jpg",
       "release_date": "2024-03-08",
       "softcore": false,
       "video": false,
-      "vote_average": 6.943,
-      "vote_count": 3022
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg",
-      "genre_ids": [
-        28,
-        878,
-        12
-      ],
-      "id": 786892,
-      "title": "Furiosa: A Mad Max Saga",
-      "original_language": "en",
-      "original_title": "Furiosa: A Mad Max Saga",
-      "overview": "As the world falls, young Furiosa is snatched from the Green Place of Many Mothers into the hands of a great biker horde led by the warlord Dementus. Sweeping through the wasteland, they encounter the citadel presided over by Immortan Joe. The two tyrants wage war for dominance, and Furiosa must survive many trials as she puts together the means to find her way home.",
-      "popularity": 13.9825,
-      "poster_path": "/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
-      "release_date": "2024-05-22",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.456,
-      "vote_count": 4855
+      "vote_average": 6.941,
+      "vote_count": 3030
     },
     {
       "adult": false,
@@ -118,13 +76,13 @@
       "original_language": "en",
       "original_title": "Kraven the Hunter",
       "overview": "Kraven Kravinoff's complex relationship with his ruthless gangster father, Nikolai, starts him down a path of vengeance with brutal consequences, motivating him to become not only the greatest hunter in the world, but also one of its most feared.",
-      "popularity": 13.4301,
+      "popularity": 17.4096,
       "poster_path": "/1GvBhRxY6MELDfxFrete6BNhBB5.jpg",
       "release_date": "2024-12-11",
       "softcore": false,
       "video": false,
-      "vote_average": 6.438,
-      "vote_count": 2322
+      "vote_average": 6.441,
+      "vote_count": 2328
     },
     {
       "adult": false,
@@ -137,34 +95,75 @@
       "original_language": "en",
       "original_title": "Terrifier 3",
       "overview": "Five years after surviving Art the Clown's Halloween massacre, Sienna and Jonathan are still struggling to rebuild their shattered lives. As the holiday season approaches, they try to embrace the Christmas spirit and leave the horrors of the past behind. But just when they think they're safe, Art returns, determined to turn their holiday cheer into a new nightmare. The festive season quickly unravels as Art unleashes his twisted brand of terror, proving that no holiday is safe.",
-      "popularity": 11.7427,
+      "popularity": 15.0361,
       "poster_path": "/ju10W5gl3PPK3b7TjEmVOZap51I.jpg",
       "release_date": "2024-10-09",
       "softcore": false,
       "video": false,
-      "vote_average": 6.786,
-      "vote_count": 1938
+      "vote_average": 6.788,
+      "vote_count": 1943
     },
     {
       "adult": false,
-      "backdrop_path": "/kF8ljC7Y4p1UsmKBi2LxelZpqw.jpg",
+      "backdrop_path": "/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg",
       "genre_ids": [
-        35,
-        14,
-        27
+        28,
+        878,
+        12
       ],
-      "id": 917496,
-      "title": "Beetlejuice Beetlejuice",
+      "id": 786892,
+      "title": "Furiosa: A Mad Max Saga",
       "original_language": "en",
-      "original_title": "Beetlejuice Beetlejuice",
-      "overview": "After a family tragedy, three generations of the Deetz family return home to Winter River. Still haunted by Betelgeuse, Lydia's life is turned upside down when her teenage daughter, Astrid, accidentally opens the portal to the Afterlife.",
-      "popularity": 11.476,
-      "poster_path": "/kKgQzkUCnQmeTPkyIwHly2t6ZFI.jpg",
-      "release_date": "2024-09-04",
+      "original_title": "Furiosa: A Mad Max Saga",
+      "overview": "As the world falls, young Furiosa is snatched from the Green Place of Many Mothers into the hands of a great biker horde led by the warlord Dementus. Sweeping through the wasteland, they encounter the citadel presided over by Immortan Joe. The two tyrants wage war for dominance, and Furiosa must survive many trials as she puts together the means to find her way home.",
+      "popularity": 12.4705,
+      "poster_path": "/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
+      "release_date": "2024-05-22",
       "softcore": false,
       "video": false,
-      "vote_average": 6.933,
-      "vote_count": 3105
+      "vote_average": 7.454,
+      "vote_count": 4861
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/tOqIwliWMovSIZ9DyvHcHI7p2im.jpg",
+      "genre_ids": [
+        28,
+        12,
+        18
+      ],
+      "id": 558449,
+      "title": "Gladiator II",
+      "original_language": "en",
+      "original_title": "Gladiator II",
+      "overview": "Years after witnessing the death of the revered hero Maximus at the hands of his uncle, Lucius is forced to enter the Colosseum after his home is conquered by the tyrannical Emperors who now lead Rome with an iron fist. With rage in his heart and the future of the Empire at stake, Lucius must look to his past to find strength and honor to return the glory of Rome to its people.",
+      "popularity": 14.5332,
+      "poster_path": "/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg",
+      "release_date": "2024-11-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.6,
+      "vote_count": 4419
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/s7vWRjcfRVMW8tBIxhC3UhKxRoo.jpg",
+      "genre_ids": [
+        10749,
+        53
+      ],
+      "id": 1097549,
+      "title": "Babygirl",
+      "original_language": "en",
+      "original_title": "Babygirl",
+      "overview": "A high-powered CEO puts her career and family on the line when she begins a torrid affair with her much younger intern.",
+      "popularity": 13.3516,
+      "poster_path": "/ilwO6elz3mLV9CToT7C8pjVeKX0.jpg",
+      "release_date": "2024-12-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.699,
+      "vote_count": 1198
     },
     {
       "adult": false,
@@ -179,73 +178,13 @@
       "original_language": "en",
       "original_title": "Red One",
       "overview": "After Santa Claus (codename: Red One) is kidnapped, the North Pole's Head of Security must team up with the world's most infamous tracker in a globe-trotting, action-packed mission to save Christmas.",
-      "popularity": 11.2914,
+      "popularity": 12.2994,
       "poster_path": "/cdqLnri3NEGcmfnqwk2TSIYtddg.jpg",
       "release_date": "2024-10-31",
       "softcore": false,
       "video": false,
-      "vote_average": 6.99,
-      "vote_count": 3034
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/gprjiZWY43vxSKngMha1wfb5TGG.jpg",
-      "genre_ids": [
-        27,
-        14
-      ],
-      "id": 426063,
-      "title": "Nosferatu",
-      "original_language": "en",
-      "original_title": "Nosferatu",
-      "overview": "A gothic tale of obsession between a haunted young woman and the terrifying vampire infatuated with her, causing untold horror in its wake.",
-      "popularity": 11.2486,
-      "poster_path": "/5qGIxdEO841C0tdY8vOdLoRVrr0.jpg",
-      "release_date": "2024-12-25",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.707,
-      "vote_count": 3634
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/eZzNdjNDvaSoyywy9ICg2UmFwul.jpg",
-      "genre_ids": [
-        18,
-        53
-      ],
-      "id": 974576,
-      "title": "Conclave",
-      "original_language": "en",
-      "original_title": "Conclave",
-      "overview": "After the unexpected death of the Pope, Cardinal Lawrence is tasked with managing the covert and ancient ritual of electing a new one. Sequestered in the Vatican with the Catholic Church\u2019s most powerful leaders until the process is complete, Lawrence finds himself at the center of a conspiracy that could lead to its downfall.",
-      "popularity": 11.0572,
-      "poster_path": "/vYEyxF1UT779RiEalpMjUT6kfdf.jpg",
-      "release_date": "2024-10-25",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.192,
-      "vote_count": 3379
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/s7vWRjcfRVMW8tBIxhC3UhKxRoo.jpg",
-      "genre_ids": [
-        10749,
-        53
-      ],
-      "id": 1097549,
-      "title": "Babygirl",
-      "original_language": "en",
-      "original_title": "Babygirl",
-      "overview": "A high-powered CEO puts her career and family on the line when she begins a torrid affair with her much younger intern.",
-      "popularity": 11.0134,
-      "poster_path": "/ilwO6elz3mLV9CToT7C8pjVeKX0.jpg",
-      "release_date": "2024-12-25",
-      "softcore": false,
-      "video": false,
-      "vote_average": 5.702,
-      "vote_count": 1194
+      "vote_average": 6.989,
+      "vote_count": 3035
     },
     {
       "adult": false,
@@ -261,76 +200,95 @@
       "original_language": "en",
       "original_title": "Transformers One",
       "overview": "The untold origin story of Optimus Prime and Megatron, better known as sworn enemies, but once were friends bonded like brothers who changed the fate of Cybertron forever.",
-      "popularity": 10.5076,
+      "popularity": 12.4126,
       "poster_path": "/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg",
       "release_date": "2024-09-11",
       "softcore": false,
       "video": false,
-      "vote_average": 7.968,
-      "vote_count": 1609
+      "vote_average": 7.966,
+      "vote_count": 1613
     },
     {
       "adult": false,
-      "backdrop_path": "/4CcUgdiGe83MeqJW1NyJVmZqRrF.jpg",
+      "backdrop_path": "/kwGvFyRtGSSm8AFfnRNXoZTQmJj.jpg",
       "genre_ids": [
-        18,
-        10749
+        80,
+        18
       ],
-      "id": 937287,
-      "title": "Challengers",
+      "id": 1008409,
+      "title": "The Bikeriders",
       "original_language": "en",
-      "original_title": "Challengers",
-      "overview": "Tennis player turned coach Tashi has taken her husband, Art, and transformed him into a world-famous Major champion. To jolt him out of his recent losing streak, she signs him up for a \"Challenger\" event \u2014 close to the lowest level of pro tournament \u2014 where he finds himself standing across the net from his former best friend and Tashi's former boyfriend.",
-      "popularity": 10.1759,
-      "poster_path": "/H6vke7zGiuLsz4v4RPeReb9rsv.jpg",
+      "original_title": "The Bikeriders",
+      "overview": "After a chance encounter, headstrong Kathy is drawn to Benny, member of Midwestern motorcycle club the Vandals. As the club transforms into a dangerous underworld of violence, Benny must choose between Kathy and his loyalty to the club.",
+      "popularity": 12.0495,
+      "poster_path": "/ApMuukdDAOR2rgaFDZIcjfigi64.jpg",
+      "release_date": "2024-06-19",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.677,
+      "vote_count": 1138
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/kF8ljC7Y4p1UsmKBi2LxelZpqw.jpg",
+      "genre_ids": [
+        35,
+        14,
+        27
+      ],
+      "id": 917496,
+      "title": "Beetlejuice Beetlejuice",
+      "original_language": "en",
+      "original_title": "Beetlejuice Beetlejuice",
+      "overview": "After a family tragedy, three generations of the Deetz family return home to Winter River. Still haunted by Betelgeuse, Lydia's life is turned upside down when her teenage daughter, Astrid, accidentally opens the portal to the Afterlife.",
+      "popularity": 10.7109,
+      "poster_path": "/kKgQzkUCnQmeTPkyIwHly2t6ZFI.jpg",
+      "release_date": "2024-09-04",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.932,
+      "vote_count": 3108
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/gprjiZWY43vxSKngMha1wfb5TGG.jpg",
+      "genre_ids": [
+        27,
+        14
+      ],
+      "id": 426063,
+      "title": "Nosferatu",
+      "original_language": "en",
+      "original_title": "Nosferatu",
+      "overview": "A gothic tale of obsession between a haunted young woman and the terrifying vampire infatuated with her, causing untold horror in its wake.",
+      "popularity": 9.5569,
+      "poster_path": "/5qGIxdEO841C0tdY8vOdLoRVrr0.jpg",
+      "release_date": "2024-12-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.705,
+      "vote_count": 3643
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/hm21I7yc6oYBogTloET3eXsVPlq.jpg",
+      "genre_ids": [
+        28,
+        35,
+        10752
+      ],
+      "id": 799583,
+      "title": "The Ministry of Ungentlemanly Warfare",
+      "original_language": "en",
+      "original_title": "The Ministry of Ungentlemanly Warfare",
+      "overview": "During World War II, the British Army assigns a group of competent soldiers to carry out a mission against the Nazi forces behind enemy lines... A true story about a secret British WWII organization \u2014 the Special Operations Executive. Founded by Winston Churchill, their irregular warfare against the Germans helped to change the course of the war, and gave birth to modern black operations.",
+      "popularity": 15.319,
+      "poster_path": "/8aF0iAKH9MJMYAZdi0Slg77RYa2.jpg",
       "release_date": "2024-04-18",
       "softcore": false,
       "video": false,
-      "vote_average": 6.912,
-      "vote_count": 2675
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/P82NAcEsLIYgQtrtn36tYsj41m.jpg",
-      "genre_ids": [
-        10751,
-        35,
-        12,
-        16
-      ],
-      "id": 748783,
-      "title": "The Garfield Movie",
-      "original_language": "en",
-      "original_title": "The Garfield Movie",
-      "overview": "Garfield, the world-famous, Monday-hating, lasagna-loving indoor cat, is about to have a wild outdoor adventure! After an unexpected reunion with his long-lost father \u2013 scruffy street cat Vic \u2013 Garfield and his canine friend Odie are forced from their perfectly pampered life into joining Vic in a hilarious, high-stakes heist.",
-      "popularity": 10.0269,
-      "poster_path": "/xYduFGuch9OwbCOEUiamml18ZoB.jpg",
-      "release_date": "2024-04-30",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.992,
-      "vote_count": 1432
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/6ToGkmqn0KG0UGGGUAC1Ww0e5CM.jpg",
-      "genre_ids": [
-        80,
-        27,
-        9648
-      ],
-      "id": 1226578,
-      "title": "Longlegs",
-      "original_language": "en",
-      "original_title": "Longlegs",
-      "overview": "FBI Agent Lee Harker is a gifted new recruit assigned to the unsolved case of an elusive serial killer. As the case takes complex turns, unearthing evidence of the occult, Harker discovers a personal connection to the merciless killer and must race against time to stop him before he claims the lives of another innocent family.",
-      "popularity": 9.9628,
-      "poster_path": "/1EwNyiiNFd863H4e8nWEzutnZD7.jpg",
-      "release_date": "2024-07-10",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.531,
-      "vote_count": 2638
+      "vote_average": 7.012,
+      "vote_count": 1876
     },
     {
       "adult": false,
@@ -345,13 +303,54 @@
       "original_language": "en",
       "original_title": "The Fall Guy",
       "overview": "Fresh off an almost career-ending accident, stuntman Colt Seavers has to track down a missing movie star, solve a conspiracy and try to win back the love of his life while still doing his day job.",
-      "popularity": 9.8166,
+      "popularity": 11.9878,
       "poster_path": "/e7olqFmzcIX5c23kX4zSmLPJi8c.jpg",
       "release_date": "2024-04-24",
       "softcore": false,
       "video": false,
       "vote_average": 6.96,
-      "vote_count": 3731
+      "vote_count": 3742
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/4CcUgdiGe83MeqJW1NyJVmZqRrF.jpg",
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "id": 937287,
+      "title": "Challengers",
+      "original_language": "en",
+      "original_title": "Challengers",
+      "overview": "Tennis player turned coach Tashi has taken her husband, Art, and transformed him into a world-famous Major champion. To jolt him out of his recent losing streak, she signs him up for a \"Challenger\" event \u2014 close to the lowest level of pro tournament \u2014 where he finds himself standing across the net from his former best friend and Tashi's former boyfriend.",
+      "popularity": 9.6738,
+      "poster_path": "/H6vke7zGiuLsz4v4RPeReb9rsv.jpg",
+      "release_date": "2024-04-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.9,
+      "vote_count": 2680
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6ToGkmqn0KG0UGGGUAC1Ww0e5CM.jpg",
+      "genre_ids": [
+        80,
+        27,
+        9648
+      ],
+      "id": 1226578,
+      "title": "Longlegs",
+      "original_language": "en",
+      "original_title": "Longlegs",
+      "overview": "FBI Agent Lee Harker is a gifted new recruit assigned to the unsolved case of an elusive serial killer. As the case takes complex turns, unearthing evidence of the occult, Harker discovers a personal connection to the merciless killer and must race against time to stop him before he claims the lives of another innocent family.",
+      "popularity": 9.2364,
+      "poster_path": "/1EwNyiiNFd863H4e8nWEzutnZD7.jpg",
+      "release_date": "2024-07-10",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.5,
+      "vote_count": 2645
     },
     {
       "adult": false,
@@ -367,54 +366,55 @@
       "original_language": "en",
       "original_title": "Smile 2",
       "overview": "About to embark on a new world tour, global pop sensation Skye Riley begins experiencing increasingly terrifying and inexplicable events. Overwhelmed by the escalating horrors and the pressures of fame, Skye is forced to face her dark past to regain control of her life before it spirals out of control.",
-      "popularity": 9.2541,
+      "popularity": 9.686,
       "poster_path": "/ht8Uv9QPv9y7K0RvUyJIaXOZTfd.jpg",
       "release_date": "2024-10-16",
       "softcore": false,
       "video": false,
-      "vote_average": 6.587,
-      "vote_count": 2136
+      "vote_average": 6.585,
+      "vote_count": 2141
     },
     {
       "adult": false,
-      "backdrop_path": "/bxT8jFcWNuWK5LmVo1oGhAm4dnZ.jpg",
+      "backdrop_path": "/AVWlQpVhpudyFsSh3OQIieHHYf.jpg",
       "genre_ids": [
-        12,
+        18,
+        80,
+        53
+      ],
+      "id": 889737,
+      "title": "Joker: Folie \u00e0 Deux",
+      "original_language": "en",
+      "original_title": "Joker: Folie \u00e0 Deux",
+      "overview": "While struggling with his dual identity, Arthur Fleck not only stumbles upon true love, but also finds the music that's always been inside him.",
+      "popularity": 10.2174,
+      "poster_path": "/aciP8Km0waTLXEYf5ybFK5CSUxl.jpg",
+      "release_date": "2024-10-01",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.401,
+      "vote_count": 2911
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/en3GU5uGkKaYmSyetHV4csHHiH3.jpg",
+      "genre_ids": [
+        10752,
         28,
         18
       ],
-      "id": 1084736,
-      "title": "The Count of Monte Cristo",
-      "original_language": "fr",
-      "original_title": "Le Comte de Monte-Cristo",
-      "overview": "Edmond Dant\u00e8s becomes the target of a sinister plot and is arrested on his wedding day for a crime he did not commit. After 14 years in the island prison of Ch\u00e2teau d\u2019If, he manages a daring escape. Now rich beyond his dreams, he assumes the identity of the Count of Monte-Cristo and exacts his revenge on the three men who betrayed him.",
-      "popularity": 9.1588,
-      "poster_path": "/sAT1P3FGhtJ68anUyJScnMu8t1l.jpg",
-      "release_date": "2024-06-28",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.9,
-      "vote_count": 2014
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/58D6ZAvOKxlHjyX9S8qNKSBE9Y.jpg",
-      "genre_ids": [
-        28,
-        53
-      ],
-      "id": 718821,
-      "title": "Twisters",
+      "id": 929590,
+      "title": "Civil War",
       "original_language": "en",
-      "original_title": "Twisters",
-      "overview": "As storm season intensifies, the paths of former storm chaser Kate Carter and reckless social-media superstar Tyler Owens collide when terrifying phenomena never seen before are unleashed. The pair and their competing teams find themselves squarely in the paths of multiple storm systems converging over central Oklahoma in the fight of their lives.",
-      "popularity": 9.1453,
-      "poster_path": "/pjnD08FlMAIXsfOLKQbvmO0f0MD.jpg",
-      "release_date": "2024-07-10",
+      "original_title": "Civil War",
+      "overview": "In the near future, a group of war journalists attempt to survive while reporting the truth as the United States stands on the brink of civil war.",
+      "popularity": 9.5427,
+      "poster_path": "/sh7Rg8Er3tFcN9BpKIPOMvALgZd.jpg",
+      "release_date": "2024-04-10",
       "softcore": false,
       "video": false,
-      "vote_average": 6.782,
-      "vote_count": 2965
+      "vote_average": 6.86,
+      "vote_count": 4317
     }
   ],
   "total_pages": 9,

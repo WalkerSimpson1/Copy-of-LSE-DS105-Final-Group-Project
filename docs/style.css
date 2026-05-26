@@ -6,7 +6,7 @@
 
     body {
       min-height: 100vh;
-      background-image: url("Images/background.png");
+      background-image: url("Images/Background.png");
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
@@ -30,7 +30,7 @@
     }
 
     .bg-insight {
-      background-image: url("Images/background2.jpg");
+      background-image: url("Images/Background2.jpg");
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;

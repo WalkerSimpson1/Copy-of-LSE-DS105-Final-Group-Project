@@ -24,6 +24,9 @@
 - The addition of the first two transitions are in the commit before this, however the last video and the actual code for the transition effect are in this commit      
 - I put it as significant because I think it ties the website together       
 
+[Removing the data processed folder from gitignore](https://github.com/lse-ds105/group-project-no-nan-left-behind/commit/29303a1cc30edcf530a4a1ba3960aecfc8abe632)
+- We were not able to see the data processed folder in main, and I found that somebody had put in in gitignore
+
 ### What I implemented:
 Creating the website was my main role.       
 
@@ -33,7 +36,7 @@ To create the index pages I followed the theme, and chose a background for the d
 
 Adding the genre, box-office, and gender columns to movies_merged using the pandas and json library was an implementation of mine as well. This directly facilitated Ishan's addition of the same columns to the sqlite database, and Oscars exploration of genre and gender as factors that influence the decisions of imdb audiences and tomatometer + metacritic critics.       
 
-Finally, this was not my direct implementation, but after adding genre I created a github Issue which reccomended to Oscar examining how tomatometer and metacritic critics differ on their ratings of genre, using imdb audience ratings as a baseline. This reccomendation was then used to create our third finalized insight.        
+Furthermore, this was not my direct implementation, but after adding genre I created a github Issue which reccomended to Oscar examining how tomatometer and metacritic critics differ on their ratings of genre, using imdb audience ratings as a baseline. This reccomendation was then used to create our third finalized insight.        
 
 Finally, I changed the titles of the graphs to convey the insights rather than describing axes.       
 

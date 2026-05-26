@@ -27,6 +27,8 @@
 [Removing the data processed folder from gitignore](https://github.com/lse-ds105/group-project-no-nan-left-behind/commit/29303a1cc30edcf530a4a1ba3960aecfc8abe632)
 - We were not able to see the data processed folder in main, and I found that somebody had put in in gitignore
 
+[Adding a TLDR Section in gold for better communication](https://github.com/lse-ds105/group-project-no-nan-left-behind/commit/574699dd2768afd8b977dde7079753451c335e1b)
+
 ### What I implemented:
 Creating the website was my main role.       
 

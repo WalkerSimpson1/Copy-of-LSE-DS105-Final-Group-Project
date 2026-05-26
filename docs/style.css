@@ -20,6 +20,13 @@
       color: #f5f0e8;
       text-align: center;
       padding: 40px 20px;
+
+      cursor: default;
+    }
+
+    p, h1, h2, span, div {
+      user-select: none;
+      cursor: default;
     }
 
     .bg-insight {
@@ -27,6 +34,7 @@
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
+        overflow: hidden;
     }
 
     body::before {
@@ -147,42 +155,72 @@
         opacity: 0.08;
 }
 
-\---------------------------INSIGHT PAGES ---------------------------------\
-
     .insight-page {
       position: relative;
       z-index: 1;
       width: 100%;
       height: 100vh;
-      display: grid;
-      grid-template-rows: auto 1fr auto;
-      grid-template-columns: 1fr;
-      padding: 40px 80px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 80px;
       box-sizing: border-box;
+    }
+
+    .insight-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .back-btn {
+      font-family: "Smokum", cursive;
+      font-size: 1.2rem;
+      letter-spacing: 0.1em;
+      color: #c9a84c;
+      text-decoration: none;
+      transition: color 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .back-btn:hover {
+      color: #f5f0e8;
+    }
+
+    .header-spacer {
+      width: 120px;
     }
 
     .insight-title {
       font-family: "Smokum", cursive;
       font-size: 2rem;
       letter-spacing: 0.2em;
-      color: #f5f0e8;
+      color: #c9a84c;
       text-align: center;
-      margin-bottom: 24px;
       text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
     }
 
     .insight-body {
-      display: grid;
+      display: flex;
+      flex-direction: column;
       grid-template-columns: 1fr 3fr;
-      gap: 32px;
-      align-items: start;
+      gap: 16px;
+      align-items: center;
+      width: 100%;
+      flex: 1;
     }
 
     .graph-section {
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
+      width: 70%;
+      height: 42vh;
+      padding: 12px;
+      box-sizing: border-box;
     }
 
     .toggle-btn {
@@ -206,6 +244,7 @@
       width: 100%;
       max-width: 100%;
       display: block;
+      object-fit: contain;
     }
 
     .insight-text {
@@ -214,10 +253,8 @@
       line-height: 1.8;
       color: #f5f0e8;
       text-align: left;
-    }
-
-    .bottom-nav {
-      display: flex;
-      justify-content: center;
-      margin-top: 24px;
+      width: 90%;
+      border: 2px solid #f5f0e8;
+      padding: 16px;
+      box-sizing: border-box;
     }

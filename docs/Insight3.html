@@ -62,12 +62,11 @@
     <div class="insight-body">
 
       <div class="graph-section">
-        <button class="toggle-btn" onclick="toggleGraph()">Vintage / Colour</button>
         <img
           id="insight-graph"
           class="graph-img"
-          src="Images/insight1_bw.png" 
-          alt="Insight 1 chart"
+          src="Images/insight3_colour.png" 
+          alt="Insight 3 chart"
         />
       </div>
 
@@ -109,23 +108,6 @@
                     window.addEventListener("resize", resize);
                     resize();
                     drawGrain();
-                    </script>
-
-                      <script>
-                        let isVintage = true;
-
-                        function toggleGraph() {
-                        const img = document.getElementById("insight-graph");
-                        const btn = document.querySelector(".toggle-btn");
-                        if (isVintage) {
-                            img.src = "Images/insight1_colour.png";
-                            btn.textContent = "Vintage / Colour";
-                        } else {
-                            img.src = "Images/insight1_bw.png";
-                            btn.textContent = "Vintage / Colour";
-                        }
-                        isVintage = !isVintage;
-                        }
                     </script>
 </body>
 </html>

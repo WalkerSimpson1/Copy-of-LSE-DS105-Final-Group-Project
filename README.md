@@ -35,7 +35,7 @@ We collected data on 809 popular films released between 2000 and 2024 and compar
 
 2. Clone this repository
 ```bash git 
-        clone
+        git clone https://github.com/lse-ds105/group-project-no-nan-left-behind.git 
 ```
 
 3. Create a .env file in the directory and add your API keys

@@ -1,55 +1,93 @@
 <!DOCTYPE html>
+
 <html lang="en">
-
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DS105W No Nan Left Behind Project</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insight 1 - No NaN Left Behind</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Lobster&family=Smokum&display=swap" rel="stylesheet" />
-
-   <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Lobster&family=Smokum&family=Special+Elite&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
+<body class="bg-insight">
 
+<div class="insight-page">
 
-<body>
-    <body class="bg-insight"></body>
+  <div class="insight-header">
+    <a href="index.html" class="back-btn">&larr; Back to Home</a>
+    <h1 class="insight-title">Insight Title</h1>
+    <div class="header-spacer"></div>
+  </div>
 
+    <div class="insight-body">
 
-  <canvas id="film-grain"></canvas>
-        <script>
-  const canvas = document.getElementById("film-grain");
-  const ctx = canvas.getContext("2d");
+      <div class="graph-section">
+        <button class="toggle-btn" onclick="toggleGraph()">Vintage / Colour</button>
+        <img
+          id="insight-graph"
+          class="graph-img"
+          src="Images/insight1_bw.png" 
+          alt="Insight 1 chart"
+        />
+      </div>
 
-  function resize() {
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-  }
+      <div class="insight-text">
+        <p>
+          Insight description -.
+        </p>
+      </div>
 
-  function drawGrain() {
-    const imageData = ctx.createImageData(canvas.width, canvas.height);
-    const data = imageData.data;
+    </div>
+  </div>
 
-    for (let i = 0; i < data.length; i += 4) {
-      const value = Math.random() * 255;
-      data[i] = value;       /* red */
-      data[i + 1] = value;   /* green */
-      data[i + 2] = value;   /* blue */
-      data[i + 3] = 255;     /* alpha */
-    }
+                    <canvas id="film-grain"></canvas>
+                            <script>
+                    const canvas = document.getElementById("film-grain");
+                    const ctx = canvas.getContext("2d");
 
-    ctx.putImageData(imageData, 0, 0);
-    requestAnimationFrame(drawGrain);
-  }
+                    function resize() {
+                        canvas.width = window.innerWidth;
+                        canvas.height = window.innerHeight;
+                    }
 
-  window.addEventListener("resize", resize);
-  resize();
-  drawGrain();
-        </script>
+                    function drawGrain() {
+                        const imageData = ctx.createImageData(canvas.width, canvas.height);
+                        const data = imageData.data;
 
-        
+                        for (let i = 0; i < data.length; i += 4) {
+                        const value = Math.random() * 255;
+                        data[i] = value;       /* red */
+                        data[i + 1] = value;   /* green */
+                        data[i + 2] = value;   /* blue */
+                        data[i + 3] = 255;     /* alpha */
+                        }
+
+                        ctx.putImageData(imageData, 0, 0);
+                        requestAnimationFrame(drawGrain);
+                    }
+
+                    window.addEventListener("resize", resize);
+                    resize();
+                    drawGrain();
+                    </script>
+
+                      <script>
+                        let isVintage = true;
+
+                        function toggleGraph() {
+                        const img = document.getElementById("insight-graph");
+                        const btn = document.querySelector(".toggle-btn");
+                        if (isVintage) {
+                            img.src = "Images/insight1_colour.png";
+                            btn.textContent = "Vintage / Colour";
+                        } else {
+                            img.src = "Images/insight1_bw.png";
+                            btn.textContent = "Vintage / Colour";
+                        }
+                        isVintage = !isVintage;
+                        }
+                    </script>
 </body>
 </html>

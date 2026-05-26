@@ -147,3 +147,77 @@
         opacity: 0.08;
 }
 
+\---------------------------INSIGHT PAGES ---------------------------------\
+
+    .insight-page {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100vh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      grid-template-columns: 1fr;
+      padding: 40px 80px;
+      box-sizing: border-box;
+    }
+
+    .insight-title {
+      font-family: "Smokum", cursive;
+      font-size: 2rem;
+      letter-spacing: 0.2em;
+      color: #f5f0e8;
+      text-align: center;
+      margin-bottom: 24px;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+    }
+
+    .insight-body {
+      display: grid;
+      grid-template-columns: 1fr 3fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .graph-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .toggle-btn {
+      font-family: "Smokum", cursive;
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      color: #f5f0e8;
+      background: transparent;
+      border: 2px solid #f5f0e8;
+      padding: 6px 16px;
+      cursor: pointer;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    .toggle-btn:hover {
+      background: #f5f0e8;
+      color: #111;
+    }
+
+    .graph-img {
+      width: 100%;
+      max-width: 100%;
+      display: block;
+    }
+
+    .insight-text {
+      font-family: "Special Elite", cursive;
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: #f5f0e8;
+      text-align: left;
+    }
+
+    .bottom-nav {
+      display: flex;
+      justify-content: center;
+      margin-top: 24px;
+    }
